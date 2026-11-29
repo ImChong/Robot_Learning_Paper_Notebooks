@@ -41,15 +41,15 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "14_Human_Motion",
-      "last_index": 1281,
-      "last_title": "Fast and Accurate Body Estimation in Pixels, World Space and Scenes",
-      "next_module": "04_Loco-Manipulation_and_WBC",
-      "last_completed_date": "2026-11-28",
-      "note": "按用户要求跳过 MixReact 待复核项（保留待读状态）；FAB HTML 主要正文及源码入口已核对，PDF/附录和源码内部待补；健康度未验证（脚本未运行）",
-      "last_date": "2026-11-28",
+      "last_module": "04_Loco-Manipulation_and_WBC",
+      "last_index": 1245,
+      "last_title": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation",
+      "next_module": "05_Locomotion",
+      "last_completed_date": "2026-11-29",
+      "note": "HTML I–V 及项目页核对；PDF 未独立复核，源码未确认；健康度未验证（脚本未运行）",
+      "last_date": "2026-11-29",
       "next_candidate": null,
-      "last_completed": "Fast and Accurate Body Estimation in Pixels, World Space and Scenes"
+      "last_completed": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
