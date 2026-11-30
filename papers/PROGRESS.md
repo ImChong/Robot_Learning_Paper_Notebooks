@@ -110,6 +110,25 @@
 
 | #   | 论文                                                                                                                                                               | 日期         | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | --- | ---- |
+| 1284  | [InfiniDanceRobot: A Streaming and Closed-Loop Music-driven Dance Generation for Humanoid Robot](https://openreview.net/forum?id=93leGzRaPV) | 2026.11 |   | ⏳ 待读 |
+| 1285  | [EVOLVE: Egocentric Vision-based Humanoid Loco-Manipulation via Demonstration Editing](https://openreview.net/forum?id=qF26obIUEX) | 2026.11 |   | ⏳ 待读 |
+| 1286  | [Learning Functional Compliance in Whole-body Manipulation](https://openreview.net/forum?id=wALhOwQWnx) | 2026.11 |   | ⏳ 待读 |
+| 1287  | [Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid](https://arxiv.org/abs/2611.33828) | 2026.11 |   | ⏳ 待读 |
+| 1288  | [DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking](https://arxiv.org/abs/2611.32944) | 2026.11 |   | ⏳ 待读 |
+| 1289  | [DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665) | 2026.11 |   | ⏳ 待读 |
+| 1290  | [BARE: Body-Aware Reflexive Evasion for Humanoid Robots](https://arxiv.org/abs/2611.32642) | 2026.11 |   | ⏳ 待读 |
+| 1291  | [EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances](https://arxiv.org/abs/2611.32260) | 2026.11 |   | ⏳ 待读 |
+| 1292  | [Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction](https://arxiv.org/abs/2611.31863) | 2026.11 |   | ⏳ 待读 |
+| 1293  | [GeoMerge-OPD: Balanced Skill Integration in Vision-Language-Action Models](https://arxiv.org/abs/2611.30632) | 2026.11 |   | ⏳ 待读 |
+| 1294  | [CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors](https://arxiv.org/abs/2611.30449) | 2026.11 |   | ⏳ 待读 |
+| 1295  | [PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation](https://arxiv.org/abs/2611.30077) | 2026.11 |   | ⏳ 待读 |
+| 1296  | [Into My Arms: Structured reinforcement learning for autonomous transport of objects and humans](https://arxiv.org/abs/2611.29771) | 2026.11 |   | ⏳ 待读 |
+| 1297  | [ζ₀: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control](https://arxiv.org/abs/2611.29277) | 2026.11 | 🌟 | ⏳ 待读 |
+| 1298  | [Trust What Repeats: Capped World-Model Policy Gradients for Humanoid Motion Tracking](https://arxiv.org/abs/2611.27648) | 2026.11 |   | ⏳ 待读 |
+| 1299  | [S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals](https://arxiv.org/abs/2611.27552) | 2026.11 |   | ⏳ 待读 |
+| 1300  | [AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control](https://arxiv.org/abs/2611.27397) | 2026.11 |   | ⏳ 待读 |
+| 1301  | [Latent Jacobian Steer: Eliciting Contact-Rich Out-of-Distribution Behaviors from Pretrained Humanoid Controllers](https://arxiv.org/abs/2611.27338) | 2026.11 |   | ⏳ 待读 |
+| 1302  | [BeyondEgo: Learning to Act Beyond Egocentric Perception via Humanoid Ego-Exo Foresight](https://arxiv.org/abs/2611.27047) | 2026.11 |   | ⏳ 待读 |
 | 1245  | [PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.26596) ✅ [笔记](04_Loco-Manipulation_and_WBC/PGX/PGX.md) | 2026.11 |  | ✅ 已总结 |
 | 1246  | [Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience](https://arxiv.org/abs/2611.26420) | 2026.11 |  | ⏳ 待读 |
 | 1247  | [ECHO: In-Context Behavior foundation model for Humanoid Whole-Body Control](https://arxiv.org/abs/2611.25778) | 2026.11 |  | ⏳ 待读 |
@@ -625,6 +644,8 @@
 
 | #   | 论文                                                                                                                                                              | 日期      | 🌟  | 状态   |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
+| 1303  | [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569) | 2026.11 |   | ⏳ 待读 |
+| 1304  | [An Adversarial Multi-Agent Pursuit Game for Locomotor Agility Pretraining](https://arxiv.org/abs/2611.33407) | 2026.11 |   | ⏳ 待读 |
 | 1261  | [Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network](https://arxiv.org/abs/2611.26074) | 2026.11 | 🌟 | ⏳ 待读 |
 | 1262  | [Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning](https://arxiv.org/abs/2611.26054) | 2026.11 |  | ⏳ 待读 |
 | 1263  | [ReLoco: Unified Humanoid Locomotion and Fall Recovery via Behavior-Conditioned Motion Priors](https://arxiv.org/abs/2611.23916) | 2026.11 |  | ⏳ 待读 |
@@ -860,6 +881,8 @@
 
 | #   | 论文                                                                                                                                                        | 日期      | 🌟  | 状态   |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
+| 1305  | [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884) | 2026.11 |   | ⏳ 待读 |
+| 1306  | [RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) | 2026.11 |   | ⏳ 待读 |
 | 1256  | [Z-sight: Unifying Vision-Language-Action and Latent World Modeling](https://arxiv.org/abs/2611.24940) | 2026.11 |  | ⏳ 待读 |
 | 1257  | [TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation](https://arxiv.org/abs/2611.18976) | 2026.11 |  | ⏳ 待读 |
 | 1258  | [When Will You Hand It Over? A Hidden Start Delay Makes Self-Play Handover Robust to Unfamiliar Partners](https://arxiv.org/abs/2611.18491) | 2026.11 |  | ⏳ 待读 |
@@ -976,6 +999,7 @@
 
 | #   | 论文                                                                                                                                                             | 日期      | 🌟  | 状态   |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
+| 1307  | [CA-GMT: Contact-Aware Low-Rank Adaptation of Motion Tracking for Whole-Body Teleoperation](https://openreview.net/forum?id=u2dtQWAFQo) | 2026.11 |   | ⏳ 待读 |
 | 1260  | [MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams](https://arxiv.org/abs/2611.19998) | 2026.11 |  | ⏳ 待读 |
 | 1230  | [Gated Residual Body-Hand Coordination for Whole-Body Humanoid Teleoperation](https://arxiv.org/abs/2609.18763) | 2026.09 |  | ⏳ 待读 |
 | 1231  | [Towards Miniature Humanoid Tele-Loco-Manipulation Using Virtual Reality and Reinforcement Learning](https://arxiv.org/abs/2607.20399) | 2026.07 |  | ⏳ 待读 |
@@ -1035,6 +1059,8 @@
 
 | #   | 论文                                                                                                                                                         | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
+| 1308  | [What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage](https://arxiv.org/abs/2611.27939) | 2026.11 |   | ⏳ 待读 |
+| 1309  | [NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27499) | 2026.11 |   | ⏳ 待读 |
 | 1269  | [X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](https://arxiv.org/abs/2611.17598) | 2026.11 |  | ⏳ 待读 |
 | 1233  | [LHNav: Long-Horizon Humanoid Navigation via Multirate Coordination and Physics-Grounded Action Data](https://arxiv.org/abs/2611.12136) ✅ [笔记](08_Navigation/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data.md) | 2026.11 |  | ✅ 已总结 |
 | 1234  | [HINT-VLM: Humanoid Interactive Navigation over Rough Terrain with Embodiment-Grounded Vision-Language Model](https://arxiv.org/abs/2611.11665) | 2026.11 |  | ⏳ 待读 |
@@ -1080,6 +1106,7 @@
 
 | #   | 论文                                                                                                                                       | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
+| 1310  | [HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots](https://arxiv.org/abs/2611.27181) | 2026.11 |   | ⏳ 待读 |
 | 1236  | [A Unified Inertial Encoder for Human and Humanoid Motion](https://arxiv.org/abs/2611.10137) ✅ [笔记](09_State_Estimation/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion.md) | 2026.11 |  | ✅ 已总结 |
 | 1163  | [Vision as Proprioception: Estimating Humanoid Robot Pose from Video](https://arxiv.org/abs/2610.25288) ✅ [笔记](09_State_Estimation/Vision_as_Proprioception__Estimating_Humanoid_Robot_Pose_from_Video/Vision_as_Proprioception__Estimating_Humanoid_Robot_Pose_from_Video.md) | 2026.10 | 🌟 | ✅ 已总结 |
 | 699  | [PRIMO: Prior-Informed Odometry from Human-Motion Tracking for Humanoid Robots](https://arxiv.org/abs/2609.23610) ✅ [笔记](09_State_Estimation/PRIMO__Prior-Informed_Odometry_from_Human-Motion_Tracking_for_Humanoid_Robots/PRIMO__Prior-Informed_Odometry_from_Human-Motion_Tracking_for_Humanoid_Robots.md) | 2026.09 | 🌟 | ✅ 已总结 |
@@ -1115,6 +1142,7 @@
 
 | #   | 论文                                                                                                                                             | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
+| 1311  | [Beyond Domain Randomization: Real-World Policy Adaptation in Learned Dynamics for Legged Robots](https://arxiv.org/abs/2611.30784) | 2026.11 |   | ⏳ 待读 |
 | 1270  | [Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots](https://arxiv.org/abs/2611.19616) [笔记](10_Sim-to-Real/Towards_Probabilistically_Safe_Reinforcement_Learning/Towards_Probabilistically_Safe_Reinforcement_Learning.md) | 2026.11 |  | ✅ 已总结 |
 | 1237  | [Reading the Table: Sim-to-Real Game State Detection for the Chef's Hat Card Game](https://arxiv.org/abs/2611.15524) | 2026.11 |  | ⏳ 待读 |
 | 1190  | [Delay Randomization Widens the Delay Margin of Learned Humanoid Motion Trackers](https://arxiv.org/abs/2610.32277) ✅ [笔记](10_Sim-to-Real/Delay_Randomization_Widens_the_Delay_Margin_of_Learned_Humanoid_Motion_Trackers/Delay_Randomization_Widens_the_Delay_Margin_of_Learned_Humanoid_Motion_Trackers.md) | 2026.10 |  | ✅ 已总结 |
@@ -1213,6 +1241,7 @@
 
 | #   | 论文                                                                                                                                                                     | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
+| 1312  | [Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education](https://arxiv.org/abs/2611.29868) | 2026.11 |   | ⏳ 待读 |
 | 1271  | [QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots](https://arxiv.org/abs/2611.24279) ✅ [笔记](12_Hardware_Design/QDD-MM/QDD-MM.md) | 2026.11 |  | ✅ 已总结 |
 | 1272  | [ROSE: A Shared Cross-Embodiment Facial-Motion Latent Space for Humanoid Robot Expression](https://arxiv.org/abs/2611.20950) | 2026.11 |  | ⏳ 待读 |
 | 1193  | [PACT: Pose-Robust Actuation Co-Design for Tendon-Driven Robotic Hands](https://arxiv.org/abs/2611.05302) ✅ [笔记](12_Hardware_Design/PACT__Pose-Robust_Actuation_Co-Design_for_Tendon-Driven_Robotic_Hands/PACT__Pose-Robust_Actuation_Co-Design_for_Tendon-Driven_Robotic_Hands.md) | 2026.11 |  | ✅ 已总结 |
@@ -1285,6 +1314,11 @@
 
 | #   | 论文                                                                                                                                               | 日期      | 🌟  | 状态   |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------- | --- | ---- |
+| 1313  | [Fast Muscle-Driven Whole-Body Motion Tracking with a Differentiable World Model](https://arxiv.org/abs/2611.33460) | 2026.11 |   | ⏳ 待读 |
+| 1314  | [MESSI: Multi-Expert Soccer Skill Integration for Physics-Based Character Control](https://arxiv.org/abs/2611.33011) | 2026.11 |   | ⏳ 待读 |
+| 1315  | [One Policy, Many Bodies: Cooperative Human-Object Interaction with Heterogeneous Teams](https://arxiv.org/abs/2611.30312) | 2026.11 |   | ⏳ 待读 |
+| 1316  | [CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments](https://arxiv.org/abs/2611.29749) | 2026.11 |   | ⏳ 待读 |
+| 1317  | [Synthesizing Expressive Human-Object Interactions via Test-time Latent Adaptation](https://arxiv.org/abs/2611.27603) | 2026.11 |   | ⏳ 待读 |
 | 1276  | [MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers](https://arxiv.org/abs/2611.26218) | 2026.11 |  | ⏳ 待读 |
 | 1277  | [Learning Martial Arts Motion Skills for Animating Opponents in VR Sparring Games](https://arxiv.org/abs/2611.23825) | 2026.11 |  | ⏳ 待读 |
 | 1278  | [ImpedanceMimic: Learned Impedance as Action Space for Force-Accurate Motion Imitation](https://arxiv.org/abs/2611.19153) | 2026.11 |  | ⏳ 待读 |
@@ -1378,6 +1412,8 @@
 
 | #   | 论文                                                                                                                                   | 日期      | 🌟  | 状态   |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------ | ------- | --- | ---- |
+| 1318  | [AGLR: Attribute-Guided Latent Refinement for Fine-Grained Humanoid Motion Generation and Editing](https://arxiv.org/abs/2611.34519) | 2026.11 |   | ⏳ 待读 |
+| 1319  | [Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control](https://arxiv.org/abs/2611.29897) | 2026.11 | 🌟 | ⏳ 待读 |
 | 1281  | [Fast and Accurate Body Estimation in Pixels, World Space and Scenes](https://arxiv.org/abs/2611.25801) [笔记](14_Human_Motion/FAB/FAB.md) | 2026.11 | 🌟 | ✅ 已总结 |
 | 1282  | [Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback](https://arxiv.org/abs/2611.25005) | 2026.11 |  | ⏳ 待读 |
 | 1283  | [Eye, Robot: Learning Expressive Gaze Dynamics via a VLM-Guided Transformer-VAE](https://arxiv.org/abs/2610.19635) | 2026.10 |  | ⏳ 待读 |
