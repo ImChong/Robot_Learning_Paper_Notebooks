@@ -644,7 +644,7 @@
 
 | #   | 论文                                                                                                                                                              | 日期      | 🌟  | 状态   |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1303  | [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569) | 2026.11 |   | ⏳ 待读 |
+| 1303  | [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](https://arxiv.org/abs/2611.34569) ✅ [笔记](05_Locomotion/RIPPLE/RIPPLE.md) | 2026.11 |   | ✅ 已总结 |
 | 1304  | [An Adversarial Multi-Agent Pursuit Game for Locomotor Agility Pretraining](https://arxiv.org/abs/2611.33407) | 2026.11 |   | ⏳ 待读 |
 | 1261  | [Controlling the Humanoid Robot H1-2 With a Simulated Biologically Plausible Network](https://arxiv.org/abs/2611.26074) | 2026.11 | 🌟 | ⏳ 待读 |
 | 1262  | [Reference-Free Humanoid Skateboarding via Termination-Shaped Reinforcement Learning](https://arxiv.org/abs/2611.26054) | 2026.11 |  | ⏳ 待读 |
