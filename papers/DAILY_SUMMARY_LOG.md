@@ -13,6 +13,7 @@
 
 | 日期 | 论文索引 | 笔记 | 分类 | 源码 |
 |------|:---:|------|------|------|
+| 2026-11-30 | 1303 | [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](05_Locomotion/RIPPLE/RIPPLE.md) | Locomotion | 源码未确认；健康度未验证（脚本未运行） |
 | 2026-11-29 | 1245 | [PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation](04_Loco-Manipulation_and_WBC/PGX/PGX.md) | WBC | 源码未确认；健康度未验证（脚本未运行） |
 | 2026-11-28 | 1281 | [Fast and Accurate Body Estimation in Pixels, World Space and Scenes](14_Human_Motion/FAB/FAB.md)；按用户要求跳过 MixReact 待复核项 | Human Motion | 官方源码入口已核对；健康度未验证（脚本未运行） |
 | 2026-11-27 | 1276 | [MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers](13_Physics-Based_Animation/MixReact/MixReact.md)（草稿，原文复核待补） | Physics-Based Animation | 源码未确认；健康度未验证（脚本未运行） |

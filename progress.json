@@ -41,15 +41,15 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "04_Loco-Manipulation_and_WBC",
-      "last_index": 1245,
-      "last_title": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation",
-      "next_module": "05_Locomotion",
-      "last_completed_date": "2026-11-29",
-      "note": "HTML I–V 及项目页核对；PDF 未独立复核，源码未确认；健康度未验证（脚本未运行）",
-      "last_date": "2026-11-29",
+      "last_module": "05_Locomotion",
+      "last_index": 1303,
+      "last_title": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain",
+      "next_module": "06_Manipulation",
+      "last_completed_date": "2026-11-30",
+      "note": "HTML 正文 I–VI 与 PDF 第 1、4、6 页核验；项目页访问失败、源码未确认；健康度未验证（脚本未运行）",
+      "last_date": "2026-11-30",
       "next_candidate": null,
-      "last_completed": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation"
+      "last_completed": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
