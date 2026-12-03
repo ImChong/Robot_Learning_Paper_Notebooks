@@ -41,15 +41,15 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "05_Locomotion",
-      "last_index": 1303,
-      "last_title": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain",
-      "next_module": "06_Manipulation",
-      "last_completed_date": "2026-11-30",
-      "note": "HTML 正文 I–VI 与 PDF 第 1、4、6 页核验；项目页访问失败、源码未确认；健康度未验证（脚本未运行）",
-      "last_date": "2026-11-30",
+      "last_module": "06_Manipulation",
+      "last_index": 1305,
+      "last_title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
+      "next_module": "07_Teleoperation",
+      "last_completed_date": "2026-12-03",
+      "note": "arXiv abs/HTML v1、PDF v1（10 页）与项目页 finedex.github.io 已核验；GitHub zyjOrz/FineDex 仅含 README 暂未开源，无源码时序图；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
+      "last_date": "2026-12-03",
       "next_candidate": null,
-      "last_completed": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain"
+      "last_completed": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",

@@ -1304,6 +1304,40 @@
     "display_name": "Loco-Manipulation and WBC",
     "papers": [
       {
+        "title": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation",
+        "path": "papers/04_Loco-Manipulation_and_WBC/PGX/PGX.md",
+        "url": "/papers/04_Loco-Manipulation_and_WBC/PGX/PGX.html",
+        "dir": "PGX",
+        "arxiv": "2611.26596",
+        "health_score": 3,
+        "health_gaps": [
+          "skeleton",
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 3/6，缺：阅读骨架、动画讲解、讲解视频",
+        "health_label_en": "Note health 3/6; missing: reading skeleton, explainer animation, explainer video",
+        "zhname": "PGX：长时序人形移动操作的物理约束执行",
+        "zh_title": "PGX：长时序人形移动操作的物理约束执行"
+      },
+      {
+        "title": "FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation",
+        "path": "papers/04_Loco-Manipulation_and_WBC/FORGE__Force-Aware_Multi-Granularity_Control_for_Efficient_Humanoid_Loco-Manipulation/FORGE__Force-Aware_Multi-Granularity_Control_for_Efficient_Humanoid_Loco-Manipulation.md",
+        "url": "/papers/04_Loco-Manipulation_and_WBC/FORGE__Force-Aware_Multi-Granularity_Control_for_Efficient_Humanoid_Loco-Manipulation/FORGE__Force-Aware_Multi-Granularity_Control_for_Efficient_Humanoid_Loco-Manipulation.html",
+        "dir": "FORGE__Force-Aware_Multi-Granularity_Control_for_Efficient_Humanoid_Loco-Manipulation",
+        "arxiv": "2611.17142",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "zhname": "FORGE：面向高效人形移动操作的力感知多粒度控制",
+        "zh_title": "FORGE：面向高效人形移动操作的力感知多粒度控制"
+      },
+      {
         "title": "Humanoid Dodgeball: Learning Fast Dynamic Obstacle Avoidance Motions for Humanoids",
         "path": "papers/04_Loco-Manipulation_and_WBC/Humanoid_Dodgeball__Learning_Fast_Dynamic_Obstacle_Avoidance_Motions_for_Humanoids/Humanoid_Dodgeball__Learning_Fast_Dynamic_Obstacle_Avoidance_Motions_for_Humanoids.md",
         "url": "/papers/04_Loco-Manipulation_and_WBC/Humanoid_Dodgeball__Learning_Fast_Dynamic_Obstacle_Avoidance_Motions_for_Humanoids/Humanoid_Dodgeball__Learning_Fast_Dynamic_Obstacle_Avoidance_Motions_for_Humanoids.html",
@@ -2943,6 +2977,40 @@
     "display_name": "Manipulation",
     "papers": [
       {
+        "title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
+        "path": "papers/06_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation.md",
+        "url": "/papers/06_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation.html",
+        "dir": "FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation",
+        "arxiv": "2611.34884",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月25日（arXiv v1）",
+        "published_date_en": "Nov 25, 2026 (arXiv v1)",
+        "zhname": "FineDex：连接细粒度人—物交互生成与灵巧人形操作",
+        "zh_title": "FineDex：连接细粒度人—物交互生成与灵巧人形操作"
+      },
+      {
+        "title": "Bridging Task Planning and Execution for Language-Conditioned Bimanual Manipulation",
+        "path": "papers/06_Manipulation/Bridging_Task_Planning_and_Execution_for_Language-Conditioned_Bimanual_Manipulation/Bridging_Task_Planning_and_Execution_for_Language-Conditioned_Bimanual_Manipulation.md",
+        "url": "/papers/06_Manipulation/Bridging_Task_Planning_and_Execution_for_Language-Conditioned_Bimanual_Manipulation/Bridging_Task_Planning_and_Execution_for_Language-Conditioned_Bimanual_Manipulation.html",
+        "dir": "Bridging_Task_Planning_and_Execution_for_Language-Conditioned_Bimanual_Manipulation",
+        "arxiv": "2611.12409",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "zhname": "连接语言条件双臂操作的任务规划与实际执行",
+        "zh_title": "连接语言条件双臂操作的任务规划与实际执行"
+      },
+      {
         "title": "AffectiveVLA: Safe and Intent-Aware VLA Control for Human-Humanoid Social Interaction",
         "path": "papers/06_Manipulation/AffectiveVLA__Safe_and_Intent-Aware_VLA_Control_for_Human-Humanoid_Social_Interaction/AffectiveVLA__Safe_and_Intent-Aware_VLA_Control_for_Human-Humanoid_Social_Interaction.md",
         "url": "/papers/06_Manipulation/AffectiveVLA__Safe_and_Intent-Aware_VLA_Control_for_Human-Humanoid_Social_Interaction/AffectiveVLA__Safe_and_Intent-Aware_VLA_Control_for_Human-Humanoid_Social_Interaction.html",
@@ -4293,6 +4361,23 @@
         "zh_title": "迈向建筑工地的人形机器人：遥操作可行性研究"
       },
       {
+        "title": "NEXUS: Perceptive Whole-Body Control for Terrain-Adaptive Teleoperation",
+        "path": "papers/07_Teleoperation/NEXUS__Perceptive_Whole-Body_Control_for_Terrain-Adaptive_Teleoperation/NEXUS__Perceptive_Whole-Body_Control_for_Terrain-Adaptive_Teleoperation.md",
+        "url": "/papers/07_Teleoperation/NEXUS__Perceptive_Whole-Body_Control_for_Terrain-Adaptive_Teleoperation/NEXUS__Perceptive_Whole-Body_Control_for_Terrain-Adaptive_Teleoperation.html",
+        "dir": "NEXUS__Perceptive_Whole-Body_Control_for_Terrain-Adaptive_Teleoperation",
+        "arxiv": "2609.39000",
+        "health_score": 3,
+        "health_gaps": [
+          "verification",
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 3/6，缺：原文核验、动画讲解、讲解视频",
+        "health_label_en": "Note health 3/6; missing: full-text check, explainer animation, explainer video",
+        "zhname": "NEXUS：面向地形自适应遥操作的感知式全身控制",
+        "zh_title": "NEXUS：面向地形自适应遥操作的感知式全身控制"
+      },
+      {
         "title": "Gated Residual Body-Hand Coordination for Whole-Body Humanoid Teleoperation",
         "path": "papers/07_Teleoperation/Gated_Residual_Body-Hand_Coordination_for_Whole-Body_Humanoid_Teleoperation/Gated_Residual_Body-Hand_Coordination_for_Whole-Body_Humanoid_Teleoperation.md",
         "url": "/papers/07_Teleoperation/Gated_Residual_Body-Hand_Coordination_for_Whole-Body_Humanoid_Teleoperation/Gated_Residual_Body-Hand_Coordination_for_Whole-Body_Humanoid_Teleoperation.html",
@@ -4970,6 +5055,38 @@
     "display_name": "Locomotion",
     "papers": [
       {
+        "title": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain",
+        "path": "papers/05_Locomotion/RIPPLE/RIPPLE.md",
+        "url": "/papers/05_Locomotion/RIPPLE/RIPPLE.html",
+        "dir": "RIPPLE",
+        "arxiv": "2611.34569",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "zhname": "RIPPLE：弹性地形上的人形机器人仿真到现实控制",
+        "zh_title": "RIPPLE：弹性地形上的人形机器人仿真到现实控制"
+      },
+      {
+        "title": "MotionSkill: From Bipedal Motion Video to Control across Embodiments",
+        "path": "papers/05_Locomotion/MotionSkill__From_Bipedal_Motion_Video_to_Control_across_Embodiments/MotionSkill__From_Bipedal_Motion_Video_to_Control_across_Embodiments.md",
+        "url": "/papers/05_Locomotion/MotionSkill__From_Bipedal_Motion_Video_to_Control_across_Embodiments/MotionSkill__From_Bipedal_Motion_Video_to_Control_across_Embodiments.html",
+        "dir": "MotionSkill__From_Bipedal_Motion_Video_to_Control_across_Embodiments",
+        "arxiv": "2611.16346",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "zhname": "MotionSkill：从双足运动视频到跨机体控制",
+        "zh_title": "MotionSkill：从双足运动视频到跨机体控制"
+      },
+      {
         "title": "STEP: Spatiotemporal Training with Explicit Prediction for Perceptive Humanoid Locomotion",
         "path": "papers/05_Locomotion/STEP__Spatiotemporal_Training_with_Explicit_Prediction_for_Perceptive_Humanoid_Locomotion/STEP__Spatiotemporal_Training_with_Explicit_Prediction_for_Perceptive_Humanoid_Locomotion.md",
         "url": "/papers/05_Locomotion/STEP__Spatiotemporal_Training_with_Explicit_Prediction_for_Perceptive_Humanoid_Locomotion/STEP__Spatiotemporal_Training_with_Explicit_Prediction_for_Perceptive_Humanoid_Locomotion.html",
@@ -5508,6 +5625,23 @@
   "08_Navigation": {
     "display_name": "Navigation",
     "papers": [
+      {
+        "title": "LHNav: Long-Horizon Humanoid Navigation via Multirate Coordination and Physics-Grounded Action Data",
+        "path": "papers/08_Navigation/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data.md",
+        "url": "/papers/08_Navigation/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data.html",
+        "dir": "LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data",
+        "arxiv": "2611.12136",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "zhname": "LHNav：基于多速率协同与物理约束动作数据的长程人形导航",
+        "zh_title": "LHNav：基于多速率协同与物理约束动作数据的长程人形导航"
+      },
       {
         "title": "Caging Vision-Language Navigation for Legged Robots via Barrier-Certified Safety Architecture",
         "path": "papers/08_Navigation/Caging_Vision-Language_Navigation_for_Legged_Robots_via_Barrier-Certified_Safety_Architecture/Caging_Vision-Language_Navigation_for_Legged_Robots_via_Barrier-Certified_Safety_Architecture.md",
@@ -6114,6 +6248,23 @@
     "display_name": "State Estimation",
     "papers": [
       {
+        "title": "A Unified Inertial Encoder for Human and Humanoid Motion",
+        "path": "papers/09_State_Estimation/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion.md",
+        "url": "/papers/09_State_Estimation/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion.html",
+        "dir": "A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion",
+        "arxiv": "2611.10137v1",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "zhname": "面向人体与人形机器人运动的统一惯性编码器",
+        "zh_title": "面向人体与人形机器人运动的统一惯性编码器"
+      },
+      {
         "title": "Vision as Proprioception: Estimating Humanoid Robot Pose from Video",
         "path": "papers/09_State_Estimation/Vision_as_Proprioception__Estimating_Humanoid_Robot_Pose_from_Video/Vision_as_Proprioception__Estimating_Humanoid_Robot_Pose_from_Video.md",
         "url": "/papers/09_State_Estimation/Vision_as_Proprioception__Estimating_Humanoid_Robot_Pose_from_Video/Vision_as_Proprioception__Estimating_Humanoid_Robot_Pose_from_Video.html",
@@ -6155,25 +6306,6 @@
         "zh_title": "PRIMO：基于人体动作跟踪数据与结构先验的人形机器人本体里程计"
       },
       {
-        "title": "FOCUS: Foot Observation Confidence for Robust Humanoid Proprioceptive Odometry",
-        "path": "papers/09_State_Estimation/FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry/FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry.md",
-        "url": "/papers/09_State_Estimation/FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry/FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry.html",
-        "dir": "FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry",
-        "arxiv": "2609.02222",
-        "summary_zh": "通过学习双足正运动学观测的连续置信度，自适应融合 IMU 与足部速度约束，改善人形机器人本体里程计的鲁棒性。",
-        "health_score": 4,
-        "health_gaps": [
-          "animation",
-          "video"
-        ],
-        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
-        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
-        "published_date_zh": "2026年9月2日（arXiv v1）",
-        "published_date_en": "Sep 2, 2026 (arXiv v1)",
-        "zhname": "FOCUS：面向鲁棒人形本体里程计的足部观测置信度",
-        "zh_title": "FOCUS：面向鲁棒人形本体里程计的足部观测置信度"
-      },
-      {
         "title": "A Multimodal Label Forecasting Method for Aperiodic Visuo-Motor Time Series",
         "path": "papers/09_State_Estimation/A_Multimodal_Label_Forecasting_Method_for_Aperiodic_Visuo-Motor_Time_Series/A_Multimodal_Label_Forecasting_Method_for_Aperiodic_Visuo-Motor_Time_Series.md",
         "url": "/papers/09_State_Estimation/A_Multimodal_Label_Forecasting_Method_for_Aperiodic_Visuo-Motor_Time_Series/A_Multimodal_Label_Forecasting_Method_for_Aperiodic_Visuo-Motor_Time_Series.html",
@@ -6192,6 +6324,25 @@
         "published_date_en": "Sep 7, 2026 (arXiv v1)",
         "zhname": "EMP：面向非周期视觉—运动时间序列的多模态标签预测方法",
         "zh_title": "EMP：面向非周期视觉—运动时间序列的多模态标签预测方法"
+      },
+      {
+        "title": "FOCUS: Foot Observation Confidence for Robust Humanoid Proprioceptive Odometry",
+        "path": "papers/09_State_Estimation/FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry/FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry.md",
+        "url": "/papers/09_State_Estimation/FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry/FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry.html",
+        "dir": "FOCUS__Foot_Observation_Confidence_for_Robust_Humanoid_Proprioceptive_Odometry",
+        "arxiv": "2609.02222v1",
+        "summary_zh": "FOCUS 不直接用网络预测机器人位姿，而是学习每只脚的 FK 速度约束在当前运动状态下有多可信，再以连续权重调整 EKF 的速度观测和不确定性。",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年9月2日（arXiv v1）",
+        "published_date_en": "Sep 2, 2026 (arXiv v1)",
+        "zhname": "FOCUS：面向鲁棒人形本体里程计的足部观测置信度",
+        "zh_title": "FOCUS：面向鲁棒人形本体里程计的足部观测置信度"
       },
       {
         "title": "KILVO: Kinematic-Inertial-LiDAR-Visual Odometry with Robust Multimodal Adaptation for Humanoid Robots",
@@ -6524,6 +6675,24 @@
     "display_name": "Sim-to-Real",
     "papers": [
       {
+        "title": "Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots",
+        "path": "papers/10_Sim-to-Real/Towards_Probabilistically_Safe_Reinforcement_Learning/Towards_Probabilistically_Safe_Reinforcement_Learning.md",
+        "url": "/papers/10_Sim-to-Real/Towards_Probabilistically_Safe_Reinforcement_Learning/Towards_Probabilistically_Safe_Reinforcement_Learning.html",
+        "dir": "Towards_Probabilistically_Safe_Reinforcement_Learning",
+        "arxiv": "2611.19616v1",
+        "health_score": 2,
+        "health_gaps": [
+          "verification",
+          "animation",
+          "video",
+          "example"
+        ],
+        "health_label_zh": "笔记健康度 2/6，缺：原文核验、动画讲解、讲解视频、具体实例",
+        "health_label_en": "Note health 2/6; missing: full-text check, explainer animation, explainer video, worked example",
+        "zhname": "迈向概率安全强化学习：理论与人形及飞行机器人部署",
+        "zh_title": "迈向概率安全强化学习：理论与人形及飞行机器人部署"
+      },
+      {
         "title": "Delay Randomization Widens the Delay Margin of Learned Humanoid Motion Trackers",
         "path": "papers/10_Sim-to-Real/Delay_Randomization_Widens_the_Delay_Margin_of_Learned_Humanoid_Motion_Trackers/Delay_Randomization_Widens_the_Delay_Margin_of_Learned_Humanoid_Motion_Trackers.md",
         "url": "/papers/10_Sim-to-Real/Delay_Randomization_Widens_the_Delay_Margin_of_Learned_Humanoid_Motion_Trackers/Delay_Randomization_Widens_the_Delay_Margin_of_Learned_Humanoid_Motion_Trackers.html",
@@ -6590,7 +6759,7 @@
         "url": "/papers/10_Sim-to-Real/Bundled_Contact_Gradients__Stabilizing_Differentiable_Simulation_for_Deployable_Dynamic_Tasks/Bundled_Contact_Gradients__Stabilizing_Differentiable_Simulation_for_Deployable_Dynamic_Tasks.html",
         "dir": "Bundled_Contact_Gradients__Stabilizing_Differentiable_Simulation_for_Deployable_Dynamic_Tasks",
         "arxiv": "2609.30951",
-        "summary_zh": "在高刚度接触处并行扰动多条可微仿真轨迹，平均状态与梯度，以稳定一阶运动模仿策略训练并实现 G1 零样本迁移。",
+        "summary_zh": "BCG 不通过降低接触刚度来换取平滑梯度，而是在触发高接触力时对接触链局部位置和速度做随机扰动，用短时并行分支的平均敏感度稳定 SHAC 的一阶策略更新。",
         "health_score": 4,
         "health_gaps": [
           "animation",
@@ -6957,6 +7126,23 @@
   "12_Hardware_Design": {
     "display_name": "Hardware Design",
     "papers": [
+      {
+        "title": "QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots",
+        "path": "papers/12_Hardware_Design/QDD-MM/QDD-MM.md",
+        "url": "/papers/12_Hardware_Design/QDD-MM/QDD-MM.html",
+        "dir": "QDD-MM",
+        "arxiv": "2611.24279",
+        "health_score": 3,
+        "health_gaps": [
+          "skeleton",
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 3/6，缺：阅读骨架、动画讲解、讲解视频",
+        "health_label_en": "Note health 3/6; missing: reading skeleton, explainer animation, explainer video",
+        "zhname": "QDD-MM：面向腱驱动机器人的紧凑开源准直驱肌肉模块",
+        "zh_title": "QDD-MM：面向腱驱动机器人的紧凑开源准直驱肌肉模块"
+      },
       {
         "title": "PACT: Pose-Robust Actuation Co-Design for Tendon-Driven Robotic Hands",
         "path": "papers/12_Hardware_Design/PACT__Pose-Robust_Actuation_Co-Design_for_Tendon-Driven_Robotic_Hands/PACT__Pose-Robust_Actuation_Co-Design_for_Tendon-Driven_Robotic_Hands.md",
@@ -7420,13 +7606,30 @@
     "display_name": "Simulation Benchmark",
     "papers": [
       {
+        "title": "PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity",
+        "path": "papers/11_Simulation_Benchmark/PhyDEX/PhyDEX.md",
+        "url": "/papers/11_Simulation_Benchmark/PhyDEX/PhyDEX.html",
+        "dir": "PhyDEX",
+        "arxiv": "2611.26565",
+        "health_score": 2,
+        "health_gaps": [
+          "skeleton",
+          "verification",
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 2/6，缺：阅读骨架、原文核验、动画讲解、讲解视频",
+        "health_label_en": "Note health 2/6; missing: reading skeleton, full-text check, explainer animation, explainer video",
+        "zhname": "PhyDEX：基于动态外在灵巧性的视觉语言动作模型物理推理基准",
+        "zh_title": "PhyDEX：基于动态外在灵巧性的视觉语言动作模型物理推理基准"
+      },
+      {
         "title": "LocoManiLab: A Unified Testbed for Data, Policies, Controllers, and Deployment in Humanoid Loco-Manipulation",
         "path": "papers/11_Simulation_Benchmark/LocoManiLab__Unified_Testbed_for_Humanoid_Loco-Manipulation/LocoManiLab__Unified_Testbed_for_Humanoid_Loco-Manipulation.md",
         "url": "/papers/11_Simulation_Benchmark/LocoManiLab__Unified_Testbed_for_Humanoid_Loco-Manipulation/LocoManiLab__Unified_Testbed_for_Humanoid_Loco-Manipulation.html",
         "dir": "LocoManiLab__Unified_Testbed_for_Humanoid_Loco-Manipulation",
         "arxiv": "2610.30876",
         "has_open_source": true,
-        "summary_zh": "统一 234 项人形移动操作任务、示范数据、策略和全身控制器接口，评测泛化、扰动鲁棒性及仿真到真机的表现。",
         "health_score": 4,
         "health_gaps": [
           "animation",
@@ -8122,6 +8325,25 @@
     "display_name": "Physics-Based Animation",
     "papers": [
       {
+        "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
+        "path": "papers/13_Physics-Based_Animation/MixReact/MixReact.md",
+        "url": "/papers/13_Physics-Based_Animation/MixReact/MixReact.html",
+        "dir": "MixReact",
+        "arxiv": "2611.26218",
+        "health_score": 1,
+        "health_gaps": [
+          "skeleton",
+          "verification",
+          "animation",
+          "video",
+          "example"
+        ],
+        "health_label_zh": "笔记健康度 1/6，缺：阅读骨架、原文核验、动画讲解、讲解视频、具体实例",
+        "health_label_en": "Note health 1/6; missing: reading skeleton, full-text check, explainer animation, explainer video, worked example",
+        "zhname": "MixReact：基于离散连续混合 Transformer 的多模态物理人形反应控制",
+        "zh_title": "MixReact：基于离散连续混合 Transformer 的多模态物理人形反应控制"
+      },
+      {
         "title": "PhysibleMDM: Enforcing Inference-Time Physical Feasibility Constraints on Motion Diffusion Models via Noise Optimization",
         "path": "papers/13_Physics-Based_Animation/PhysibleMDM__Inference-Time_Physical_Feasibility_Constraints_on_Motion_Diffusion_Models/PhysibleMDM__Inference-Time_Physical_Feasibility_Constraints_on_Motion_Diffusion_Models.md",
         "url": "/papers/13_Physics-Based_Animation/PhysibleMDM__Inference-Time_Physical_Feasibility_Constraints_on_Motion_Diffusion_Models/PhysibleMDM__Inference-Time_Physical_Feasibility_Constraints_on_Motion_Diffusion_Models.html",
@@ -8158,6 +8380,25 @@
         "published_date_en": "Oct 13, 2026 (arXiv v1)",
         "zhname": "Walk Like This：示例驱动扩散实现物理角色的风格化行走",
         "zh_title": "Walk Like This：示例驱动扩散实现物理角色的风格化行走"
+      },
+      {
+        "title": "Scalable Multi-Human Cooperative Manipulation via Commander-Executor Coordination",
+        "path": "papers/13_Physics-Based_Animation/Scalable_Multi-Human_Cooperative_Manipulation_via_Commander-Executor_Coordination/Scalable_Multi-Human_Cooperative_Manipulation_via_Commander-Executor_Coordination.md",
+        "url": "/papers/13_Physics-Based_Animation/Scalable_Multi-Human_Cooperative_Manipulation_via_Commander-Executor_Coordination/Scalable_Multi-Human_Cooperative_Manipulation_via_Commander-Executor_Coordination.html",
+        "dir": "Scalable_Multi-Human_Cooperative_Manipulation_via_Commander-Executor_Coordination",
+        "arxiv": "2610.14911",
+        "has_open_source": true,
+        "health_score": 2,
+        "health_gaps": [
+          "verification",
+          "animation",
+          "video",
+          "example"
+        ],
+        "health_label_zh": "笔记健康度 2/6，缺：原文核验、动画讲解、讲解视频、具体实例",
+        "health_label_en": "Note health 2/6; missing: full-text check, explainer animation, explainer video, worked example",
+        "zhname": "基于指挥者与执行者协同的可扩展多人合作操作",
+        "zh_title": "基于指挥者与执行者协同的可扩展多人合作操作"
       },
       {
         "title": "From Digital Human Interactions to Physics-Based Humanoid Skills: Physics-Grounded Post-Training of Interaction Generators",
@@ -8533,6 +8774,25 @@
     "display_name": "Human Motion",
     "papers": [
       {
+        "title": "Fast and Accurate Body Estimation in Pixels, World Space and Scenes",
+        "path": "papers/14_Human_Motion/FAB/FAB.md",
+        "url": "/papers/14_Human_Motion/FAB/FAB.html",
+        "dir": "FAB",
+        "arxiv": "2611.25801",
+        "health_score": 1,
+        "health_gaps": [
+          "skeleton",
+          "verification",
+          "animation",
+          "video",
+          "example"
+        ],
+        "health_label_zh": "笔记健康度 1/6，缺：阅读骨架、原文核验、动画讲解、讲解视频、具体实例",
+        "health_label_en": "Note health 1/6; missing: reading skeleton, full-text check, explainer animation, explainer video, worked example",
+        "zhname": "FAB：像素、世界空间与场景中的快速准确人体估计",
+        "zh_title": "FAB：像素、世界空间与场景中的快速准确人体估计"
+      },
+      {
         "title": "TRACE: Typed Reference-Aware Conversational Editing for Humanoid Motion Diffusion",
         "path": "papers/14_Human_Motion/TRACE__Typed_Reference-Aware_Conversational_Editing_for_Humanoid_Motion_Diffusion/TRACE__Typed_Reference-Aware_Conversational_Editing_for_Humanoid_Motion_Diffusion.md",
         "url": "/papers/14_Human_Motion/TRACE__Typed_Reference-Aware_Conversational_Editing_for_Humanoid_Motion_Diffusion/TRACE__Typed_Reference-Aware_Conversational_Editing_for_Humanoid_Motion_Diffusion.html",
@@ -8614,6 +8874,22 @@
         "published_date_en": "Sep 14, 2026 (arXiv v1)",
         "zhname": "MoVT：用视频增强运动分词器的文本到动作生成",
         "zh_title": "MoVT：用视频增强运动分词器的文本到动作生成"
+      },
+      {
+        "title": "ReCHOIR: Contact-guided Human Object Interaction Retargeting to Diverse Characters",
+        "path": "papers/14_Human_Motion/ReCHOIR__Contact-guided_Human_Object_Interaction_Retargeting_to_Diverse_Characters/ReCHOIR__Contact-guided_Human_Object_Interaction_Retargeting_to_Diverse_Characters.md",
+        "url": "/papers/14_Human_Motion/ReCHOIR__Contact-guided_Human_Object_Interaction_Retargeting_to_Diverse_Characters/ReCHOIR__Contact-guided_Human_Object_Interaction_Retargeting_to_Diverse_Characters.html",
+        "dir": "ReCHOIR__Contact-guided_Human_Object_Interaction_Retargeting_to_Diverse_Characters",
+        "arxiv": "2609.10982",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "zhname": "ReCHOIR：面向多样化角色的接触引导人—物交互动作重定向",
+        "zh_title": "ReCHOIR：面向多样化角色的接触引导人—物交互动作重定向"
       },
       {
         "title": "UniMoFlow: Grounding Instruction-Driven 3D Human Motion Editing in Generation",
