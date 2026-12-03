@@ -13,6 +13,7 @@
 
 | 日期 | 论文索引 | 笔记 | 分类 | 源码 |
 |------|:---:|------|------|------|
+| 2026-12-03 | 1305 | [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](06_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation.md)（arXiv HTML v1 与 PDF v1 全 10 页已核验） | Manipulation | [zyjOrz/FineDex](https://github.com/zyjOrz/FineDex) 暂未开源（仅 README 声明 Code will be released soon）；无源码时序图；健康度脚本实算 4/6（缺动画讲解、讲解视频） |
 | 2026-11-30 | 1303 | [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](05_Locomotion/RIPPLE/RIPPLE.md) | Locomotion | 源码未确认；健康度未验证（脚本未运行） |
 | 2026-11-29 | 1245 | [PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation](04_Loco-Manipulation_and_WBC/PGX/PGX.md) | WBC | 源码未确认；健康度未验证（脚本未运行） |
 | 2026-11-28 | 1281 | [Fast and Accurate Body Estimation in Pixels, World Space and Scenes](14_Human_Motion/FAB/FAB.md)；按用户要求跳过 MixReact 待复核项 | Human Motion | 官方源码入口已核对；健康度未验证（脚本未运行） |
