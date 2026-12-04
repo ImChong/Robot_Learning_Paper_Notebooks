@@ -13,6 +13,7 @@
 
 | 日期 | 论文索引 | 笔记 | 分类 | 源码 |
 |------|:---:|------|------|------|
+| 2026-12-04 | 1260 | [MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams](07_Teleoperation/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams.md)（arXiv HTML v1 与 PDF v1 全 16 页已核验；跳过 #1307 CA-GMT：CoRL 2026 主会 2026-11-09–11 早于 MoViC 且唯一入口 OpenReview 触发反爬验证无法通读） | Teleoperation | [项目页 movicproject.github.io](https://movicproject.github.io/) 标注 `Code (coming soon)`、GitHub `movicproject` 无公开仓库，无源码时序图；健康度脚本实算 4/6（缺动画讲解、讲解视频） |
 | 2026-12-03 | 1305 | [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](06_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation.md)（arXiv HTML v1 与 PDF v1 全 10 页已核验） | Manipulation | [zyjOrz/FineDex](https://github.com/zyjOrz/FineDex) 暂未开源（仅 README 声明 Code will be released soon）；无源码时序图；健康度脚本实算 4/6（缺动画讲解、讲解视频） |
 | 2026-11-30 | 1303 | [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](05_Locomotion/RIPPLE/RIPPLE.md) | Locomotion | 源码未确认；健康度未验证（脚本未运行） |
 | 2026-11-29 | 1245 | [PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation](04_Loco-Manipulation_and_WBC/PGX/PGX.md) | WBC | 源码未确认；健康度未验证（脚本未运行） |
