@@ -41,15 +41,15 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "06_Manipulation",
-      "last_index": 1305,
-      "last_title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
-      "next_module": "07_Teleoperation",
-      "last_completed_date": "2026-12-03",
-      "note": "arXiv abs/HTML v1、PDF v1（10 页）与项目页 finedex.github.io 已核验；GitHub zyjOrz/FineDex 仅含 README 暂未开源，无源码时序图；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
-      "last_date": "2026-12-03",
+      "last_module": "07_Teleoperation",
+      "last_index": 1260,
+      "last_title": "MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams",
+      "next_module": "08_Navigation",
+      "last_completed_date": "2026-12-04",
+      "note": "arXiv abs/HTML v1、PDF v1（16 页，含图 2/图 8 目视核对）与项目页 movicproject.github.io 已核验；项目页标注 Code (coming soon) 且 GitHub movicproject 无公开源码，无源码时序图；跳过 #1307 CA-GMT（CoRL 2026 主会早于 MoViC 且 OpenReview 反爬受限）；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
+      "last_date": "2026-12-04",
       "next_candidate": null,
-      "last_completed": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation"
+      "last_completed": "MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",

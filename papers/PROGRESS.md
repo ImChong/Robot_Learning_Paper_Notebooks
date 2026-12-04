@@ -1000,7 +1000,7 @@
 | #   | 论文                                                                                                                                                             | 日期      | 🌟  | 状态   |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
 | 1307  | [CA-GMT: Contact-Aware Low-Rank Adaptation of Motion Tracking for Whole-Body Teleoperation](https://openreview.net/forum?id=u2dtQWAFQo) | 2026.11 |   | ⏳ 待读 |
-| 1260  | [MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams](https://arxiv.org/abs/2611.19998) | 2026.11 |  | ⏳ 待读 |
+| 1260  | [MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams](https://arxiv.org/abs/2611.19998) ✅ [笔记](07_Teleoperation/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams.md) | 2026.11 |  | ✅ 已总结 |
 | 1230  | [Gated Residual Body-Hand Coordination for Whole-Body Humanoid Teleoperation](https://arxiv.org/abs/2609.18763) | 2026.09 |  | ⏳ 待读 |
 | 1231  | [Towards Miniature Humanoid Tele-Loco-Manipulation Using Virtual Reality and Reinforcement Learning](https://arxiv.org/abs/2607.20399) | 2026.07 |  | ⏳ 待读 |
 | 1232  | [HEFT: Heavy-Payload Full-size Humanoid Teleoperation with Privileged Motion Guidance and Windowed Payload Curriculum](https://arxiv.org/abs/2607.02332) | 2026.07 |  | ⏳ 待读 |
