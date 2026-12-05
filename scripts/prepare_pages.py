@@ -251,7 +251,7 @@ _CODE_ROW_EXCLUDE_LABEL_RE = re.compile(
 )
 _NO_OPEN_SOURCE_VALUE_RE = re.compile(
     r"未开源|暂未开源|暂无公开|未见到.*(?:官方|独立)|未集中给出|原文未开源|"
-    r"待官方释出|待确认公开|🚧|暂未完全公开|暂无公开仓库",
+    r"待官方释出|待确认公开|未确认公开|未核实到已发布|🚧|暂未完全公开|暂无公开仓库",
     re.IGNORECASE,
 )
 _GITHUB_REPO_URL_RE = re.compile(

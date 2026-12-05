@@ -55,3 +55,31 @@ def test_ignores_pending_or_stub_rows():
 
 def test_false_without_basic_info_section():
     assert extract_has_open_source('# Title only\n\nNo table here.\n') is False
+
+
+def test_ignores_unconfirmed_or_unreleased_repo_rows():
+    unconfirmed = _note(
+        (
+            '官方 GitHub',
+            '[org/repo](https://github.com/org/repo)（**未确认公开训练/推理实现**）',
+        ),
+    )
+    assert extract_has_open_source(unconfirmed) is False
+
+    unreleased = _note(
+        (
+            '源码',
+            '将于 [org/repo](https://github.com/org/repo) 公开；**未核实到已发布的可审阅实现**',
+        ),
+    )
+    assert extract_has_open_source(unreleased) is False
+
+
+def test_keeps_partially_released_inference_code_true():
+    content = _note(
+        (
+            '源码',
+            '[org/repo](https://github.com/org/repo)（已放出推理/部署代码；训练代码与数据暂未释出）',
+        ),
+    )
+    assert extract_has_open_source(content) is True

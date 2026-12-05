@@ -146,6 +146,10 @@ _INLINE_MATH_RE = re.compile(r"(?<!\$)\$(?!\$)(.+?)(?<!\$)\$(?!\$)", re.DOTALL)
 _DISPLAY_MATH_RE = re.compile(r"\$\$(.+?)\$\$", re.DOTALL)
 # Bare ^* inside inline math: kramdown GFM pairs * across adjacent $...$ spans.
 _MATH_SUPERSCRIPT_STAR_RE = re.compile(r"\^(?!\{)\*")
+# Single-line scanner: skip backtick code spans, $$...$$, and \$; capture inline $...$.
+_INLINE_MATH_TOKEN_RE = re.compile(
+    r"(`+)[^\n]*?\1|\$\$.+?\$\$|\\\$|(?<!\$)\$(?!\$)((?:\\\$|[^$\n])+?)(?<!\$)\$(?!\$)"
+)
 
 
 def _escape_pipe_in_math_segment(tex: str) -> str:
@@ -215,6 +219,79 @@ def _normalize_math_segment_emphasis(tex: str) -> str:
     return normalized
 
 
+def _is_ascii_alnum(ch: str) -> bool:
+    return ch.isascii() and ch.isalnum()
+
+
+def _classify_inline_underscores(tex: str) -> list[tuple[int, bool, bool, str, str]]:
+    """Return GFM opener/closer underscore positions inside an inline math span."""
+    events: list[tuple[int, bool, bool, str, str]] = []
+    n = len(tex)
+    for idx, ch in enumerate(tex):
+        if ch != "_":
+            continue
+        prev = tex[idx - 1] if idx > 0 else " "
+        nxt = tex[idx + 1] if idx + 1 < n else " "
+        if prev == "\\" or (prev == " " and nxt == " "):
+            continue
+        is_open = (not _is_ascii_alnum(prev)) and (not nxt.isspace())
+        is_close = (not prev.isspace()) and (not _is_ascii_alnum(nxt))
+        if is_open or is_close:
+            events.append((idx, is_open, is_close, prev, nxt))
+    return events
+
+
+def _space_paired_inline_underscores(line: str) -> str:
+    """Space out bare ``_`` inside inline math when a line has a GFM open/close pair."""
+    if "$" not in line or "_" not in line:
+        return line
+
+    spans: list[tuple[int, int, str, list[tuple[int, bool, bool, str, str]]]] = []
+    for match in _INLINE_MATH_TOKEN_RE.finditer(line):
+        tex = match.group(2)
+        if tex is None or "_" not in tex:
+            continue
+        events = _classify_inline_underscores(tex)
+        if events:
+            spans.append((match.start(2), match.end(2), tex, events))
+
+    if not spans:
+        return line
+
+    seen_open = False
+    paired = False
+    for _, _, _, events in spans:
+        for _, is_open, is_close, _, _ in events:
+            if seen_open and is_close:
+                paired = True
+                break
+            if is_open:
+                seen_open = True
+        if paired:
+            break
+
+    if not paired:
+        return line
+
+    out: list[str] = []
+    last = 0
+    for start, end, tex, events in spans:
+        out.append(line[last:start])
+        buf: list[str] = []
+        tlast = 0
+        for idx, _, _, prev, nxt in events:
+            buf.append(tex[tlast:idx])
+            left = "" if prev == " " else " "
+            right = "" if nxt == " " else " "
+            buf.append(f"{left}_{right}")
+            tlast = idx + 1
+        buf.append(tex[tlast:])
+        out.append("".join(buf))
+        last = end
+    out.append(line[last:])
+    return "".join(out)
+
+
 def _normalize_kramdown_math_emphasis_in_text(text: str) -> str:
     def _inline_repl(match: re.Match[str]) -> str:
         inner = match.group(1)
@@ -231,12 +308,13 @@ def _normalize_kramdown_math_emphasis_in_text(text: str) -> str:
         return f"$${escaped}$$"
 
     text = _DISPLAY_MATH_RE.sub(_display_repl, text)
-    return _INLINE_MATH_RE.sub(_inline_repl, text)
+    text = _INLINE_MATH_RE.sub(_inline_repl, text)
+    return _space_paired_inline_underscores(text)
 
 
 def normalize_kramdown_math_emphasis(content: str) -> tuple[str, bool]:
-    """Escape ``^*`` / ``_{`` patterns inside math so kramdown won't emit ``<em>``."""
-    if "$" not in content or ("*" not in content and "_{" not in content):
+    """Escape ``^*`` / ``_{`` and paired bare ``_`` inside math so kramdown won't emit ``<em>``."""
+    if "$" not in content or ("*" not in content and "_" not in content):
         return content, False
 
     lines = content.split("\n")
