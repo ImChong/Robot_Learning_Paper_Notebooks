@@ -41,15 +41,15 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "07_Teleoperation",
-      "last_index": 1260,
-      "last_title": "MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams",
-      "next_module": "08_Navigation",
-      "last_completed_date": "2026-12-04",
-      "note": "arXiv abs/HTML v1、PDF v1（16 页，含图 2/图 8 目视核对）与项目页 movicproject.github.io 已核验；项目页标注 Code (coming soon) 且 GitHub movicproject 无公开源码，无源码时序图；跳过 #1307 CA-GMT（CoRL 2026 主会早于 MoViC 且 OpenReview 反爬受限）；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
-      "last_date": "2026-12-04",
+      "last_module": "08_Navigation",
+      "last_index": 1308,
+      "last_title": "What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage",
+      "next_module": "09_State_Estimation",
+      "last_completed_date": "2026-12-05",
+      "note": "arXiv abs/HTML v1（正文 1–5 节、附录 A–E）与 PDF v1（全 11 页，含 CoRL 2026 Workshop 录用脚注及图 1–2）已核验；论文及作者/实验室 GitHub 均未发现公开项目主页或源码仓库，不绘制源码时序图；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
+      "last_date": "2026-12-05",
       "next_candidate": null,
-      "last_completed": "MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams"
+      "last_completed": "What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
