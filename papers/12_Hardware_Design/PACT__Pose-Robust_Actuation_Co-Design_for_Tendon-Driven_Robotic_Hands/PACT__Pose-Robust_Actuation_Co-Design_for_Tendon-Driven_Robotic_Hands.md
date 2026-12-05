@@ -26,7 +26,7 @@ original_check_scope: "arXiv HTML v1 全文：I–IX 节、数学模型、表 I�
 | 英文标题 | PACT: Pose-Robust Actuation Co-Design for Tendon-Driven Robotic Hands |
 | 作者 | Prashant Kumar、Rachael Granberry、Taylor Niehues、Andrew A. Stanley、Gabe Pirie |
 | 单位 | Meta Reality Labs Research |
-| 首次发表 | 2026-11-03（arXiv v1，预印本） |
+| **发布时间** | 2026-11-03（arXiv v1） |
 | 原文 | [arXiv 摘要](https://arxiv.org/abs/2611.05302) · [HTML v1](https://arxiv.org/html/2611.05302v1) · [PDF](https://arxiv.org/pdf/2611.05302) |
 | 项目主页 | 未在已核对的原文中确认独立官方项目主页 |
 | 开源源码 | 未在已核对的原文中确认官方实现仓库；故不绘制源码运行时序图 |

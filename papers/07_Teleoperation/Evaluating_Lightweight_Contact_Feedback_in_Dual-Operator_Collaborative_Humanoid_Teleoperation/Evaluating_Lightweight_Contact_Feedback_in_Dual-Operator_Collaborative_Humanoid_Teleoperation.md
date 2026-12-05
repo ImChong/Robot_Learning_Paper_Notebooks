@@ -29,7 +29,8 @@ original_check_scope: arXiv v1 LaTeX 源码全文（摘要、第 I–VIII 节、
 | PDF | [下载](https://arxiv.org/pdf/2610.24257) |
 | 项目页 | [xrt-teleop.github.io](https://xrt-teleop.github.io)（含 system / study / viewer 三页） |
 | 源码 | [proj_XRT](https://github.com/Euler-Rodrigues-Lab/proj_XRT)（G1 + Inspire 手的 XRT 应用与论文用的实验栈）· [XRT-Client](https://github.com/Euler-Rodrigues-Lab/XRT-Client)（Quest 3 头显端 Unity 应用，MIT）· [XRT_devices](https://github.com/Euler-Rodrigues-Lab/XRT_devices)（WebRTC 接收端）· [g1_teleop](https://github.com/Euler-Rodrigues-Lab/g1_teleop) + [geo_kin_core](https://github.com/Euler-Rodrigues-Lab/geo_kin_core)（SEW-Mimic 重定向）；实验录像不公开 |
-| **发布时间** | 2026-10-16（arXiv v1；文中注明投稿 ICRA 2027） |
+| **发布时间** | 2026-10-16（arXiv v1） |
+| **投稿状态** | 文中注明投稿 ICRA 2027 |
 
 **作者**：Austin Graves、Chuizheng Kong、Yunho Cho、Yuanshao Yang、Advaith Nidumukkala、Shreyas Kousik、Mohsen Moghaddam（佐治亚理工 Symbiotic and Augmented Intelligence Lab、Robot Danger Lab）。
 

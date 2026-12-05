@@ -92,7 +92,7 @@ $$w(s)=\min\Bigl(w _ {\mathrm{static}}(s),\;\mathrm{clip}\bigl(2\max(0,\,d(s)-r_
 
 - **侧步比例**：$w _ {sh}$ 是正面宽度（约肩宽），$w _ {dp}$ 是身体前后厚度。$w\ge w _ {sh}$ 时 $\rho=0$（正面走），$w\le w _ {dp}$ 时 $\rho=1$（完全侧身），中间 $\rho=1-S(w;w _ {dp},w _ {sh})$，$S$ 是先归一化到 $[0,1]$ 再套三次 smoothstep $S(t)=t^2(3-2t)$。两端斜率为 0，所以宽度跨过阈值时朝向曲线仍是 $C^1$，进出窄段不会有转角上的折点。
 - **期望朝向**：$\theta _ {\mathrm{des}}=\psi(s)+\sigma\cdot\frac{\pi}{2}\cdot\rho(s)$，$\psi$ 是路径切向角。侧哪一边 $\sigma\in\{\pm1\}$ 在窄段开始时按「离当前朝向转得更少」选一次，再用**迟滞锁存**：$\rho$ 超过进入阈值后冻结 $\sigma$，直到 $\rho$ 降到更低的释放阈值，避免宽度在阈值附近抖动时左右来回换。也可以按路径曲率或行人在哪一侧给 $\sigma$ 加偏好，锁存后局部重规划不翻转。
-- **速度命令**：把机器人投影到路径上得到 $s$ 和带符号横向误差 $e _ {lat}$；前进速度 $v$ 从巡航值起、近目标时减、$\rho$ 大时再减（越窄越慢）。世界系期望速度 $\mathbf{v}_w=v\,\mathbf{t}(s)-k _ {lat}e _ {lat}\mathbf{n}(s)$（过渡中途可加大 $k _ {lat}$ 保持居中），转到机体系得 $(v_x,v_y)=\mathbf{R}(\mathrm{yaw})^\top\mathbf{v}_w$，偏航角速度 $\omega_z=\mathrm{clip}(k_\theta\,\mathrm{wrap}(\theta _ {\mathrm{des}}-\mathrm{yaw}),\pm\omega _ {\max})$。最后加限速率、低通，以及死区：一旦进入侧步（或正面）就保持最小的 $ \mid v_y \mid $（或 $v_x$），过渡时命令不会在 0 附近来回抖。
+- **速度命令**：把机器人投影到路径上得到 $s$ 和带符号横向误差 $e _ {lat}$；前进速度 $v$ 从巡航值起、近目标时减、$\rho$ 大时再减（越窄越慢）。世界系期望速度 $\mathbf{v} _ w=v\,\mathbf{t}(s)-k _ {lat}e _ {lat}\mathbf{n}(s)$（过渡中途可加大 $k _ {lat}$ 保持居中），转到机体系得 $(v_x,v_y)=\mathbf{R}(\mathrm{yaw})^\top\mathbf{v} _ w$，偏航角速度 $\omega_z=\mathrm{clip}(k _ \theta\,\mathrm{wrap}(\theta _ {\mathrm{des}}-\mathrm{yaw}),\pm\omega _ {\max})$。最后加限速率、低通，以及死区：一旦进入侧步（或正面）就保持最小的 $ \mid v_y \mid $（或 $v_x$），过渡时命令不会在 0 附近来回抖。
 
 ### 4. 侧步增强的 AMP 行走先验（第 III-D 节）
 

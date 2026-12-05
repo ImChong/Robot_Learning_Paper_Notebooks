@@ -125,7 +125,7 @@ $$
 \mathcal{L}_{\text{NCE}} = - \mathbb{E}_{t}\left[ \log \frac{\exp(\text{sim}(z_t, z^*_t)/\tau)}{\sum_{j} \exp(\text{sim}(z_t, z^*_j)/\tau)} \right]
 $$
 
-其中 $z_t = f_\theta(o _ {t-H:t})$ 是 actor 由历史本体感知编出的潜变量，$z^{\ast}_t = f_\phi(s^{\ast}_t)$ 是 privileged encoder 由特权状态编出的潜变量，$\text{sim}$ 通常是余弦相似度，$\tau$ 是温度超参。
+其中 $z_t = f _ \theta(o _ {t-H:t})$ 是 actor 由历史本体感知编出的潜变量，$z^{\ast} _ t = f _ \phi(s^{\ast} _ t)$ 是 privileged encoder 由特权状态编出的潜变量，$\text{sim}$ 通常是余弦相似度，$\tau$ 是温度超参。
 
 **关键设计点**：
 

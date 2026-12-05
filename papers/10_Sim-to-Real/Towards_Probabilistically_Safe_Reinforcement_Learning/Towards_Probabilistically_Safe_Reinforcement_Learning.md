@@ -2,6 +2,7 @@
 layout: paper
 title: "Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots"
 zhname: "迈向概率安全强化学习：理论与人形及飞行机器人部署"
+category: "仿真到现实"
 arxiv: "2611.19616"
 original_check: partial
 original_check_date: 2026-11-24
@@ -12,14 +13,19 @@ original_check_scope: "官方 HTML 正文主要方法、实验与结论；附录
 **通过约束梯度流修正策略更新方向，使任务优化兼顾轨迹级安全。**
 
 > 📅 总结日期：2026-11-24
+>
+> 🏷️ 板块：10 Sim-to-Real · 概率安全强化学习 · 约束梯度流
 
 ## 📋 基本信息
 
-- 作者：Pol Mestres、Varun Gabbita、Jason H.K. Siu、Sergio A. Esteban、Hampus Serneke、Joel W. Burdick、Aaron D. Ames（Caltech）
-- 发表：2026-11-14，arXiv v1 预印本
-- 模块：10 Sim-to-Real
-- 原文：[HTML](https://arxiv.org/html/2611.19616v1) · [PDF](https://arxiv.org/pdf/2611.19616) · [摘要](https://arxiv.org/abs/2611.19616)
-- 核验：HTML 主要正文已阅读；附录未完整核验；PDF 未独立复核；项目页与专用公开源码未确认，故不绘制源码时序图。
+| 项目 | 内容 |
+|---|---|
+| **作者** | Pol Mestres、Varun Gabbita、Jason H.K. Siu、Sergio A. Esteban、Hampus Serneke、Joel W. Burdick、Aaron D. Ames（Caltech） |
+| **发布时间** | 2026-11-14（arXiv v1） |
+| **发表状态** | arXiv v1 预印本 |
+| **模块** | 10 Sim-to-Real |
+| **论文** | [HTML](https://arxiv.org/html/2611.19616v1) · [PDF](https://arxiv.org/pdf/2611.19616) · [摘要](https://arxiv.org/abs/2611.19616) |
+| **核验** | HTML 主要正文已阅读；附录未完整核验；PDF 未独立复核；项目页与专用公开源码未确认，故不绘制源码时序图 |
 
 ## ❓ 研究问题
 

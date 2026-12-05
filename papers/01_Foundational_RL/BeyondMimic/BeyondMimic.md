@@ -659,7 +659,7 @@ self.body_quat_relative_w = quat_mul(delta_ori_w, self.body_quat_w)
 self.body_pos_relative_w = delta_pos_w + quat_apply(delta_ori_w, self.body_pos_w - anchor_pos_w_repeat)
 ```
 
-和 S1 的 $p^{des}_b = p_\Delta + R_\Delta (p^{ref}_b - p^{ref} _ {anchor})$、$R^{des}_b = R_\Delta R^{ref}_b$ 逐项对应。速度奖励用的是 `body_lin_vel_w` / `body_ang_vel_w`（参考的世界系速度，不转），即 $\mathcal{V}^{des}_b = \mathcal{V}^{ref}_b$。
+和 S1 的 $p^{des} _ b = p _ \Delta + R _ \Delta (p^{ref} _ b - p^{ref} _ {anchor})$、$R^{des} _ b = R _ \Delta R^{ref} _ b$ 逐项对应。速度奖励用的是 `body_lin_vel_w` / `body_ang_vel_w`（参考的世界系速度，不转），即 $\mathcal{V}^{des} _ b = \mathcal{V}^{ref} _ b$。
 
 <h3 id="src-3-奖励">3. 奖励（`tracking_env_cfg.py` 的 `RewardsCfg`）</h3>
 

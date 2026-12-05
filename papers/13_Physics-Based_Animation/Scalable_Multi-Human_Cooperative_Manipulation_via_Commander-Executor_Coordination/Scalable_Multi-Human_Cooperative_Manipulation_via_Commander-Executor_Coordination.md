@@ -26,7 +26,7 @@ original_check_scope: "核对 arXiv 摘要元数据及可访问的论文图表�
 | 中文标题 | 基于指挥者与执行者协同的可扩展多人合作操作 |
 | 作者 | Buzhen Huang、Xingchen Wu、Yuanwang Yang、Chenyi Xie、Kun Li |
 | 机构 | 天津大学（Tianjin University） |
-| 发表 | arXiv 预印本，首次提交 2026-10-10 |
+| **发布时间** | 2026-10-10（arXiv v1） |
 | 原文 | [arXiv](https://arxiv.org/abs/2610.14911) · [PDF](https://arxiv.org/pdf/2610.14911) · [HTML](https://arxiv.org/html/2610.14911) |
 | 论文图表 | [可访问的图表及表格镜像](https://thelatestinai.com/papers/2610.14911) |
 | 源码 | 论文摘要注明将于 [TJU-3DV/Co-Manipulation](https://github.com/TJU-3DV/Co-Manipulation) 公开；**未核实到已发布的可审阅实现** |

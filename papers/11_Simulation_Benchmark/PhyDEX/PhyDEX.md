@@ -2,6 +2,7 @@
 layout: paper
 title: "PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity"
 zhname: "PhyDEX：基于动态外在灵巧性的视觉语言动作模型物理推理基准"
+category: "仿真与基准"
 arxiv: "2611.26565"
 original_check: partial
 original_check_date: 2026-11-25
@@ -12,15 +13,20 @@ original_check_scope: "官方 HTML v1 第 1–5 节及表 1–4、项目页；PD
 **以超出机械臂工作空间的投掷任务检验 VLA 对物体物理属性的推理能力。**
 
 > 📅 总结日期：2026-11-25
+>
+> 🏷️ 板块：11 Simulation Benchmark · 物理推理基准 · VLA · 动态操作
 
 ## 📋 基本信息
 
-- 作者：Hao Vo、Taisei Hanyu、Yuki Ikebe、Pham Tri Quang、Sreevenkata Anjani Tishita Godavarthi、Nghi D. Q. Bui、Daniel Sonntag、Chase Rainwater、Duy Minh Ho Nguyen、Anh Nguyen、Ngan Le。
-- 发表：2026-11-19，arXiv v1 预印本。
-- 模块：11 Simulation Benchmark。
-- 原文：[摘要](https://arxiv.org/abs/2611.26565) · [HTML](https://arxiv.org/html/2611.26565v1) · [PDF](https://arxiv.org/pdf/2611.26565)。
-- [官方项目页](https://uark-aicv.github.io/PhyDEX/)。
-- 核验状态：HTML 正文第 1–5 节及实验表已阅读；PDF 与附录未独立复核；项目页于 2026-11-25 标注代码和数据 Coming soon，故无源码时序图。
+| 项目 | 内容 |
+|---|---|
+| **作者** | Hao Vo、Taisei Hanyu、Yuki Ikebe、Pham Tri Quang、Sreevenkata Anjani Tishita Godavarthi、Nghi D. Q. Bui、Daniel Sonntag、Chase Rainwater、Duy Minh Ho Nguyen、Anh Nguyen、Ngan Le |
+| **发布时间** | 2026-11-19（arXiv v1） |
+| **发表状态** | arXiv v1 预印本 |
+| **模块** | 11 Simulation Benchmark |
+| **论文** | [摘要](https://arxiv.org/abs/2611.26565) · [HTML](https://arxiv.org/html/2611.26565v1) · [PDF](https://arxiv.org/pdf/2611.26565) |
+| **项目主页** | [官方项目页](https://uark-aicv.github.io/PhyDEX/) |
+| **核验状态** | HTML 正文第 1–5 节及实验表已阅读；PDF 与附录未独立复核；项目页于 2026-11-25 标注代码和数据 Coming soon，故无源码时序图 |
 
 ## ❓ 研究问题
 

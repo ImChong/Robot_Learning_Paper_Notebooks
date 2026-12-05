@@ -77,7 +77,7 @@ original_check_scope: arXiv v1 正文全文（第 I–VI 节、式 1–11、表 
 
 球与 $K = 10$ 个关键部位（头、躯干、两臂上下段、两腿上下段）都近似成球体，安全半径 $R^i _ {\mathrm{safe}} = R^o + R^i + m$，余量 $m = 0.5$ m。设 $\Delta\mathbf p$、$\mathbf w$ 为部位到球的相对位置与相对速度：
 
-- **预测威胁 $S^i$**（预测视界 $H = 3$ s，恒速外推）：最近点时刻 $\tau^{\ast} = -\Delta\mathbf p^\top \mathbf w / \lVert\mathbf w\rVert^2$，只在 $0 < \tau^{\ast} < H$ 时有效（球已远离或太远不算）；最近距离 $d^{\ast} = \lVert\Delta\mathbf p + \tau^{\ast}\mathbf w\rVert$，还差 $\delta = \max(0, R _ {\mathrm{safe}} - d^{\ast})$；在 $\tau^{\ast}$ 内挪开 $\delta$ 需要的加速度 $a^{\mathrm{req}} = 2\delta / \tau^{*2}$，威胁 $S = 1 - \exp[-(a^{\mathrm{req}}/a _ {\mathrm{ref}})^2]$，$a _ {\mathrm{ref}} = 2\ \mathrm{m/s^2}$。一个数同时编码了「几何上会不会撞」「还剩多久」「要多使劲」；
+- **预测威胁 $S^i$**（预测视界 $H = 3$ s，恒速外推）：最近点时刻 $\tau^{\ast} = -\Delta\mathbf p^\top \mathbf w / \lVert\mathbf w\rVert^2$，只在 $0 < \tau^{\ast} < H$ 时有效（球已远离或太远不算）；最近距离 $d^{\ast} = \lVert\Delta\mathbf p + \tau^{\ast}\mathbf w\rVert$，还差 $\delta = \max(0, R _ {\mathrm{safe}} - d^{\ast})$；在 $\tau^{\ast}$ 内挪开 $\delta$ 需要的加速度 $a^{\mathrm{req}} = 2\delta / \tau^{\ast 2}$，威胁 $S = 1 - \exp[-(a^{\mathrm{req}}/a _ {\mathrm{ref}})^2]$，$a _ {\mathrm{ref}} = 2\ \mathrm{m/s^2}$。一个数同时编码了「几何上会不会撞」「还剩多久」「要多使劲」；
 - **近场威胁 $D^i$**：只看当前间隙 $c = \lVert\Delta\mathbf p\rVert - R _ {\mathrm{safe}}$，$D = \exp[-(\max(c,0)/\sigma _ {\mathrm{near}})^2]$，$\sigma _ {\mathrm{near}} = 0.5$ m，球进了安全区就是 1。
 
 ### 3. 奖励（表 I）
@@ -180,7 +180,7 @@ flowchart TB
 
 设球正对躯干飞来、横向偏 0.1 m，相对速度 6 m/s；球半径 0.1 m、躯干球半径取 0.15 m（假设），安全半径 $R _ {\mathrm{safe}} = 0.1 + 0.15 + 0.5 = 0.75$ m。最近距离 $d^{\ast} = 0.1$ m，还差 $\delta = 0.65$ m。
 
-| 球现在在前方 | $\tau^{\ast}$ | $a^{\mathrm{req}} = 2\delta/\tau^{*2}$ | $S = 1 - e^{-(a/2)^2}$ |
+| 球现在在前方 | $\tau^{\ast}$ | $a^{\mathrm{req}} = 2\delta/\tau^{\ast 2}$ | $S = 1 - e^{-(a/2)^2}$ |
 |---|---|---|---|
 | 3 m | 0.5 s | 5.2 m/s² | 0.9988 |
 | 9 m | 1.5 s | 0.578 m/s² | 0.080 |

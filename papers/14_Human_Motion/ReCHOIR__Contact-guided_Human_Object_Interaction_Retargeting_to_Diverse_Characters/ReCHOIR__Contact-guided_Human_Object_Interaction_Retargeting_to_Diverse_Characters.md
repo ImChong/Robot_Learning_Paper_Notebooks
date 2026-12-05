@@ -26,8 +26,8 @@ original_check_scope: "官方 arXiv PDF v1 共 23 页，正文第 1–6 节、�
 | 英文标题 | ReCHOIR: Contact-guided Human Object Interaction Retargeting to Diverse Characters |
 | 作者 | Chaelin Kim、Seokhyeon Hong、Kwan Yun、Soojin Choi、Inseo Jang、Junyong Noh |
 | 单位 | KAIST Visual Media Lab |
-| 发表 | SIGGRAPH Asia 2026（Journal Track）；ACM Transactions on Graphics 45(6), Article 261 |
-| 首次公开 | arXiv v1：2026-09-10 |
+| **期刊 / 会议** | SIGGRAPH Asia 2026（Journal Track）；ACM Transactions on Graphics 45(6), Article 261 |
+| **发布时间** | 2026-09-10（arXiv v1），SIGGRAPH Asia 2026 |
 | 论文 | [arXiv](https://arxiv.org/abs/2609.10982) · [PDF](https://arxiv.org/pdf/2609.10982) · [ACM DOI](https://doi.org/10.1145/3842567) |
 | HTML | [arXiv 实验性 HTML](https://arxiv.org/html/2609.10982)：本次访问失败，未据此核验 |
 | 项目主页 | [ReCHOIR](https://cherry-leki.github.io/projects/ReCHOIR/) |

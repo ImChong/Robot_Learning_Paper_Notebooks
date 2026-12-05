@@ -2,6 +2,7 @@
 layout: paper
 title: "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers"
 zhname: "MixReact：基于离散连续混合 Transformer 的多模态物理人形反应控制"
+category: "物理动画"
 arxiv: "2611.26218"
 original_check: partial
 original_check_date: 2026-11-27
@@ -12,14 +13,18 @@ original_check_scope: "依据本日此前获取的官方 HTML v2 与项目资料
 **以离散反应规划、连续运动预测和物理闭环跟踪连接多模态条件与人形角色控制。**
 
 > 📅 总结日期：2026-11-27
+>
+> 🏷️ 板块：13 Physics-Based Animation · 多模态反应控制 · 混合 Transformer
 
 ## 📋 基本信息
 
-- 团队：上海科技大学；完整作者名单本次未能重新核实。
-- 发表：2026-11-19，arXiv 预印本；此前记录 v2 更新于 2026-11-24。
-- 模块：13 Physics-Based Animation
-- 论文：[arXiv](https://arxiv.org/abs/2611.26218) · [HTML v2](https://arxiv.org/html/2611.26218v2)
-- 核验状态：此前获取 HTML v2 与项目资料，本次重访失败；PDF 未核验；项目页地址本次未能复核；此前资料述源码将来发布，当前公开实现未确认。
+| 项目 | 内容 |
+|---|---|
+| **团队** | 上海科技大学（完整作者名单本次未能重新核实） |
+| **发布时间** | 2026-11-19（arXiv v1）；v2 2026-11-24 |
+| **模块** | 13 Physics-Based Animation |
+| **论文** | [arXiv](https://arxiv.org/abs/2611.26218) · [HTML v2](https://arxiv.org/html/2611.26218v2) |
+| **核验状态** | 此前获取 HTML v2 与项目资料，本次重访失败；PDF 未核验；项目页地址本次未能复核；此前资料述源码将来发布，当前公开实现未确认 |
 
 ## ❓ 研究问题
 

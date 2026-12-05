@@ -2,6 +2,7 @@
 layout: paper
 title: "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation"
 zhname: "PGX：长时序人形移动操作的物理约束执行"
+category: "运动操作与全身控制"
 arxiv: "2611.26596"
 original_check: done
 original_check_date: 2026-11-29
@@ -11,13 +12,20 @@ original_check_scope: "官方 HTML v1 I–V 节及项目主页；PDF 未独立�
 # PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation
 **将任务阶段管理与空间精度控制交给显式执行器，使 VLA 专注于局部操作技能。**
 
+> 📅 总结日期：2026-11-29
+>
+> 🏷️ 板块：04 Loco-Manipulation and WBC · 长时序移动操作 · 分层执行 · VLA
+
 ## 📋 基本信息
 
-- 作者：Kai Lu、Chenyang Ma、Ioannis Havoutis（牛津大学）
-- 日期：2026-11-19，arXiv v1 预印本
-- 模块：04 Loco-Manipulation and WBC
-- 来源：[摘要](https://arxiv.org/abs/2611.26596) · [HTML](https://arxiv.org/html/2611.26596v1) · [项目主页与演示视频](https://kl-research.github.io/pgx/)
-- 核验：2026-11-29 阅读 HTML 正文 I–V 节；PDF 未独立复核；项目页未提供专用源码链接，公开实现未确认。
+| 项目 | 内容 |
+|---|---|
+| **作者** | Kai Lu、Chenyang Ma、Ioannis Havoutis（牛津大学） |
+| **发布时间** | 2026-11-19（arXiv v1） |
+| **发表状态** | arXiv v1 预印本 |
+| **模块** | 04 Loco-Manipulation and WBC |
+| **论文与主页** | [摘要](https://arxiv.org/abs/2611.26596) · [HTML](https://arxiv.org/html/2611.26596v1) · [项目主页与演示视频](https://kl-research.github.io/pgx/) |
+| **核验** | 2026-11-29 阅读 HTML 正文 I–V 节；PDF 未独立复核；项目页未提供专用源码链接，公开实现未确认 |
 
 ## ❓ 研究问题
 

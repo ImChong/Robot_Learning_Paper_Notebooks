@@ -41,3 +41,49 @@ def test_idempotent_when_already_normalized():
     normalized, changed = normalize_kramdown_math_emphasis(content)
     assert changed is False
     assert normalized == content
+
+
+def test_paired_inline_underscores_movic_pattern():
+    content = (
+        "参考 $\\mathbf{r}^{\\mathrm{next}}_t\\in\\mathbb{R}^{52}$ 经 "
+        "$\\operatorname{MLP}_p,\\operatorname{MLP}_r$ 与共享 $\\operatorname{MLP}_\\theta$ 映射。\n"
+    )
+    normalized, changed = normalize_kramdown_math_emphasis(content)
+    assert changed is True
+    assert "\\mathbf{r}^{\\mathrm{next}} _ t" in normalized
+    assert "\\operatorname{MLP} _ p" in normalized
+    assert "\\operatorname{MLP} _ \\theta" in normalized
+    assert normalize_kramdown_math_emphasis(normalized) == (normalized, False)
+
+
+def test_paired_inline_underscores_caging_vln_patterns():
+    line_goal = (
+        "$C_{\\text{goal}}(\\mathbf{p})=\\lVert\\mathbf{p}-\\mathbf{p}_d\\rVert"
+        "+w_\\psi\\lVert\\Delta\\psi\\rVert-w_\\phi\\phi(\\mathbf{p})$\n"
+    )
+    norm_goal, changed_goal = normalize_kramdown_math_emphasis(line_goal)
+    assert changed_goal is True
+    assert "\\mathbf{p} _ d" in norm_goal
+    assert "w _ \\psi" in norm_goal
+    assert "w _ \\phi" in norm_goal
+    assert normalize_kramdown_math_emphasis(norm_goal) == (norm_goal, False)
+
+    line_safety = (
+        "$\\sum_k\\sum_i w_i[\\gamma h_i(\\mathbf{x}_k)-h_i(\\mathbf{x}_{k+1})"
+        "+\\varepsilon_{\\text{bar}}]_+$\n"
+    )
+    norm_safety, changed_safety = normalize_kramdown_math_emphasis(line_safety)
+    assert changed_safety is True
+    assert "\\mathbf{x} _ k" in norm_safety
+    assert "] _ +" in norm_safety
+    assert normalize_kramdown_math_emphasis(norm_safety) == (norm_safety, False)
+
+
+def test_unpaired_inline_underscores_and_code_untouched():
+    content = (
+        "单下标 $a_\\theta$ 与 $x_1 + x_2$ 以及 $\\mathbf{s}_n$ 和 $\\mathbf{S}_n$ 不配对。\n"
+        "行内代码 `$a_b$ 与 $\\mathbf{r}_t$` 及转义 $\\text{a\\_b}_1$ 不受影响。\n"
+    )
+    normalized, changed = normalize_kramdown_math_emphasis(content)
+    assert changed is False
+    assert normalized == content

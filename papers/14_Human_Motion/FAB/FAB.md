@@ -2,6 +2,7 @@
 layout: paper
 title: "Fast and Accurate Body Estimation in Pixels, World Space and Scenes"
 zhname: "FAB：像素、世界空间与场景中的快速准确人体估计"
+category: "人体动作分析与生成"
 arxiv: "2611.25801"
 original_check: partial
 original_check_date: 2026-11-28
@@ -11,13 +12,22 @@ original_check_scope: "HTML v1 主要正文、表 1/8、项目页及源码入口
 # Fast and Accurate Body Estimation in Pixels, World Space and Scenes
 **以人体表面点作为统一表示，连接视觉姿态估计、场景接触与人形机器人重定向。**
 
+> 📅 总结日期：2026-11-28
+>
+> 🏷️ 板块：14 Human Motion · 人体姿态估计 · 场景接触 · 动作重定向
+
 ## 📋 基本信息
 
-- 作者：Jinkun Cao（个人独立研究，非 Amazon FAR 职务项目）。
-- 日期：2026-11-19，arXiv v1 预印本。
-- 模块：14 Human Motion
-- 来源：[论文摘要](https://arxiv.org/abs/2611.25801) · [HTML](https://arxiv.org/html/2611.25801v1) · [项目主页](https://www.jinkuncao.com/FAB/) · [源码](https://github.com/noahcao/FAB)
-- 核验：HTML 主要正文及实验表已核对，PDF 未独立读取，附录未逐项核验；官方 README、pyproject.toml、demo.py、fab/cli.py、fab/entry.py 已读取，训练和求解器内部尚未完整审核。
+| 项目 | 内容 |
+|---|---|
+| **作者** | Jinkun Cao（个人独立研究，非 Amazon FAR 职务项目） |
+| **发布时间** | 2026-11-19（arXiv v1） |
+| **发表状态** | arXiv v1 预印本 |
+| **模块** | 14 Human Motion |
+| **论文** | [论文摘要](https://arxiv.org/abs/2611.25801) · [HTML](https://arxiv.org/html/2611.25801v1) |
+| **项目主页** | [jinkuncao.com/FAB](https://www.jinkuncao.com/FAB/) |
+| **源码** | [noahcao/FAB](https://github.com/noahcao/FAB) |
+| **核验** | HTML 主要正文及实验表已核对，PDF 未独立读取，附录未逐项核验；官方 README、pyproject.toml、demo.py、fab/cli.py、fab/entry.py 已读取，训练和求解器内部尚未完整审核 |
 
 ## ❓ 研究问题
 
