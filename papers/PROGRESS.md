@@ -1059,7 +1059,7 @@
 
 | #   | 论文                                                                                                                                                         | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1308  | [What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage](https://arxiv.org/abs/2611.27939) | 2026.11 |   | ⏳ 待读 |
+| 1308  | [What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage](https://arxiv.org/abs/2611.27939) ✅ [笔记](08_Navigation/What_Must_a_Model_Tell_a_Planner__Outcome_Interfaces_for_Risk-Aware_Planning_After_Robot_Damage/What_Must_a_Model_Tell_a_Planner__Outcome_Interfaces_for_Risk-Aware_Planning_After_Robot_Damage.md) | 2026.11 |   | ✅ 已总结 |
 | 1309  | [NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation](https://arxiv.org/abs/2611.27499) | 2026.11 |   | ⏳ 待读 |
 | 1269  | [X-Nav Technical Report: Real-World Long-Horizon Indoor-to-Outdoor Navigation on a Humanoid Robot](https://arxiv.org/abs/2611.17598) | 2026.11 |  | ⏳ 待读 |
 | 1233  | [LHNav: Long-Horizon Humanoid Navigation via Multirate Coordination and Physics-Grounded Action Data](https://arxiv.org/abs/2611.12136) ✅ [笔记](08_Navigation/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data.md) | 2026.11 |  | ✅ 已总结 |
