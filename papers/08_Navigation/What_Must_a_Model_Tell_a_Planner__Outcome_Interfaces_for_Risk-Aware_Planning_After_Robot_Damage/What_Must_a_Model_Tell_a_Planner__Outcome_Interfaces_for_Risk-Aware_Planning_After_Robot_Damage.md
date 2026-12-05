@@ -26,7 +26,8 @@ original_check_scope: "arXiv abs/HTML v1（正文 1–5 节、附录 A–E、式
 | **英文标题** | What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage |
 | **作者** | Hassan Iqbal、Krishna Kumar |
 | **机构** | The University of Texas at Austin（德克萨斯大学奥斯汀分校） |
-| **发表时间** | 2026-11-20（arXiv v1）；CoRL 2026 Workshop “Do Robots Need World Models?” 录用 |
+| **发布时间** | 2026-11-20（arXiv v1），CoRL 2026 Workshop |
+| **收录说明** | CoRL 2026 Workshop “Do Robots Need World Models?” 录用 |
 | **论文** | [arXiv](https://arxiv.org/abs/2611.27939) · [PDF v1（11 页）](https://arxiv.org/pdf/2611.27939) · [HTML v1](https://arxiv.org/html/2611.27939v1) |
 | **项目主页** | 未发现公开项目主页（截至 2026-12-05，论文全文与 arXiv 页面均未提供项目页链接，网页检索未见官方发布页） |
 | **代码** | 未发现公开源码仓库（截至 2026-12-05，论文全文未附代码链接，检索 GitHub 及作者/实验室组织 `kks32`、`geoelements` 均无对应仓库，故不绘制源码运行时序图） |

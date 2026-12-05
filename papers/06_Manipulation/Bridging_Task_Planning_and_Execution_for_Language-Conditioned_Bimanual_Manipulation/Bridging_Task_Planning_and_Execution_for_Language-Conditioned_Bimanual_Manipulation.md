@@ -26,7 +26,7 @@ original_check_scope: "官方 arXiv PDF v1 全 8 页，正文 I–V、表 I–IV
 | 中文标题 | 连接语言条件双臂操作的任务规划与实际执行 |
 | 作者 | Emanuele Cuzzocrea、Giuseppina Iannotti（共同一作）、Luca Rossini、Arturo Laurenzi、Nikos Tsagarakis |
 | 机构 | 意大利技术研究院 IIT；热那亚大学 |
-| 发表 | 2026-11-09 arXiv v1；Humanoids 2026 录用 |
+| **发布时间** | 2026-11-09（arXiv v1），Humanoids 2026 |
 | 论文 | [arXiv](https://arxiv.org/abs/2611.12409) · [PDF v1](https://arxiv.org/pdf/2611.12409) · [HTML（官方入口，当前未能读取）](https://arxiv.org/html/2611.12409) |
 | 项目主页 | [Bridging Planning and Execution](https://advrhumanoids.github.io/bridging-planning-execution/)（有演示视频） |
 | 官方源码 | 截至 2026-11-20 未从已核对的论文及项目页确认可审阅的实现仓库；不编造源码运行时序图 |

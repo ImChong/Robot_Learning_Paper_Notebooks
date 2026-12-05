@@ -24,7 +24,7 @@ original_check_scope: "官方 arXiv HTML v1 正文 I–V 节、方法、实验�
 | 英文标题 | A Unified Inertial Encoder for Human and Humanoid Motion |
 | 作者 | Yutian Chen、Shibo Zhao、Rocky Duan、Karen Liu、Carmelo Sferrazza、Guanya Shi、Yuheng Qiu、Koushil Sreenath |
 | 机构 | Amazon FAR、UC Berkeley、Stanford University、Carnegie Mellon University |
-| 发表 | arXiv:2611.10137v1，2026-11-06，预印本 |
+| **发布时间** | 2026-11-06（arXiv v1） |
 | 论文 | [arXiv](https://arxiv.org/abs/2611.10137) · [HTML v1](https://arxiv.org/html/2611.10137v1) · [PDF](https://arxiv.org/pdf/2611.10137) |
 | 项目 | [官方项目页](https://unified-inertial-encoder.github.io/) |
 | 代码 | [amazon-far/Unified-Inertial-Encoder](https://github.com/amazon-far/Unified-Inertial-Encoder)（Apache-2.0） |

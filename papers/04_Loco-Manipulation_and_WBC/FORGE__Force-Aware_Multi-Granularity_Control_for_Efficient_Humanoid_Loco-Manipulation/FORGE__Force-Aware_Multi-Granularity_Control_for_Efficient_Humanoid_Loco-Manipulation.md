@@ -26,7 +26,7 @@ original_check_scope: "arXiv HTML v1 正文 I–V 节、公式 (1)–(6)、表 I
 | 英文标题 | FORGE: Force-Aware Multi-Granularity Control for Efficient Humanoid Loco-Manipulation |
 | 作者 | Liangjun Xing、Ke Fan、Kailin Li、Bin Wang、Xiaojie Niu、Qingwei Ben、Jiafei Cao、Wei Yao、Yebin Liu、Jingbo Wang、Weinan Zhang |
 | 机构 | 上海人工智能实验室、清华大学、浙江大学、上海交通大学、香港中文大学 |
-| 发表 | 2026-11-12 首次提交；arXiv 预印本 v1 |
+| **发布时间** | 2026-11-12（arXiv v1） |
 | 论文 | [arXiv](https://arxiv.org/abs/2611.17142) · [HTML v1](https://arxiv.org/html/2611.17142v1) · [PDF](https://arxiv.org/pdf/2611.17142) |
 | 项目 | [FORGE 官方项目页](https://bb0928.github.io/forge/) |
 | 代码 | [bb0928/FORGE](https://github.com/bb0928/FORGE)；已核对公开训练/评估入口与任务环境，**未运行** |

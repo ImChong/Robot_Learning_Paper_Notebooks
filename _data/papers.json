@@ -1317,6 +1317,8 @@
         ],
         "health_label_zh": "笔记健康度 3/6，缺：阅读骨架、动画讲解、讲解视频",
         "health_label_en": "Note health 3/6; missing: reading skeleton, explainer animation, explainer video",
+        "published_date_zh": "2026年11月19日（arXiv v1）",
+        "published_date_en": "Nov 19, 2026 (arXiv v1)",
         "zhname": "PGX：长时序人形移动操作的物理约束执行",
         "zh_title": "PGX：长时序人形移动操作的物理约束执行"
       },
@@ -1334,6 +1336,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月12日（arXiv v1）",
+        "published_date_en": "Nov 12, 2026 (arXiv v1)",
         "zhname": "FORGE：面向高效人形移动操作的力感知多粒度控制",
         "zh_title": "FORGE：面向高效人形移动操作的力感知多粒度控制"
       },
@@ -3007,6 +3011,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月9日（arXiv v1），Humanoids 2026",
+        "published_date_en": "Nov 9, 2026 (arXiv v1), Humanoids 2026",
         "zhname": "连接语言条件双臂操作的任务规划与实际执行",
         "zh_title": "连接语言条件双臂操作的任务规划与实际执行"
       },
@@ -4333,8 +4339,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
-        "published_date_zh": "2026年10月16日（arXiv v1；文中注明投稿 ICRA 2027）",
-        "published_date_en": "Oct 16, 2026 (arXiv v1; 文中注明投稿 ICRA 2027)",
+        "published_date_zh": "2026年10月16日（arXiv v1）",
+        "published_date_en": "Oct 16, 2026 (arXiv v1)",
         "zhname": "XRT：双操作员协作人形遥操作中的轻量接触反馈评估",
         "zh_title": "XRT：双操作员协作人形遥操作中的轻量接触反馈评估"
       },
@@ -4392,6 +4398,8 @@
         ],
         "health_label_zh": "笔记健康度 3/6，缺：原文核验、动画讲解、讲解视频",
         "health_label_en": "Note health 3/6; missing: full-text check, explainer animation, explainer video",
+        "published_date_zh": "2026年9月30日（arXiv v1）",
+        "published_date_en": "Sep 30, 2026 (arXiv v1)",
         "zhname": "NEXUS：面向地形自适应遥操作的感知式全身控制",
         "zh_title": "NEXUS：面向地形自适应遥操作的感知式全身控制"
       },
@@ -5085,6 +5093,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月25日（arXiv v1）",
+        "published_date_en": "Nov 25, 2026 (arXiv v1)",
         "zhname": "RIPPLE：弹性地形上的人形机器人仿真到现实控制",
         "zh_title": "RIPPLE：弹性地形上的人形机器人仿真到现实控制"
       },
@@ -5101,6 +5111,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月12日（arXiv v1）",
+        "published_date_en": "Nov 12, 2026 (arXiv v1)",
         "zhname": "MotionSkill：从双足运动视频到跨机体控制",
         "zh_title": "MotionSkill：从双足运动视频到跨机体控制"
       },
@@ -5656,6 +5668,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月20日（arXiv v1），CoRL 2026 Workshop",
+        "published_date_en": "Nov 20, 2026 (arXiv v1), CoRL 2026 Workshop",
         "zhname": "模型应当向规划器传递什么？机器人受损后风险感知规划的结果接口",
         "zh_title": "模型应当向规划器传递什么？机器人受损后风险感知规划的结果接口"
       },
@@ -5665,7 +5679,6 @@
         "url": "/papers/08_Navigation/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data/LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data.html",
         "dir": "LHNav__Long-Horizon_Humanoid_Navigation_via_Multirate_Coordination_and_Physics-Grounded_Action_Data",
         "arxiv": "2611.12136",
-        "has_open_source": true,
         "health_score": 4,
         "health_gaps": [
           "animation",
@@ -5673,6 +5686,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月9日（arXiv v1）",
+        "published_date_en": "Nov 9, 2026 (arXiv v1)",
         "zhname": "LHNav：基于多速率协同与物理约束动作数据的长程人形导航",
         "zh_title": "LHNav：基于多速率协同与物理约束动作数据的长程人形导航"
       },
@@ -5690,8 +5705,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
-        "published_date_zh": "2026年11月3日（arXiv v1，cs.RO，CC BY 4.0）；LaTeX 首页注明 Accepted to IEEE-RAS Humanoids 2026",
-        "published_date_en": "Nov 3, 2026 (arXiv v1, cs.RO, CC BY 4.0); LaTeX 首页注明 Accepted to IEEE-RAS Humanoids 2026",
+        "published_date_zh": "2026年11月3日（arXiv v1），IEEE-RAS Humanoids 2026",
+        "published_date_en": "Nov 3, 2026 (arXiv v1), IEEE-RAS Humanoids 2026",
         "zhname": "Caging VLN：用屏障函数认证的足式机器人视觉语言导航安全架构",
         "zh_title": "Caging VLN：用屏障函数认证的足式机器人视觉语言导航安全架构"
       },
@@ -6286,7 +6301,7 @@
         "path": "papers/09_State_Estimation/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion.md",
         "url": "/papers/09_State_Estimation/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion.html",
         "dir": "A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion",
-        "arxiv": "2611.10137v1",
+        "arxiv": "2611.10137",
         "has_open_source": true,
         "health_score": 4,
         "health_gaps": [
@@ -6295,6 +6310,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月6日（arXiv v1）",
+        "published_date_en": "Nov 6, 2026 (arXiv v1)",
         "zhname": "面向人体与人形机器人运动的统一惯性编码器",
         "zh_title": "面向人体与人形机器人运动的统一惯性编码器"
       },
@@ -6723,6 +6740,8 @@
         ],
         "health_label_zh": "笔记健康度 2/6，缺：原文核验、动画讲解、讲解视频、具体实例",
         "health_label_en": "Note health 2/6; missing: full-text check, explainer animation, explainer video, worked example",
+        "published_date_zh": "2026年11月14日（arXiv v1）",
+        "published_date_en": "Nov 14, 2026 (arXiv v1)",
         "zhname": "迈向概率安全强化学习：理论与人形及飞行机器人部署",
         "zh_title": "迈向概率安全强化学习：理论与人形及飞行机器人部署"
       },
@@ -7166,6 +7185,7 @@
         "url": "/papers/12_Hardware_Design/QDD-MM/QDD-MM.html",
         "dir": "QDD-MM",
         "arxiv": "2611.24279",
+        "has_open_source": true,
         "health_score": 3,
         "health_gaps": [
           "skeleton",
@@ -7174,6 +7194,8 @@
         ],
         "health_label_zh": "笔记健康度 3/6，缺：阅读骨架、动画讲解、讲解视频",
         "health_label_en": "Note health 3/6; missing: reading skeleton, explainer animation, explainer video",
+        "published_date_zh": "2026年11月18日（arXiv v1），IEEE-RAS Humanoids 2026",
+        "published_date_en": "Nov 18, 2026 (arXiv v1), IEEE-RAS Humanoids 2026",
         "zhname": "QDD-MM：面向腱驱动机器人的紧凑开源准直驱肌肉模块",
         "zh_title": "QDD-MM：面向腱驱动机器人的紧凑开源准直驱肌肉模块"
       },
@@ -7190,6 +7212,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月3日（arXiv v1）",
+        "published_date_en": "Nov 3, 2026 (arXiv v1)",
         "zhname": "PACT：面向腱绳驱动机器人手的姿态鲁棒驱动协同设计",
         "zh_title": "PACT：面向腱绳驱动机器人手的姿态鲁棒驱动协同设计"
       },
@@ -7654,6 +7678,8 @@
         ],
         "health_label_zh": "笔记健康度 2/6，缺：阅读骨架、原文核验、动画讲解、讲解视频",
         "health_label_en": "Note health 2/6; missing: reading skeleton, full-text check, explainer animation, explainer video",
+        "published_date_zh": "2026年11月19日（arXiv v1）",
+        "published_date_en": "Nov 19, 2026 (arXiv v1)",
         "zhname": "PhyDEX：基于动态外在灵巧性的视觉语言动作模型物理推理基准",
         "zh_title": "PhyDEX：基于动态外在灵巧性的视觉语言动作模型物理推理基准"
       },
@@ -7671,8 +7697,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
-        "published_date_zh": "2026年10月22日（arXiv v1）",
-        "published_date_en": "Oct 22, 2026 (arXiv v1)",
+        "published_date_zh": "2026年10月22日（arXiv v1）；v4 2026年10月28日",
+        "published_date_en": "Oct 22, 2026 (arXiv v1); v4 Oct 28, 2026",
         "zhname": "LocoManiLab：人形移动操作的数据、策略、控制与部署统一测试平台",
         "zh_title": "LocoManiLab：人形移动操作的数据、策略、控制与部署统一测试平台"
       },
@@ -8374,6 +8400,8 @@
         ],
         "health_label_zh": "笔记健康度 1/6，缺：阅读骨架、原文核验、动画讲解、讲解视频、具体实例",
         "health_label_en": "Note health 1/6; missing: reading skeleton, full-text check, explainer animation, explainer video, worked example",
+        "published_date_zh": "2026年11月19日（arXiv v1）；v2 2026年11月24日",
+        "published_date_en": "Nov 19, 2026 (arXiv v1); v2 Nov 24, 2026",
         "zhname": "MixReact：基于离散连续混合 Transformer 的多模态物理人形反应控制",
         "zh_title": "MixReact：基于离散连续混合 Transformer 的多模态物理人形反应控制"
       },
@@ -8421,7 +8449,6 @@
         "url": "/papers/13_Physics-Based_Animation/Scalable_Multi-Human_Cooperative_Manipulation_via_Commander-Executor_Coordination/Scalable_Multi-Human_Cooperative_Manipulation_via_Commander-Executor_Coordination.html",
         "dir": "Scalable_Multi-Human_Cooperative_Manipulation_via_Commander-Executor_Coordination",
         "arxiv": "2610.14911",
-        "has_open_source": true,
         "health_score": 2,
         "health_gaps": [
           "verification",
@@ -8431,6 +8458,8 @@
         ],
         "health_label_zh": "笔记健康度 2/6，缺：原文核验、动画讲解、讲解视频、具体实例",
         "health_label_en": "Note health 2/6; missing: full-text check, explainer animation, explainer video, worked example",
+        "published_date_zh": "2026年10月10日（arXiv v1）",
+        "published_date_en": "Oct 10, 2026 (arXiv v1)",
         "zhname": "基于指挥者与执行者协同的可扩展多人合作操作",
         "zh_title": "基于指挥者与执行者协同的可扩展多人合作操作"
       },
@@ -8813,6 +8842,7 @@
         "url": "/papers/14_Human_Motion/FAB/FAB.html",
         "dir": "FAB",
         "arxiv": "2611.25801",
+        "has_open_source": true,
         "health_score": 1,
         "health_gaps": [
           "skeleton",
@@ -8823,6 +8853,8 @@
         ],
         "health_label_zh": "笔记健康度 1/6，缺：阅读骨架、原文核验、动画讲解、讲解视频、具体实例",
         "health_label_en": "Note health 1/6; missing: reading skeleton, full-text check, explainer animation, explainer video, worked example",
+        "published_date_zh": "2026年11月19日（arXiv v1）",
+        "published_date_en": "Nov 19, 2026 (arXiv v1)",
         "zhname": "FAB：像素、世界空间与场景中的快速准确人体估计",
         "zh_title": "FAB：像素、世界空间与场景中的快速准确人体估计"
       },
@@ -8922,6 +8954,8 @@
         ],
         "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
         "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年9月10日（arXiv v1），SIGGRAPH Asia 2026",
+        "published_date_en": "Sep 10, 2026 (arXiv v1), SIGGRAPH Asia 2026",
         "zhname": "ReCHOIR：面向多样化角色的接触引导人—物交互动作重定向",
         "zh_title": "ReCHOIR：面向多样化角色的接触引导人—物交互动作重定向"
       },

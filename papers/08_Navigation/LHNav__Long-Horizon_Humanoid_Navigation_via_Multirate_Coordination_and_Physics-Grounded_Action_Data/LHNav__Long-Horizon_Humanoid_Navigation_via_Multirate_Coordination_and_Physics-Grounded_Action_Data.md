@@ -26,7 +26,7 @@ original_check_scope: "已通读官方 arXiv HTML v1 的 I–VI 节、式 (1)–
 | 英文标题 | LHNav: Long-Horizon Humanoid Navigation via Multirate Coordination and Physics-Grounded Action Data |
 | 作者 | Xueyang Wang、Zehong Shen、Dingkun Wei、Huaijin Pi、Changpeng Wang、Xing Zhu、Hujun Bao、Yujun Shen、Xiaowei Zhou |
 | 机构 | 浙江大学、Robbyant、香港大学 |
-| 发表 | arXiv 预印本 v1，首次提交 **2026-11-09** |
+| **发布时间** | 2026-11-09（arXiv v1） |
 | 原文 | [arXiv](https://arxiv.org/abs/2611.12136) · [HTML v1](https://arxiv.org/html/2611.12136v1) · [PDF](https://arxiv.org/pdf/2611.12136) |
 | 项目主页 | [Robbyant LHNav](https://robbyant-research.github.io/LHNav/) |
 | 官方 GitHub | [robbyant-research/LHNav](https://github.com/robbyant-research/LHNav)（2026-11-22 可读取 README 仅含 `# LHNav`，**未确认公开训练/推理实现**） |

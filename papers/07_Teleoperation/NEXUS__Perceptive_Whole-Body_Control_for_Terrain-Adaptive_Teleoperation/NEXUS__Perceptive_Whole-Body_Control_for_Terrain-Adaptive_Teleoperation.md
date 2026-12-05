@@ -26,7 +26,7 @@ original_check_scope: "核对作者官方项目主页完整方法、实验和部
 | 英文名称 | NEXUS: Perceptive Whole-Body Control for Terrain-Adaptive Teleoperation |
 | 作者 | Xiangyu Miao、Junsong Wu、Jiyuan Shi、Weiji Xie、Jinrui Han、Xingyi Wang、Weinan Zhang、Chenjia Bai、Xuelong Li |
 | 机构 | 中国电信人工智能研究院（TeleAI）、上海交通大学、香港大学、浙江大学、γ-Robotics |
-| 发表 | arXiv:2609.39000，首次提交 2026-09-30；预印本 |
+| **发布时间** | 2026-09-30（arXiv v1） |
 | 原文 | [arXiv 摘要](https://arxiv.org/abs/2609.39000) · [PDF](https://arxiv.org/pdf/2609.39000) · [HTML](https://arxiv.org/html/2609.39000) |
 | 官方项目 | [nexus-humanoid.github.io](https://nexus-humanoid.github.io/) |
 | PDF 核验 | **未能读取**：链接已记录，但本次环境未下载/逐页通读 |

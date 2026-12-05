@@ -85,7 +85,7 @@ PRIMO 是一个只看 IMU 和关节读数的人形本体里程计，它用人体
 |---|---|---|
 | **多速率编码 + CRP** | IMU（500 Hz）和关节（200 Hz）各过一个 CNN 编码器，降采样到共同的 20 Hz 网格，再由 TCN 融合；CRP 把标准化后的原始历史直接池化到 20 Hz，过 1×1 投影后并入干路（只多 4 K 参数） | 编码器擅长瞬态，CRP 保留低频上下文，思路类似 SlowFast 的快慢两路 |
 | **姿态推出的惯性条件** | $\Delta\mathbf{v}^I_k = \int (\mathbf{a}^b - \mathbf{R} _ {\text{tilt}}^\top\mathbf{g})\,dt$：用 AHRS 的 roll / pitch 去掉重力，在一个输出间隔内积分，结果仍在体坐标系 | 给网络一个「速度大概变了多少」的物理提示，但只作为条件输入，不替代网络输出（振动、动态加速度会污染它） |
-| **陀螺锚定旋转** | 窗口内按时间顺序连乘 $\mathbf{R}_g = \prod\mathrm{Exp}(\boldsymbol\omega_i^b\Delta t)$，网络只输出有界修正 $\delta\boldsymbol\phi = \alpha\tanh(\mathbf{r}_\theta)$，$\hat{\boldsymbol\phi} = \mathrm{Log}[\mathbf{R}_g\,\mathrm{Exp}(\delta\boldsymbol\phi)]$ | 陀螺积分本身就是很好的旋转估计，网络最多只能把它推开 $\alpha$ |
+| **陀螺锚定旋转** | 窗口内按时间顺序连乘 $\mathbf{R} _ g = \prod\mathrm{Exp}(\boldsymbol\omega_i^b\Delta t)$，网络只输出有界修正 $\delta\boldsymbol\phi = \alpha\tanh(\mathbf{r} _ \theta)$，$\hat{\boldsymbol\phi} = \mathrm{Log}[\mathbf{R} _ g\,\mathrm{Exp}(\delta\boldsymbol\phi)]$ | 陀螺积分本身就是很好的旋转估计，网络最多只能把它推开 $\alpha$ |
 | **矢状面镜像平均** | 原输入和镜像输入各过一遍网络，镜像那一支的输出用 $\mathbf{P} = \mathrm{diag}(1,-1,1)$（速度，极矢量）或 $\mathbf{A} = \mathrm{diag}(-1,1,-1)$（旋转，轴矢量）变回来，两支取平均（式 12） | 不管底下的网络对不对称，输出对左右镜像都**严格**等变；对数标准差是镜像不变量，直接平均 |
 
 镜像操作 $\mathcal{M}$ 对 IMU 量施加对应的符号翻转，并交换左右腿的成对关节通道。
@@ -175,12 +175,12 @@ sequenceDiagram
 
 设某一时刻底层网络（未约束）对原输入 $\mathbf{x}$ 和镜像输入 $\mathcal{M}\mathbf{x}$ 的输出如下（数字是示意，单位 m/s 与 rad）：
 
-| | $\mathbf{v}_\theta$ | $\boldsymbol\phi_\theta$ |
+| | $\mathbf{v} _ \theta$ | $\boldsymbol\phi _ \theta$ |
 |---|---|---|
 | 原输入 $\mathbf{x}$ | $(0.50,\ 0.08,\ 0.01)$ | $(0.002,\ 0.001,\ 0.030)$ |
 | 镜像输入 $\mathcal{M}\mathbf{x}$ | $(0.48,\ -0.02,\ 0.00)$ | $(-0.001,\ 0.003,\ -0.026)$ |
 
-一个真正对称的网络应当满足 $\mathbf{v}_\theta(\mathcal{M}\mathbf{x}) = \mathbf{P}\mathbf{v}_\theta(\mathbf{x}) = (0.50, -0.08, 0.01)$，可这里侧向速度只有 $-0.02$，说明底层网络有偏。
+一个真正对称的网络应当满足 $\mathbf{v} _ \theta(\mathcal{M}\mathbf{x}) = \mathbf{P}\mathbf{v} _ \theta(\mathbf{x}) = (0.50, -0.08, 0.01)$，可这里侧向速度只有 $-0.02$，说明底层网络有偏。
 
 **第 1 步：把镜像支的输出变回原坐标**
 

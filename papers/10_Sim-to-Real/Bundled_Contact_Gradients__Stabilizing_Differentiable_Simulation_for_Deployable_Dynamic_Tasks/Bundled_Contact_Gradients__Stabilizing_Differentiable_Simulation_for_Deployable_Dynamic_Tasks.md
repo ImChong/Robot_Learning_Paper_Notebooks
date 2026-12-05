@@ -16,7 +16,7 @@ original_check_scope: "官方 arXiv HTML v1 全文：I–VI、算法 1、公式 
 >
 > 🏷️ 板块: 10 Sim-to-Real · 可微仿真 · 接触梯度 · 人形运动模仿
 >
-> 🔬 原文核验: **done**（2026-11-14；已核对官方 HTML v1 全文及项目页；源码未公开，不等于源码核验完成）
+> ✅ 原文核验: **done**（2026-11-14；已核对官方 HTML v1 全文及项目页；源码未公开，不等于源码核验完成）
 
 ## 📋 基本信息
 
@@ -26,7 +26,8 @@ original_check_scope: "官方 arXiv HTML v1 全文：I–VI、算法 1、公式 
 | 中文题目 | BCG：通过接触梯度束稳定可部署动态任务的可微仿真 |
 | 作者 | Dyuman Aditya、Jin Cheng、Clemens Schwarke、Quan Nguyen、Gaurav Sukhatme、Stelian Coros、Gabriele Fadini |
 | 机构 | USC、ETH Zürich、NVIDIA、Zurich University of Applied Sciences |
-| 发表 | 2026-09-25，arXiv v1 预印本；未核实会议录用 |
+| **发布时间** | 2026-09-25（arXiv v1） |
+| **发表状态** | 预印本；未核实会议录用 |
 | 原文 | [arXiv 摘要](https://arxiv.org/abs/2609.30951) · [PDF](https://arxiv.org/pdf/2609.30951) · [HTML v1](https://arxiv.org/html/2609.30951v1) |
 | 项目 | [Bundled Contact Gradients](https://bundledcontactgradients.github.io/)（视频、参数与演示） |
 | 源码 | 项目页标注 **Code (soon)**；截至 2026-11-14 未核实到本论文的公开实现，因此不提供源码运行时序图 |

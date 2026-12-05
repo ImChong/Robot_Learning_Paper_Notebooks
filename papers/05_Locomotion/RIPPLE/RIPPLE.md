@@ -2,6 +2,7 @@
 layout: paper
 title: "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain"
 zhname: "RIPPLE：弹性地形上的人形机器人仿真到现实控制"
+category: "行走运动"
 arxiv: "2611.34569"
 original_check: done
 original_check_date: 2026-11-30
@@ -12,16 +13,21 @@ original_check_scope: "arXiv HTML v1 正文 I–VI，PDF 第 1、4、6 页交叉
 **通过具有预张力和跨节点动力学耦合的弹性膜仿真，训练无需地形传感器的人形机器人平衡与跳跃策略。**
 
 > 📅 总结日期：2026-11-30
+>
+> 🏷️ 板块：05 Locomotion · 弹性地形 · Sim-to-Real · 人形平衡与跳跃
 
 ## 📋 基本信息
 
-- 作者：Yinglei Zhu、Qin Li、Honghao Pan、Bozhao Wang、Binghui Xu、Jie Lu、Wentao Song、Xiyu Wang、Xinyu Zhu、Wei Liu、Xinjun Liu、Kai Lu、Huichan Zhao。
-- 机构：清华大学、新加坡国立大学、华东理工大学、南京大学、MagicLab、追觅科技、牛津大学。
-- 发表：2026-11-25，arXiv v1 预印本。
-- 模块：05 Locomotion。
-- 论文：[arXiv](https://arxiv.org/abs/2611.34569) · [PDF](https://arxiv.org/pdf/2611.34569) · [HTML](https://arxiv.org/html/2611.34569v1)。
-- 项目：[作者提供的项目主页](https://fly-pigTH.github.io/wave_rider/)。
-- 核验（2026-11-30）：HTML 正文已阅读；PDF 可访问，核对第 1、4、6 页的作者、图 1、3、5 和表 I、III；项目页本次访问失败。论文摘要称计划发布代码，结论称开源，但未核实实际训练/推理仓库，故不绘制源码时序图。
+| 项目 | 内容 |
+|---|---|
+| **作者** | Yinglei Zhu、Qin Li、Honghao Pan、Bozhao Wang、Binghui Xu、Jie Lu、Wentao Song、Xiyu Wang、Xinyu Zhu、Wei Liu、Xinjun Liu、Kai Lu、Huichan Zhao |
+| **机构** | 清华大学、新加坡国立大学、华东理工大学、南京大学、MagicLab、追觅科技、牛津大学 |
+| **发布时间** | 2026-11-25（arXiv v1） |
+| **发表状态** | arXiv v1 预印本 |
+| **模块** | 05 Locomotion |
+| **论文** | [arXiv](https://arxiv.org/abs/2611.34569) · [PDF](https://arxiv.org/pdf/2611.34569) · [HTML](https://arxiv.org/html/2611.34569v1) |
+| **项目主页** | [作者提供的项目主页](https://fly-pigTH.github.io/wave_rider/) |
+| **核验** | 2026-11-30：HTML 正文已阅读；PDF 可访问，核对第 1、4、6 页的作者、图 1、3、5 和表 I、III；项目页本次访问失败。论文摘要称计划发布代码，结论称开源，但未核实实际训练/推理仓库，故不绘制源码时序图 |
 
 ## ❓ 研究问题
 

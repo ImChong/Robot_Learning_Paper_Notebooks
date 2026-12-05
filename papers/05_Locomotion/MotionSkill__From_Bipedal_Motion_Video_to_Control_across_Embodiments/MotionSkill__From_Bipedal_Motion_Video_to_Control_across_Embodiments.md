@@ -25,7 +25,8 @@ original_check_scope: "已通读 arXiv HTML v1 的 I–V 节、全部五张表�
 | 英文标题 | MotionSkill: From Bipedal Motion Video to Control across Embodiments |
 | 中文标题 | MotionSkill：从双足运动视频到跨机体控制 |
 | 作者 | Philip Niu、Xiaofeng Han、Sylvie Pan、Yang Wang |
-| 发表 | 2026-11-12 首次提交，arXiv v1；Fortune AI 技术报告，未确认同行评审 |
+| **发布时间** | 2026-11-12（arXiv v1） |
+| **发表状态** | Fortune AI 技术报告，未确认同行评审 |
 | 论文 | [arXiv](https://arxiv.org/abs/2611.16346) · [HTML v1](https://arxiv.org/html/2611.16346v1) · [PDF（8 页）](https://arxiv.org/pdf/2611.16346) |
 | 项目主页 | 原文未给出可确认的独立项目主页 |
 | 开源源码 | 截至 2026-11-19 未在原文或本次公开检索中确认官方源码仓库；不绘制源码运行时序图 |

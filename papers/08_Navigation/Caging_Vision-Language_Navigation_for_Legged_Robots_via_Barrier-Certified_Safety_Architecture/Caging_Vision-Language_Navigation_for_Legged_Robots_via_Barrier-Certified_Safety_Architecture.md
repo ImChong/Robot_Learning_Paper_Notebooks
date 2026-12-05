@@ -27,7 +27,8 @@ original_check_scope: arXiv v1 LaTeX 源码全文（摘要、第 I–V 节、式
 | arXiv | [2611.04972](https://arxiv.org/abs/2611.04972) |
 | HTML | [arxiv.org/html/2611.04972](https://arxiv.org/html/2611.04972) |
 | PDF | [下载 v1](https://arxiv.org/pdf/2611.04972) |
-| **发布时间** | 2026-11-03（arXiv v1，cs.RO，CC BY 4.0）；LaTeX 首页注明 *Accepted to IEEE-RAS Humanoids 2026* |
+| **发布时间** | 2026-11-03（arXiv v1），IEEE-RAS Humanoids 2026 |
+| **收录与许可** | cs.RO，CC BY 4.0；LaTeX 首页注明 *Accepted to IEEE-RAS Humanoids 2026* |
 | 项目页 | 没有单独的项目页 |
 | 源码 | ⏳ 截至 2026-11-12 未找到：论文、arXiv 页面都没有代码链接，所以本文没有源码运行时序图 |
 | 依赖的开源组件 | 里程计：G1 用 FAST-LIVO2，Vision 60 用不变 EKF（腿运动学 + IMU，见本站 [Contact-Aided InEKF](../../09_State_Estimation/Contact-Aided_Invariant_EKF_for_Legged_Robots/Contact-Aided_Invariant_EKF_for_Legged_Robots.html)）；增量 SDF（FIESTA, Han 2019）；可选全局规划 JPS；目标检测 Grounding-DINO + SAM2；VLA 前端之一是 [NaVILA](../NaVILA_Legged_Robot_Vision-Language-Action_Model_for_Navigation/NaVILA_Legged_Robot_Vision-Language-Action_Model_for_Navigation.html) |
@@ -77,7 +78,7 @@ VLM / VLA 很会理解「出门左转、停在自行车旁」，但它输出的�
 ### 2. 运动学目标投影器（第 IV 节）
 
 - 把离散动作换算成期望位置 $\mathbf{p}_d$，查 SDF：$\phi(\mathbf{p})\ge d _ {\text{clear}}=0.3$ m 才算安全。
-- 被占就在附近一圈采候选点，用 $C _ {\text{goal}}(\mathbf{p})=\|\mathbf{p}-\mathbf{p}_d\|+w_\psi\|\Delta\psi\|-w_\phi\phi(\mathbf{p})$ 选代价最小的（离期望近、不偏离前方、离障碍远），送给局部规划器。
+- 被占就在附近一圈采候选点，用 $C _ {\text{goal}}(\mathbf{p})=\lVert\mathbf{p}-\mathbf{p} _ d\rVert+w _ \psi\lVert\Delta\psi\rVert-w _ \phi\phi(\mathbf{p})$ 选代价最小的（离期望近、不偏离前方、离障碍远），送给局部规划器。
 
 ### 3. 开放词汇的终点对齐（第 IV 节）
 
@@ -90,7 +91,7 @@ VLM / VLA 很会理解「出门左转、停在自行车旁」，但它输出的�
 - **代价** $J=C _ {\text{goal}}+C _ {\text{ctl}}+C _ {\text{safety}}$：
   - $C _ {\text{goal}}$：位置误差 + 朝向误差，离目标远时朝向对准运动方向、近时对准终点朝向，用 sigmoid $\alpha_\psi$ 在 $d _ {\text{switch}}$ 处过渡；
   - $C _ {\text{ctl}}$：命令大小 + 超出各轴速度上限的 hinge 惩罚；
-  - $C _ {\text{safety}}$：$\sum_k\sum_i w_i[\gamma h_i(\mathbf{x}_k)-h_i(\mathbf{x} _ {k+1})+\varepsilon _ {\text{bar}}]_+$——只用来**引导采样**，不负责保证安全。
+  - $C _ {\text{safety}}$：$\sum_k\sum_i w_i[\gamma h_i(\mathbf{x} _ k)-h_i(\mathbf{x} _ {k+1})+\varepsilon _ {\text{bar}}] _ +$——只用来**引导采样**，不负责保证安全。
 - **机体几何**：机器人用 $M$ 个机体固连的圆近似（图 2），屏障 $h_i=\phi(\mathbf{p}_i)-r_i$，全部 $\ge0$ 即无碰撞；只需查 SDF 的值，不需要 SDF 的梯度。
 - **硬认证**：迭代结束后按代价从低到高检查每条 rollout，**每一步、每个球**都满足 $h_i(\mathbf{x} _ {k+1})\ge\gamma h_i(\mathbf{x}_k)$ 的第一条，执行它的首个命令；一条都没有就用备份 $\kappa(\mathbf{x})$（常速模型下零速就是合法备份）。
 - **定理 1**：在 (A1) 常速模型、(A2) 几何与 SDF 正确、(A3) 备份存在、(A4) 只执行认证过的命令、(A5) 初始安全下，$h_i(\mathbf{x}_k)\ge\gamma^k h_i(\mathbf{x}_0)\ge0$，附录用归纳法证明。
@@ -124,7 +125,7 @@ flowchart TD
     CMD --> LOCO["平台自带行走控制器<br/>G1 / Vision 60"]
     BK --> LOCO
     LOCO --> SENSE
-    KGP -. 指令序列走完 .-> OBJ["开放词汇终点对齐<br/>Grounding-DINO + SAM2 → 3D 目标<br/>SEARCHING→APPROACHING→CLOSE，<0.5 m 停"]
+    KGP -.->|指令序列走完| OBJ["开放词汇终点对齐<br/>Grounding-DINO + SAM2 → 3D 目标<br/>SEARCHING→APPROACHING→CLOSE，<0.5 m 停"]
     OBJ --> GOAL
 </div>
 

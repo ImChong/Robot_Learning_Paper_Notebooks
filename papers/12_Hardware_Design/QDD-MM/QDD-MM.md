@@ -2,6 +2,7 @@
 layout: paper
 title: "QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots"
 zhname: "QDD-MM：面向腱驱动机器人的紧凑开源准直驱肌肉模块"
+category: "硬件设计"
 arxiv: "2611.24279"
 original_check: done
 original_check_date: 2026-11-26
@@ -12,15 +13,21 @@ original_check_scope: "官方 HTML v1 正文 I–IV 节、表 I；官方仓库 R
 **利用低减速比电机和可重组机械接口，简化腱驱动机器人肌肉模块并改善反驱性能。**
 
 > 📅 总结日期：2026-11-26
+>
+> 🏷️ 板块：12 Hardware Design · 准直驱执行器 · 腱驱动肌肉模块
 
 ## 📋 基本信息
 
-- 作者：Kento Kawaharazuka、Yoshimoto Ribayashi、Takahiro Hattori、Shunnosuke Yoshimura、Kei Okada（东京大学）。
-- 首次发表：2026-11-18，arXiv v1；作者注明已被 IEEE-RAS Humanoids 2026 接收。
-- 模块：12 Hardware Design。
-- 论文：[arXiv](https://arxiv.org/abs/2611.24279) · [HTML](https://arxiv.org/html/2611.24279v1) · [PDF](https://arxiv.org/pdf/2611.24279)
-- [项目主页](https://haraduka.github.io/qddmm/) · [官方仓库](https://github.com/haraduka/qddmm)
-- 核验：2026-11-26 已阅读 HTML 正文 I–IV 节和表 I，核对仓库 README。PDF 未独立复核；机械设计文件由官方 README 链接分发，未下载核验。README 明确不包含电机控制软件，因此不绘制源码时序图。
+| 项目 | 内容 |
+|---|---|
+| **作者** | Kento Kawaharazuka、Yoshimoto Ribayashi、Takahiro Hattori、Shunnosuke Yoshimura、Kei Okada（东京大学） |
+| **发布时间** | 2026-11-18（arXiv v1），IEEE-RAS Humanoids 2026 |
+| **发表状态** | 首次发表：2026-11-18，arXiv v1；作者注明已被 IEEE-RAS Humanoids 2026 接收 |
+| **模块** | 12 Hardware Design |
+| **论文** | [arXiv](https://arxiv.org/abs/2611.24279) · [HTML](https://arxiv.org/html/2611.24279v1) · [PDF](https://arxiv.org/pdf/2611.24279) |
+| **项目主页** | [haraduka.github.io/qddmm](https://haraduka.github.io/qddmm/) |
+| **GitHub** | [haraduka/qddmm](https://github.com/haraduka/qddmm)（官方硬件设计仓库，不含电机控制软件） |
+| **核验** | 2026-11-26 已阅读 HTML 正文 I–IV 节和表 I，核对仓库 README。PDF 未独立复核；机械设计文件由官方 README 链接分发，未下载核验。README 明确不包含电机控制软件，因此不绘制源码时序图 |
 
 ## ❓ 研究问题
 

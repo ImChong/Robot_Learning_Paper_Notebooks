@@ -224,7 +224,7 @@ $$\mathcal L _ {\text{WM}}(\omega)=\mathbb E _ {\mathcal B}\sum _ {j=1}^{k}\Big[
 
 每次策略更新时冻住 $\omega$，在 $H=32$ 步的想象轨迹上优化 $\pi_\theta$ 和 $V_\psi$。评论家估计第 $H$ 步之后的回报，所以模型只需在这 $H$ 步内准确。这个视界比拟合用的 $k$ 步片段长；论文说实际上学到的模型在很长的想象里也保持稳定，因为 $k$ 步自回归拟合让它学会纠正自己的预测误差。
 
-起点 $s_0\sim\rho_0$ 取自回放缓冲区，带它记录的 $\xi$。第 $t$ 步模型给出 $\hat{\bar o}_t$，再加回传感器噪声，策略出动作 $a_t=\pi_\theta(\hat{\bar o}_t+\eta_t,g_t)$。目标：
+起点 $s_0\sim\rho_0$ 取自回放缓冲区，带它记录的 $\xi$。第 $t$ 步模型给出 $\hat{\bar o} _ t$，再加回传感器噪声，策略出动作 $a_t=\pi _ \theta(\hat{\bar o} _ t+\eta_t,g_t)$。目标：
 
 $$\hat J(\theta)=\mathbb E _ {s_0\sim\rho_0,\pi_\theta}\Big[\sum _ {t=0}^{H-1}\gamma^t\hat c_t\,\hat r _ {t+1}+\gamma^H\hat c_H\,V_\psi(\hat s_H,g_H,\xi)\Big]$$
 
@@ -291,7 +291,7 @@ $$\mathcal L_V(\psi)=\mathbb E\sum _ {t=0}^{H-1}(V_t-\hat R_t)^2,\qquad \hat R_t
 <details class="paper-fold" markdown="1">
 <summary>📖 展开文字：每个接口一个目标编码器、共用一个解码器；蒸馏或 RL；下游 RL 的梯度只更新编码器；速度编码器的设置</summary>
 
-下游接口只给出动作的一部分或另一种形式。身体物理是共享的，所以同一个动力学模型可以训多个目标接口：每个接口 $i$ 一个 POMDP $\mathcal M_i$（目标空间、奖励、终止）、一个评论家 $V _ {\psi_i}$；一个策略网络由每个接口的目标编码器 $\mathrm{enc} _ {\theta,i}$ 和共用的解码器 $\mathrm{dec}_\theta$ 组成：$z=\mathrm{enc} _ {\theta,i}(g)\in\mathcal Z$（32 维、tanh 限幅），$a=\mathrm{dec}_\theta(z,o)$，优化 $\max_\theta\mathbb E _ {i\sim p(\mathcal I)}[\hat J_i(\theta)]$。所有接口都通过同一个 $f_\omega$ 训，不按接口重训。
+下游接口只给出动作的一部分或另一种形式。身体物理是共享的，所以同一个动力学模型可以训多个目标接口：每个接口 $i$ 一个 POMDP $\mathcal M_i$（目标空间、奖励、终止）、一个评论家 $V _ {\psi_i}$；一个策略网络由每个接口的目标编码器 $\mathrm{enc} _ {\theta,i}$ 和共用的解码器 $\mathrm{dec} _ \theta$ 组成：$z=\mathrm{enc} _ {\theta,i}(g)\in\mathcal Z$（32 维、tanh 限幅），$a=\mathrm{dec} _ \theta(z,o)$，优化 $\max _ \theta\mathbb E _ {i\sim p(\mathcal I)}[\hat J_i(\theta)]$。所有接口都通过同一个 $f _ \omega$ 训，不按接口重训。
 
 下游接口按奖励分两种训法：**蒸馏**用动作跟踪奖励，命令读自参考动作；**RL** 直接优化接口自己的任务奖励（例如速度跟踪）。下游接口的 rollout 上，回报梯度穿过共用的解码器传到该接口的编码器，但**解码器的权重 stop-gradient**，解码器仍只由动作跟踪目标训练。RL 训的速度编码器另有一项潜变量对齐损失（权重 0.1，朝同一步动作编码器的潜变量拉，对方 stop-gradient）。
 
