@@ -6297,6 +6297,24 @@
     "display_name": "State Estimation",
     "papers": [
       {
+        "title": "HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots",
+        "path": "papers/09_State_Estimation/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots.md",
+        "url": "/papers/09_State_Estimation/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots.html",
+        "dir": "HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots",
+        "arxiv": "2611.27181",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月20日（arXiv v1），2026年11月24日（arXiv v2）",
+        "published_date_en": "Nov 20, 2026 (arXiv v1), Nov 24, 2026 (arXiv v2)",
+        "zhname": "HumanoidPose：面向人形机器人的单目三维位姿估计",
+        "zh_title": "HumanoidPose：面向人形机器人的单目三维位姿估计"
+      },
+      {
         "title": "A Unified Inertial Encoder for Human and Humanoid Motion",
         "path": "papers/09_State_Estimation/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion.md",
         "url": "/papers/09_State_Estimation/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion.html",

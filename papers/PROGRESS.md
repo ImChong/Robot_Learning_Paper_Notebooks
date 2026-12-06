@@ -1106,7 +1106,7 @@
 
 | #   | 论文                                                                                                                                       | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1310  | [HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots](https://arxiv.org/abs/2611.27181) | 2026.11 |   | ⏳ 待读 |
+| 1310  | [HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots](https://arxiv.org/abs/2611.27181) ✅ [笔记](09_State_Estimation/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots.md) | 2026.11 |   | ✅ 已总结 |
 | 1236  | [A Unified Inertial Encoder for Human and Humanoid Motion](https://arxiv.org/abs/2611.10137) ✅ [笔记](09_State_Estimation/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion/A_Unified_Inertial_Encoder_for_Human_and_Humanoid_Motion.md) | 2026.11 |  | ✅ 已总结 |
 | 1163  | [Vision as Proprioception: Estimating Humanoid Robot Pose from Video](https://arxiv.org/abs/2610.25288) ✅ [笔记](09_State_Estimation/Vision_as_Proprioception__Estimating_Humanoid_Robot_Pose_from_Video/Vision_as_Proprioception__Estimating_Humanoid_Robot_Pose_from_Video.md) | 2026.10 | 🌟 | ✅ 已总结 |
 | 699  | [PRIMO: Prior-Informed Odometry from Human-Motion Tracking for Humanoid Robots](https://arxiv.org/abs/2609.23610) ✅ [笔记](09_State_Estimation/PRIMO__Prior-Informed_Odometry_from_Human-Motion_Tracking_for_Humanoid_Robots/PRIMO__Prior-Informed_Odometry_from_Human-Motion_Tracking_for_Humanoid_Robots.md) | 2026.09 | 🌟 | ✅ 已总结 |

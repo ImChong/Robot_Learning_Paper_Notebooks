@@ -41,15 +41,15 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "08_Navigation",
-      "last_index": 1308,
-      "last_title": "What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage",
-      "next_module": "09_State_Estimation",
-      "last_completed_date": "2026-12-05",
-      "note": "arXiv abs/HTML v1（正文 1–5 节、附录 A–E）与 PDF v1（全 11 页，含 CoRL 2026 Workshop 录用脚注及图 1–2）已核验；论文及作者/实验室 GitHub 均未发现公开项目主页或源码仓库，不绘制源码时序图；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
-      "last_date": "2026-12-05",
+      "last_module": "09_State_Estimation",
+      "last_index": 1310,
+      "last_title": "HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots",
+      "next_module": "10_Sim-to-Real",
+      "last_completed_date": "2026-12-06",
+      "note": "arXiv abs/HTML v2（正文 1–6 节、附录 A–K）与 PDF v2（全 29 页，含图 3–4 与表格编号核对）已核验；论文承诺后续公开数据集与代码，截至 2026-12-06 未发现公开项目主页或官方仓库（已与 ETH Zürich 同名工作 arXiv:2610.25288 及 eth-siplab/HumanoidPose 区分），不绘制源码时序图；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
+      "last_date": "2026-12-06",
       "next_candidate": null,
-      "last_completed": "What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage"
+      "last_completed": "HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
