@@ -1200,7 +1200,7 @@
 
 | #   | 论文                                                                                                                                             | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1378  | [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) | 2026.12 | 🌟 | ⏳ 待读 |
+| 1378  | [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) ✅ [笔记](10_Sim-to-Real/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid.md) | 2026.12 | 🌟 | ✅ 已总结 |
 | 1379  | [SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074) | 2026.12 |   | ⏳ 待读 |
 | 1311  | [Beyond Domain Randomization: Real-World Policy Adaptation in Learned Dynamics for Legged Robots](https://arxiv.org/abs/2611.30784) | 2026.11 |   | ⏳ 待读 |
 | 1270  | [Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots](https://arxiv.org/abs/2611.19616) [笔记](10_Sim-to-Real/Towards_Probabilistically_Safe_Reinforcement_Learning/Towards_Probabilistically_Safe_Reinforcement_Learning.md) | 2026.11 |  | ✅ 已总结 |

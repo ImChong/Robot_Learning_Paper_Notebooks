@@ -6744,6 +6744,26 @@
     "display_name": "Sim-to-Real",
     "papers": [
       {
+        "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
+        "path": "papers/10_Sim-to-Real/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid.md",
+        "url": "/papers/10_Sim-to-Real/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid.html",
+        "dir": "What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid",
+        "arxiv": "2612.03747",
+        "has_open_source": true,
+        "summary_zh": "商业人形机器人（H1/G1、Booster T1）的厂商固件和 SDK 早已替研究者决定好了坐标系、总线时序与并联传动映射；当面向从零搭建的新硬件（Asimov 1，1.23 m、约 35 kg、25 自由度）时，决定 sim-to-re…",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月2日（arXiv v1）",
+        "published_date_en": "Dec 2, 2026 (arXiv v1)",
+        "zhname": "新造人形机器人仿真到现实行走迁移的关键要素",
+        "zh_title": "新造人形机器人仿真到现实行走迁移的关键要素"
+      },
+      {
         "title": "Towards Probabilistically Safe Reinforcement Learning: Theory and Deployment on Humanoid and Aerial Robots",
         "path": "papers/10_Sim-to-Real/Towards_Probabilistically_Safe_Reinforcement_Learning/Towards_Probabilistically_Safe_Reinforcement_Learning.md",
         "url": "/papers/10_Sim-to-Real/Towards_Probabilistically_Safe_Reinforcement_Learning/Towards_Probabilistically_Safe_Reinforcement_Learning.html",

@@ -41,21 +41,32 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "09_State_Estimation",
-      "last_index": 1310,
-      "last_title": "HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots",
-      "next_module": "10_Sim-to-Real",
-      "last_completed_date": "2026-12-06",
-      "note": "arXiv abs/HTML v2（正文 1–6 节、附录 A–K）与 PDF v2（全 29 页，含图 3–4 与表格编号核对）已核验；论文承诺后续公开数据集与代码，截至 2026-12-06 未发现公开项目主页或官方仓库（已与 ETH Zürich 同名工作 arXiv:2610.25288 及 eth-siplab/HumanoidPose 区分），不绘制源码时序图；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
-      "last_date": "2026-12-06",
+      "last_module": "10_Sim-to-Real",
+      "last_index": 1378,
+      "last_title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
+      "next_module": "11_Simulation_Benchmark",
+      "last_completed_date": "2026-12-07",
+      "note": "arXiv abs/HTML v1 与 PDF v1（全 8 页，含 I–VII 节、式 1–5、表 I–III、图 1–7）已核验；官方开源仓库 menloresearch/cyclotron（train.py/export.py/mujoco_sim2sim.py/asimov_1*.py/amp_ppo.py 等）已克隆核对并绘制源码运行时序图；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
+      "last_date": "2026-12-07",
       "next_candidate": null,
-      "last_completed": "HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots"
+      "last_completed": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-07",
+        "index": 1378,
+        "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid (arXiv:2612.03747)",
+        "folder": "papers/10_Sim-to-Real/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid",
+        "module": "10_Sim-to-Real",
+        "arxiv": "2612.03747",
+        "code": "https://github.com/menloresearch/cyclotron",
+        "hardware": "https://github.com/menloresearch/asimov-1",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全 8 页及 menloresearch/cyclotron 源码已核验；含方法流程图与源码运行时序图；note_health.py 实算 4/6（缺动画讲解、讲解视频）"
+      },
       {
         "date": "2026-11-23",
         "index": 1236,
