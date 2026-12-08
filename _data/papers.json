@@ -7702,6 +7702,26 @@
     "display_name": "Simulation Benchmark",
     "papers": [
       {
+        "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
+        "path": "papers/11_Simulation_Benchmark/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions.md",
+        "url": "/papers/11_Simulation_Benchmark/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions.html",
+        "dir": "HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions",
+        "arxiv": "2612.05026",
+        "has_open_source": true,
+        "summary_zh": "在双手灵巧人形操作中，同一个任务目标往往对应多种有效执行方式（用左手还是右手抓取、是否双手交接）；HuGEM 通过为同一条真实示范同时配对「目标级（what）」与「执行级（how）」两条指令，并在实机上把任务成功率（TSR）与指令遵循率…",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月3日（arXiv v1）",
+        "published_date_en": "Dec 3, 2026 (arXiv v1)",
+        "zhname": "HuGEM：配对目标级与执行级指令的人形操作数据集",
+        "zh_title": "HuGEM：配对目标级与执行级指令的人形操作数据集"
+      },
+      {
         "title": "PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity",
         "path": "papers/11_Simulation_Benchmark/PhyDEX/PhyDEX.md",
         "url": "/papers/11_Simulation_Benchmark/PhyDEX/PhyDEX.html",

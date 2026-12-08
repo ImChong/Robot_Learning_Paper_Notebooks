@@ -1238,7 +1238,7 @@
 
 | #   | 论文                                                                                                                                         | 日期      | 🌟  | 状态   |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------- | --- | ---- |
-| 1380  | [HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions](https://arxiv.org/abs/2612.05026) | 2026.12 |   | ⏳ 待读 |
+| 1380  | [HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions](https://arxiv.org/abs/2612.05026) ✅ [笔记](11_Simulation_Benchmark/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions.md) | 2026.12 | 🌟 | ✅ 已总结 |
 | 1381  | [RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos](https://arxiv.org/abs/2612.03019) | 2026.12 |   | ⏳ 待读 |
 | 1382  | [LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.01678) | 2026.12 |   | ⏳ 待读 |
 | 1383  | [PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution](https://arxiv.org/abs/2612.01475) | 2026.12 |   | ⏳ 待读 |
