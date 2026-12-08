@@ -41,21 +41,33 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "10_Sim-to-Real",
-      "last_index": 1378,
-      "last_title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
-      "next_module": "11_Simulation_Benchmark",
-      "last_completed_date": "2026-12-07",
-      "note": "arXiv abs/HTML v1 与 PDF v1（全 8 页，含 I–VII 节、式 1–5、表 I–III、图 1–7）已核验；官方开源仓库 menloresearch/cyclotron（train.py/export.py/mujoco_sim2sim.py/asimov_1*.py/amp_ppo.py 等）已克隆核对并绘制源码运行时序图；note_health.py 实算 4/6（缺动画讲解、讲解视频）",
-      "last_date": "2026-12-07",
+      "last_module": "11_Simulation_Benchmark",
+      "last_index": 1380,
+      "last_title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
+      "next_module": "12_Hardware_Design",
+      "last_completed_date": "2026-12-08",
+      "note": "arXiv abs/HTML v1 与 PDF v1（全 9 页，含 I–VI 节、表 I–VI、图 1–5）及项目页已核验；官方仓库 scholarchoi-yjchoi/HuGEM（load_dataset.py/score_results.py/validate_protocol.py/test_paper_tables.py/trials.csv 等）已克隆核对并本地运行复现表 V–VI，附方法流程图与源码运行时序图；策略微调代码与权重未释出",
+      "last_date": "2026-12-08",
       "next_candidate": null,
-      "last_completed": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid"
+      "last_completed": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-08",
+        "index": 1380,
+        "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions (arXiv:2612.05026)",
+        "folder": "papers/11_Simulation_Benchmark/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions",
+        "module": "11_Simulation_Benchmark",
+        "arxiv": "2612.05026",
+        "project_page": "https://scholarchoi-yjchoi.github.io/HuGEM/",
+        "code": "https://github.com/scholarchoi-yjchoi/HuGEM",
+        "dataset": "https://k-humanoid.ai",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全 9 页、项目页及 scholarchoi-yjchoi/HuGEM 源码已核验并复现表 V–VI；含方法流程图与源码运行时序图"
+      },
       {
         "date": "2026-12-07",
         "index": 1378,
