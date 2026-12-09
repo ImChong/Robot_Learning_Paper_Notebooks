@@ -1309,7 +1309,7 @@
 
 | #   | 论文                                                                                                                                                                     | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1388  | [State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots](https://arxiv.org/abs/2612.03166) | 2026.12 |   | ⏳ 待读 |
+| 1388  | [State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots](https://arxiv.org/abs/2612.03166) ✅ [笔记](12_Hardware_Design/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics.md) | 2026.12 |   | ✅ 已总结 |
 | 1389  | [Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation](https://arxiv.org/abs/2611.37099) | 2026.11 |   | ⏳ 待读 |
 | 1312  | [Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education](https://arxiv.org/abs/2611.29868) | 2026.11 |   | ⏳ 待读 |
 | 1271  | [QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots](https://arxiv.org/abs/2611.24279) ✅ [笔记](12_Hardware_Design/QDD-MM/QDD-MM.md) | 2026.11 |  | ✅ 已总结 |

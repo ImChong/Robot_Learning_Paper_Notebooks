@@ -7218,6 +7218,25 @@
     "display_name": "Hardware Design",
     "papers": [
       {
+        "title": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots",
+        "path": "papers/12_Hardware_Design/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics.md",
+        "url": "/papers/12_Hardware_Design/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics.html",
+        "dir": "State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics",
+        "arxiv": "2612.03166",
+        "summary_zh": "为了降低腿部远端惯量，现代人形机器人普遍在髋、膝、踝采用并联或交叉连杆机构，但仿真器（如 Unitree G1 / Booster T1 常用配置）往往直接用独立旋转关节做串联近似。",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月2日（arXiv v1）",
+        "published_date_en": "Dec 2, 2026 (arXiv v1)",
+        "zhname": "腿部连杆机构对人形机器人关节空间动力学的状态相关影响",
+        "zh_title": "腿部连杆机构对人形机器人关节空间动力学的状态相关影响"
+      },
+      {
         "title": "QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots",
         "path": "papers/12_Hardware_Design/QDD-MM/QDD-MM.md",
         "url": "/papers/12_Hardware_Design/QDD-MM/QDD-MM.html",

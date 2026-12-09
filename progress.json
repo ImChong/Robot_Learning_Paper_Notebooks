@@ -41,21 +41,30 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "11_Simulation_Benchmark",
-      "last_index": 1380,
-      "last_title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
-      "next_module": "12_Hardware_Design",
-      "last_completed_date": "2026-12-08",
-      "note": "arXiv abs/HTML v1 与 PDF v1（全 9 页，含 I–VI 节、表 I–VI、图 1–5）及项目页已核验；官方仓库 scholarchoi-yjchoi/HuGEM（load_dataset.py/score_results.py/validate_protocol.py/test_paper_tables.py/trials.csv 等）已克隆核对并本地运行复现表 V–VI，附方法流程图与源码运行时序图；策略微调代码与权重未释出",
-      "last_date": "2026-12-08",
+      "last_module": "12_Hardware_Design",
+      "last_index": 1388,
+      "last_title": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots",
+      "next_module": "13_Physics-Based_Animation",
+      "last_completed_date": "2026-12-09",
+      "note": "arXiv abs/HTML v1 与 PDF v1（全 8 页，含 I–VII 节、附录、式 1–30、表 I–III、图 1–5）已核验；未发现公开项目主页或开源源码仓库，故不绘制源码时序图",
+      "last_date": "2026-12-09",
       "next_candidate": null,
-      "last_completed": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions"
+      "last_completed": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-09",
+        "index": 1388,
+        "title": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots (arXiv:2612.03166)",
+        "folder": "papers/12_Hardware_Design/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics",
+        "module": "12_Hardware_Design",
+        "arxiv": "2612.03166",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全 8 页已核验；未发现公开项目主页或开源代码仓库，含方法流程图，无源码时序图"
+      },
       {
         "date": "2026-12-08",
         "index": 1380,
