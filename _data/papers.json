@@ -8462,6 +8462,25 @@
     "display_name": "Physics-Based Animation",
     "papers": [
       {
+        "title": "Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling",
+        "path": "papers/13_Physics-Based_Animation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation.md",
+        "url": "/papers/13_Physics-Based_Animation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation.html",
+        "dir": "Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation",
+        "arxiv": "2612.01350v1",
+        "summary_zh": "肌肉骨骼仿真（92 块下肢肌肉 + 14 个上肢力矩执行器，高维过驱动且存在肌肉协同）中，单一 RL 策略往往难以同时跟踪直行、急转弯、倒退、绕圈跑等多种动作；现有工作多依赖混合专家（MoE）或庞大观测空间与复杂网络。",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月1日（arXiv v1）",
+        "published_date_en": "Dec 1, 2026 (arXiv v1)",
+        "zhname": "面向肌肉骨骼仿真多样化动作跟踪的偏置采样强化学习",
+        "zh_title": "面向肌肉骨骼仿真多样化动作跟踪的偏置采样强化学习"
+      },
+      {
         "title": "MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers",
         "path": "papers/13_Physics-Based_Animation/MixReact/MixReact.md",
         "url": "/papers/13_Physics-Based_Animation/MixReact/MixReact.html",
