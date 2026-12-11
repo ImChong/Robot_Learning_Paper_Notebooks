@@ -6,8 +6,8 @@ In-depth reading notes on humanoid robot learning, covering reinforcement learni
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen.svg)](https://imchong.github.io/Robot_Learning_Paper_Notebooks/)
 [![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](LICENSE)
-[![Papers](https://img.shields.io/badge/Papers-1688-orange.svg)](papers/PROGRESS.md)
-[![Notes](https://img.shields.io/badge/Notes-452-green.svg)](papers/)
+[![Papers](https://img.shields.io/badge/Papers-1689-orange.svg)](papers/PROGRESS.md)
+[![Notes](https://img.shields.io/badge/Notes-453-green.svg)](papers/)
 
 ## Live Demo
 
