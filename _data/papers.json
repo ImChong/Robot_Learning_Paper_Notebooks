@@ -8933,6 +8933,25 @@
     "display_name": "Human Motion",
     "papers": [
       {
+        "title": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids",
+        "path": "papers/14_Human_Motion/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids.md",
+        "url": "/papers/14_Human_Motion/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids.html",
+        "dir": "STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids",
+        "arxiv": "2611.39480v1",
+        "summary_zh": "现有的语言驱动人形机器人动作生成器对措辞高度敏感：把「step forward / jump」改写成等价的「step ahead / leap」，就可能让 Unitree G1 在 MuJoCo 跟踪时跌倒或实机原地踏步。",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月29日（arXiv v1）",
+        "published_date_en": "Nov 29, 2026 (arXiv v1)",
+        "zhname": "STRIDE：面向语言驱动人形机器人的可信动作生成",
+        "zh_title": "STRIDE：面向语言驱动人形机器人的可信动作生成"
+      },
+      {
         "title": "Fast and Accurate Body Estimation in Pixels, World Space and Scenes",
         "path": "papers/14_Human_Motion/FAB/FAB.md",
         "url": "/papers/14_Human_Motion/FAB/FAB.html",
