@@ -41,21 +41,30 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "13_Physics-Based_Animation",
-      "last_index": 1390,
-      "last_title": "Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling",
-      "next_module": "14_Human_Motion",
-      "last_completed_date": "2026-12-10",
-      "note": "arXiv abs/HTML v1 与 PDF v1（全 7 页：I–VI 节、附录 A–B、式 1–11、表 I–II、图 1–5）已核验；未发现公开项目主页或开源源码仓库，故不绘制源码时序图",
-      "last_date": "2026-12-10",
+      "last_module": "14_Human_Motion",
+      "last_index": 1397,
+      "last_title": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids",
+      "next_module": "04_Loco-Manipulation_and_WBC",
+      "last_completed_date": "2026-12-11",
+      "note": "arXiv abs/HTML v1 与 PDF v1（全 32 页：正文 1-6 节、表 1-5、图 1-7 及补充材料 S1-S7）已核验；未发现公开项目主页或开源源码仓库，故不绘制源码时序图",
+      "last_date": "2026-12-11",
       "next_candidate": null,
-      "last_completed": "Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling"
+      "last_completed": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-11",
+        "index": 1397,
+        "title": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids (arXiv:2611.39480)",
+        "folder": "papers/14_Human_Motion/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids",
+        "module": "14_Human_Motion",
+        "arxiv": "2611.39480",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全 32 页已核验；未发现公开项目主页或开源代码仓库，含方法流程图，无源码时序图"
+      },
       {
         "date": "2026-12-10",
         "index": 1390,
