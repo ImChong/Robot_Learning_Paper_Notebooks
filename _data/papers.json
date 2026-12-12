@@ -1304,6 +1304,25 @@
     "display_name": "Loco-Manipulation and WBC",
     "papers": [
       {
+        "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+        "path": "papers/04_Loco-Manipulation_and_WBC/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics.md",
+        "url": "/papers/04_Loco-Manipulation_and_WBC/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics.html",
+        "dir": "RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics",
+        "arxiv": "2612.06159v1",
+        "summary_zh": "针对现有条件式人形动作生成器「只管运动学、不管动力学执行」以及「长时序拼接不连贯」的两大痛点，RoboMo 在 1/4 时间分辨率的运动 VAE 潜空间内，通过掩码条件扩散把单段生成与邻段过渡补全统一到同一模型中；同时借鉴 SuperMi…",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月3日（arXiv v1）",
+        "published_date_en": "Dec 3, 2026 (arXiv v1)",
+        "zhname": "RoboMo：通过动作跟踪器引导的可微世界模型桥接人形动作生成与全身动力学",
+        "zh_title": "RoboMo：通过动作跟踪器引导的可微世界模型桥接人形动作生成与全身动力学"
+      },
+      {
         "title": "PGX: Physically Grounded Execution for Long-Horizon Humanoid Loco-Manipulation",
         "path": "papers/04_Loco-Manipulation_and_WBC/PGX/PGX.md",
         "url": "/papers/04_Loco-Manipulation_and_WBC/PGX/PGX.html",

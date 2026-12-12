@@ -110,7 +110,7 @@
 
 | #   | 论文                                                                                                                                                               | 日期         | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | --- | ---- |
-| 1320  | [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159) | 2026.12 |   | ⏳ 待读 |
+| 1320  | [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159) ✅ [笔记](04_Loco-Manipulation_and_WBC/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics.md) | 2026.12 |   | ✅ 已总结 |
 | 1321  | [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) | 2026.12 |   | ⏳ 待读 |
 | 1322  | [Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666) | 2026.12 |   | ⏳ 待读 |
 | 1323  | [Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control](https://arxiv.org/abs/2612.05318) | 2026.12 |   | ⏳ 待读 |
