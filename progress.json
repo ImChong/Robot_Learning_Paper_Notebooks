@@ -41,21 +41,31 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "14_Human_Motion",
-      "last_index": 1397,
-      "last_title": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids",
-      "next_module": "04_Loco-Manipulation_and_WBC",
-      "last_completed_date": "2026-12-11",
-      "note": "arXiv abs/HTML v1 与 PDF v1（全 32 页：正文 1-6 节、表 1-5、图 1-7 及补充材料 S1-S7）已核验；未发现公开项目主页或开源源码仓库，故不绘制源码时序图",
-      "last_date": "2026-12-11",
+      "last_module": "04_Loco-Manipulation_and_WBC",
+      "last_index": 1320,
+      "last_title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+      "next_module": "05_Locomotion",
+      "last_completed_date": "2026-12-12",
+      "note": "arXiv abs/HTML v1 与 PDF v1（全 12 页：Sec. I–V、式 (1)–(8)、表 I–V、图 1–10）及项目主页 Robo-Mo.github.io 已核验；未发现 RoboMo 开源代码仓库，故不绘制源码时序图",
+      "last_date": "2026-12-12",
       "next_candidate": null,
-      "last_completed": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids"
+      "last_completed": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-12",
+        "index": 1320,
+        "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model (arXiv:2612.06159)",
+        "folder": "papers/04_Loco-Manipulation_and_WBC/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics",
+        "module": "04_Loco-Manipulation_and_WBC",
+        "arxiv": "2612.06159",
+        "project_page": "https://Robo-Mo.github.io",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全 12 页及项目主页已核验；未发现 RoboMo 开源代码仓库，含方法流程图，无源码时序图"
+      },
       {
         "date": "2026-12-11",
         "index": 1397,
