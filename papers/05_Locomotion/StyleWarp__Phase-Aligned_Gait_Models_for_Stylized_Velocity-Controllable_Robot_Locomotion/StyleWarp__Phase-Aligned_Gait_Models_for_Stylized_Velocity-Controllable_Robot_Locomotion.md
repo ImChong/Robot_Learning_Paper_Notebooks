@@ -77,7 +77,7 @@ flowchart TD
     F --> B
     F --> D
     D --> G["阶段二冻结 E, D：统一采样指令 c_t 生成潜码 z_hat_t"]
-    G --> H["PPO 策略 π_θ(a_t | z_hat_t, s_t) 输出 PD 关节目标"]
+    G --> H["PPO 策略 π_θ(a_t #124; z_hat_t, s_t) 输出 PD 关节目标"]
     H --> I["物理仿真 / 真机执行（BDX、Olaf、四足、SMPL）"]
     E --> J["用 ρ_hat_t 推进相位 ψ_{t+1} = ψ_t + ρ_hat_t Δt"]
     J --> D
