@@ -683,7 +683,7 @@
 
 | #   | 论文                                                                                                                                                              | 日期      | 🌟  | 状态   |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1359  | [StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion](https://arxiv.org/abs/2612.06111) | 2026.12 |   | ⏳ 待读 |
+| 1359  | [StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion](https://arxiv.org/abs/2612.06111) ✅ [笔记](05_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion.md) | 2026.12 |   | ✅ 已总结 |
 | 1360  | [AEGIS: Almost Surely Safe Offline Reinforcement Learning](https://arxiv.org/abs/2612.04716) | 2026.12 |   | ⏳ 待读 |
 | 1361  | [BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments](https://arxiv.org/abs/2612.03153) | 2026.12 |   | ⏳ 待读 |
 | 1362  | [Persistent Belief Filtering for Proprioceptive Humanoid Locomotion over Structured Terrain](https://arxiv.org/abs/2612.02168) | 2026.12 |   | ⏳ 待读 |

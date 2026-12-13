@@ -41,21 +41,30 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "04_Loco-Manipulation_and_WBC",
-      "last_index": 1320,
-      "last_title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
-      "next_module": "05_Locomotion",
-      "last_completed_date": "2026-12-12",
-      "note": "arXiv abs/HTML v1 与 PDF v1（全 12 页：Sec. I–V、式 (1)–(8)、表 I–V、图 1–10）及项目主页 Robo-Mo.github.io 已核验；未发现 RoboMo 开源代码仓库，故不绘制源码时序图",
-      "last_date": "2026-12-12",
+      "last_module": "05_Locomotion",
+      "last_index": 1359,
+      "last_title": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
+      "next_module": "06_Manipulation",
+      "last_completed_date": "2026-12-13",
+      "note": "arXiv abs/HTML v1 与 PDF v1（全 8 页：Sec. I–VII、式 (1)–(9)、表 I–VI、图 1–6）已核验；未发现官方项目主页与开源代码仓库，故不绘制源码时序图",
+      "last_date": "2026-12-13",
       "next_candidate": null,
-      "last_completed": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model"
+      "last_completed": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-13",
+        "index": 1359,
+        "title": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion (arXiv:2612.06111)",
+        "folder": "papers/05_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion",
+        "module": "05_Locomotion",
+        "arxiv": "2612.06111",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全 8 页已核验；未发现公开项目主页或开源代码仓库，含方法流程图，无源码时序图"
+      },
       {
         "date": "2026-12-12",
         "index": 1320,
