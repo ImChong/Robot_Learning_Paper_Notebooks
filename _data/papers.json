@@ -5100,6 +5100,25 @@
     "display_name": "Locomotion",
     "papers": [
       {
+        "title": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
+        "path": "papers/05_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion.md",
+        "url": "/papers/05_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion.html",
+        "dir": "StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion",
+        "arxiv": "2612.06111v1",
+        "summary_zh": "面向娱乐与陪伴机器人（如 BDX、Olaf、四足机器人）在极稀疏动画步态输入（每台仅 5～10 个步态周期）下实现连续二维平面速度 + 偏航角速度控制且不丢失艺术风格的需求，StyleWarp 先用基于有限傅里叶级数的可微单调相位扭曲网络…",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月3日（arXiv v1）",
+        "published_date_en": "Dec 3, 2026 (arXiv v1)",
+        "zhname": "StyleWarp：面向风格化且速度可控机器人行走的相位对齐步态模型",
+        "zh_title": "StyleWarp：面向风格化且速度可控机器人行走的相位对齐步态模型"
+      },
+      {
         "title": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain",
         "path": "papers/05_Locomotion/RIPPLE/RIPPLE.md",
         "url": "/papers/05_Locomotion/RIPPLE/RIPPLE.html",
