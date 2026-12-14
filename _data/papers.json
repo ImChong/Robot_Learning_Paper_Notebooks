@@ -3000,6 +3000,25 @@
     "display_name": "Manipulation",
     "papers": [
       {
+        "title": "Autonomous Archery with a Humanoid Robot",
+        "path": "papers/06_Manipulation/Autonomous_Archery_with_a_Humanoid_Robot/Autonomous_Archery_with_a_Humanoid_Robot.md",
+        "url": "/papers/06_Manipulation/Autonomous_Archery_with_a_Humanoid_Robot/Autonomous_Archery_with_a_Humanoid_Robot.html",
+        "dir": "Autonomous_Archery_with_a_Humanoid_Robot",
+        "arxiv": "2612.06032v1",
+        "summary_zh": "针对固定机械臂射箭难以直接迁移至全身平衡受限的竞赛人形机器人的问题，Autonomous Archery with a Humanoid Robot 在成人尺寸平台 Polaris 上构建了纯实机运行的轻量级 ROS1 闭环系统：用 YO…",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月3日（arXiv v1）",
+        "published_date_en": "Dec 3, 2026 (arXiv v1)",
+        "zhname": "人形机器人自主射箭系统",
+        "zh_title": "人形机器人自主射箭系统"
+      },
+      {
         "title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
         "path": "papers/06_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation.md",
         "url": "/papers/06_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation.html",
