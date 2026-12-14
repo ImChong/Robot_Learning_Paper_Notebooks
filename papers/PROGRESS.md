@@ -953,7 +953,7 @@
 
 | #   | 论文                                                                                                                                                        | 日期      | 🌟  | 状态   |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1369  | [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032) | 2026.12 |   | ⏳ 待读 |
+| 1369  | [Autonomous Archery with a Humanoid Robot](https://arxiv.org/abs/2612.06032) ✅ [笔记](06_Manipulation/Autonomous_Archery_with_a_Humanoid_Robot/Autonomous_Archery_with_a_Humanoid_Robot.md) | 2026.12 |   | ✅ 已总结 |
 | 1370  | [SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models](https://arxiv.org/abs/2611.41634) | 2026.11 |   | ⏳ 待读 |
 | 1305  | [FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation](https://arxiv.org/abs/2611.34884) ✅ [笔记](06_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation/FineDex__Bridging_Fine-Grained_Human-Object_Interaction_Generation_to_Dexterous_Humanoid_Manipulation.md) | 2026.11 |   | ✅ 已总结 |
 | 1306  | [RoboEvo²: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](https://arxiv.org/abs/2611.34675) | 2026.11 |   | ⏳ 待读 |

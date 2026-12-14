@@ -13,6 +13,7 @@
 
 | 日期 | 论文索引 | 笔记 | 分类 | 源码 |
 |------|:---:|------|------|------|
+| 2026-12-14 | 1369 | [Autonomous Archery with a Humanoid Robot](06_Manipulation/Autonomous_Archery_with_a_Humanoid_Robot/Autonomous_Archery_with_a_Humanoid_Robot.md)（arXiv HTML v1 与 PDF v1 全 7 页已核验） | Manipulation | 截至 2026-12-14 未发现公开项目主页与开源代码仓库，无源码时序图 |
 | 2026-12-13 | 1359 | [StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion](05_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion.md)（arXiv HTML v1 与 PDF v1 全 8 页已核验） | Locomotion | 截至 2026-12-13 未发现官方公开项目主页与开源代码仓库，无源码时序图 |
 | 2026-12-12 | 1320 | [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](04_Loco-Manipulation_and_WBC/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics.md)（arXiv HTML v1 与 PDF v1 全 12 页及项目主页已核验） | Loco-Manipulation / WBC | 截至 2026-12-12 未发现 RoboMo 开源代码仓库（`Robo-Mo/Robo-Mo.github.io` 仅含项目主页模板），无源码时序图 |
 | 2026-12-11 | 1397 | [Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids](14_Human_Motion/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids.md)（arXiv HTML v1 与 PDF v1 全 32 页已核验） | Human Motion | 未发现公开项目主页与开源源码仓库，无源码时序图 |

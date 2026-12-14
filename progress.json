@@ -41,21 +41,30 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "05_Locomotion",
-      "last_index": 1359,
-      "last_title": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
-      "next_module": "06_Manipulation",
-      "last_completed_date": "2026-12-13",
-      "note": "arXiv abs/HTML v1 与 PDF v1（全 8 页：Sec. I–VII、式 (1)–(9)、表 I–VI、图 1–6）已核验；未发现官方项目主页与开源代码仓库，故不绘制源码时序图",
-      "last_date": "2026-12-13",
+      "last_module": "06_Manipulation",
+      "last_index": 1369,
+      "last_title": "Autonomous Archery with a Humanoid Robot",
+      "next_module": "07_Teleoperation",
+      "last_completed_date": "2026-12-14",
+      "note": "arXiv abs/HTML v1 与 PDF v1（全 7 页：Sec. I–VII、Table I–II、Fig. 1–6）已核验；未发现公开项目主页与开源代码仓库，故不绘制源码时序图",
+      "last_date": "2026-12-14",
       "next_candidate": null,
-      "last_completed": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion"
+      "last_completed": "Autonomous Archery with a Humanoid Robot"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-14",
+        "index": 1369,
+        "title": "Autonomous Archery with a Humanoid Robot (arXiv:2612.06032)",
+        "folder": "papers/06_Manipulation/Autonomous_Archery_with_a_Humanoid_Robot",
+        "module": "06_Manipulation",
+        "arxiv": "2612.06032",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全 7 页已核验；未发现公开项目主页或开源代码仓库，含方法流程图，无源码时序图"
+      },
       {
         "date": "2026-12-13",
         "index": 1359,
