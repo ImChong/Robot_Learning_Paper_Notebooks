@@ -1073,7 +1073,7 @@
 
 | #   | 论文                                                                                                                                                             | 日期      | 🌟  | 状态   |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1371  | [iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation](https://arxiv.org/abs/2612.00389) | 2026.11 |   | ⏳ 待读 |
+| 1371  | [iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation](https://arxiv.org/abs/2612.00389) ✅ [笔记](07_Teleoperation/iCub-LeRobot__A_VR_Teleoperation_Framework_for_Scalable_VLA_Dataset_Generation/iCub-LeRobot__A_VR_Teleoperation_Framework_for_Scalable_VLA_Dataset_Generation.md) | 2026.11 |  | ✅ 已总结 |
 | 1307  | [CA-GMT: Contact-Aware Low-Rank Adaptation of Motion Tracking for Whole-Body Teleoperation](https://openreview.net/forum?id=u2dtQWAFQo) | 2026.11 |   | ⏳ 待读 |
 | 1260  | [MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams](https://arxiv.org/abs/2611.19998) ✅ [笔记](07_Teleoperation/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams.md) | 2026.11 |  | ✅ 已总结 |
 | 1230  | [Gated Residual Body-Hand Coordination for Whole-Body Humanoid Teleoperation](https://arxiv.org/abs/2609.18763) | 2026.09 |  | ⏳ 待读 |

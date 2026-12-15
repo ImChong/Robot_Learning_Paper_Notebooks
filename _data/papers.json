@@ -4324,6 +4324,25 @@
     "display_name": "Teleoperation",
     "papers": [
       {
+        "title": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation",
+        "path": "papers/07_Teleoperation/iCub-LeRobot__A_VR_Teleoperation_Framework_for_Scalable_VLA_Dataset_Generation/iCub-LeRobot__A_VR_Teleoperation_Framework_for_Scalable_VLA_Dataset_Generation.md",
+        "url": "/papers/07_Teleoperation/iCub-LeRobot__A_VR_Teleoperation_Framework_for_Scalable_VLA_Dataset_Generation/iCub-LeRobot__A_VR_Teleoperation_Framework_for_Scalable_VLA_Dataset_Generation.html",
+        "dir": "iCub-LeRobot__A_VR_Teleoperation_Framework_for_Scalable_VLA_Dataset_Generation",
+        "arxiv": "2612.00389",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月30日（arXiv v1 提交）",
+        "published_date_en": "Nov 30, 2026 (arXiv v1 提交)",
+        "zhname": "iCub-LeRobot：面向可扩展 VLA 数据集生成的 VR 遥操作框架",
+        "zh_title": "iCub-LeRobot：面向可扩展 VLA 数据集生成的 VR 遥操作框架"
+      },
+      {
         "title": "MoViC: Real-Time Humanoid Whole-Body Control from Monocular Video Streams",
         "path": "papers/07_Teleoperation/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams.md",
         "url": "/papers/07_Teleoperation/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams/MoViC__Real-Time_Humanoid_Whole-Body_Control_from_Monocular_Video_Streams.html",
