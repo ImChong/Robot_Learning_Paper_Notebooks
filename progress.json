@@ -41,21 +41,32 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "06_Manipulation",
-      "last_index": 1369,
-      "last_title": "Autonomous Archery with a Humanoid Robot",
-      "next_module": "07_Teleoperation",
-      "last_completed_date": "2026-12-14",
-      "note": "arXiv abs/HTML v1 与 PDF v1（全 7 页：Sec. I–VII、Table I–II、Fig. 1–6）已核验；未发现公开项目主页与开源代码仓库，故不绘制源码时序图",
-      "last_date": "2026-12-14",
+      "last_module": "07_Teleoperation",
+      "last_index": 1371,
+      "last_title": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation",
+      "next_module": "08_Navigation",
+      "last_completed_date": "2026-12-15",
+      "note": "arXiv abs/HTML v1 与 PDF v1（全 6 页：Sec. I–VI、Table I–II、Fig. 1–3）、项目页 camada-utfsm.github.io/icub-lerobot 及源码仓库 CAMADA-UTFSM/REPO_ICUB（icub-lerobot/play_mujoco.py、icubteleop.py、icub_mujoco.py、recorder_mujoco.py）已核验，含方法流程图与源码运行时序图",
+      "last_date": "2026-12-15",
       "next_candidate": null,
-      "last_completed": "Autonomous Archery with a Humanoid Robot"
+      "last_completed": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-15",
+        "index": 1371,
+        "title": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation (arXiv:2612.00389)",
+        "folder": "papers/07_Teleoperation/iCub-LeRobot__A_VR_Teleoperation_Framework_for_Scalable_VLA_Dataset_Generation",
+        "module": "07_Teleoperation",
+        "arxiv": "2612.00389",
+        "project_page": "https://camada-utfsm.github.io/icub-lerobot/",
+        "code": "https://github.com/CAMADA-UTFSM/REPO_ICUB",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全 6 页、项目页及源码仓库 CAMADA-UTFSM/REPO_ICUB（icub-lerobot/）已核验，含方法流程图与源码运行时序图"
+      },
       {
         "date": "2026-12-14",
         "index": 1369,
