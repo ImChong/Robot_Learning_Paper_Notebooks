@@ -1134,7 +1134,7 @@
 
 | #   | 论文                                                                                                                                                         | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1426  | [LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](https://arxiv.org/abs/2612.15247) | 2026.12 |   | ⏳ 待读 |
+| 1426  | [LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze](https://arxiv.org/abs/2612.15247) ✅ [笔记](08_Navigation/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze.md) | 2026.12 |   | ✅ 已总结 |
 | 1427  | [HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning](https://arxiv.org/abs/2612.12609) | 2026.12 |   | ⏳ 待读 |
 | 1372  | [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297) | 2026.12 |   | ⏳ 待读 |
 | 1373  | [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) | 2026.12 |   | ⏳ 待读 |
