@@ -41,21 +41,31 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "07_Teleoperation",
-      "last_index": 1371,
-      "last_title": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation",
-      "next_module": "08_Navigation",
-      "last_completed_date": "2026-12-15",
-      "note": "arXiv abs/HTML v1 与 PDF v1（全 6 页：Sec. I–VI、Table I–II、Fig. 1–3）、项目页 camada-utfsm.github.io/icub-lerobot 及源码仓库 CAMADA-UTFSM/REPO_ICUB（icub-lerobot/play_mujoco.py、icubteleop.py、icub_mujoco.py、recorder_mujoco.py）已核验，含方法流程图与源码运行时序图",
-      "last_date": "2026-12-15",
+      "last_module": "08_Navigation",
+      "last_index": 1426,
+      "last_title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
+      "next_module": "09_State_Estimation",
+      "last_completed_date": "2026-12-16",
+      "note": "arXiv abs/HTML v1 与 PDF v1（全 26 页）及官方项目页 long-humanoid.github.io 已核验；未发现公开训练/部署源码仓库（LoNG-humanoid.github.io 仅托管项目页），含方法流程图与双视界算例，无源码时序图",
+      "last_date": "2026-12-16",
       "next_candidate": null,
-      "last_completed": "iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation"
+      "last_completed": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-16",
+        "index": 1426,
+        "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze (arXiv:2612.15247)",
+        "folder": "papers/08_Navigation/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze",
+        "module": "08_Navigation",
+        "arxiv": "2612.15247",
+        "project_page": "https://long-humanoid.github.io/",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全 26 页及项目页已核验；未发现公开训练/部署源码仓库，含方法流程图与算例，无源码时序图"
+      },
       {
         "date": "2026-12-15",
         "index": 1371,

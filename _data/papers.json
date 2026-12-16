@@ -5732,6 +5732,25 @@
     "display_name": "Navigation",
     "papers": [
       {
+        "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
+        "path": "papers/08_Navigation/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze.md",
+        "url": "/papers/08_Navigation/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze.html",
+        "dir": "LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze",
+        "arxiv": "2612.15247",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月9日（arXiv v1 提交，已投 IEEE）",
+        "published_date_en": "Dec 9, 2026 (arXiv v1 提交, 已投 IEEE)",
+        "zhname": "LoNG：统一学习人形机器人运动控制、导航与凝视",
+        "zh_title": "LoNG：统一学习人形机器人运动控制、导航与凝视"
+      },
+      {
         "title": "What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage",
         "path": "papers/08_Navigation/What_Must_a_Model_Tell_a_Planner__Outcome_Interfaces_for_Risk-Aware_Planning_After_Robot_Damage/What_Must_a_Model_Tell_a_Planner__Outcome_Interfaces_for_Risk-Aware_Planning_After_Robot_Damage.md",
         "url": "/papers/08_Navigation/What_Must_a_Model_Tell_a_Planner__Outcome_Interfaces_for_Risk-Aware_Planning_After_Robot_Damage/What_Must_a_Model_Tell_a_Planner__Outcome_Interfaces_for_Risk-Aware_Planning_After_Robot_Damage.html",
