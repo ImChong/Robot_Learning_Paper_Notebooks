@@ -6573,6 +6573,25 @@
         "zh_title": "GAIT：用「惯性-腿部」分词与注意力做足式机器人本体感知状态估计"
       },
       {
+        "title": "Proprioceptive-visual correspondence enables self-other distinction in humanoid robots",
+        "path": "papers/09_State_Estimation/Proprioceptive-Visual_Correspondence_Enables_Self-Other_Distinction_in_Humanoid_Robots/Proprioceptive-Visual_Correspondence_Enables_Self-Other_Distinction_in_Humanoid_Robots.md",
+        "url": "/papers/09_State_Estimation/Proprioceptive-Visual_Correspondence_Enables_Self-Other_Distinction_in_Humanoid_Robots/Proprioceptive-Visual_Correspondence_Enables_Self-Other_Distinction_in_Humanoid_Robots.html",
+        "dir": "Proprioceptive-Visual_Correspondence_Enables_Self-Other_Distinction_in_Humanoid_Robots",
+        "arxiv": "2606.13222",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年6月11日（arXiv v1 提交）",
+        "published_date_en": "Jun 11, 2026 (arXiv v1 提交)",
+        "zhname": "本体视觉对应实现人形机器人的自我—他人区分与无运动学自建模",
+        "zh_title": "本体视觉对应实现人形机器人的自我—他人区分与无运动学自建模"
+      },
+      {
         "title": "OCELOT: Odometry and Contact Estimation for Legged Robots",
         "path": "papers/09_State_Estimation/OCELOT__Odometry_and_Contact_Estimation_for_Legged_Robots/OCELOT__Odometry_and_Contact_Estimation_for_Legged_Robots.md",
         "url": "/papers/09_State_Estimation/OCELOT__Odometry_and_Contact_Estimation_for_Legged_Robots/OCELOT__Odometry_and_Contact_Estimation_for_Legged_Robots.html",

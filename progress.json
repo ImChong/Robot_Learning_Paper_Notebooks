@@ -41,21 +41,32 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "08_Navigation",
-      "last_index": 1426,
-      "last_title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
-      "next_module": "09_State_Estimation",
-      "last_completed_date": "2026-12-16",
-      "note": "arXiv abs/HTML v1 与 PDF v1（全 26 页）及官方项目页 long-humanoid.github.io 已核验；未发现公开训练/部署源码仓库（LoNG-humanoid.github.io 仅托管项目页），含方法流程图与双视界算例，无源码时序图",
-      "last_date": "2026-12-16",
+      "last_module": "09_State_Estimation",
+      "last_index": 702,
+      "last_title": "Proprioceptive-visual correspondence enables self-other distinction in humanoid robots",
+      "next_module": "10_Sim-to-Real",
+      "last_completed_date": "2026-12-17",
+      "note": "arXiv abs 页面与官方 PDF v1（全 23 页）及官方项目页 euron-zc.github.io/humanoid-self-model/ 已核验；官方 GitHub 仓库 Euron-ZC/Humanoid-self-other-distincton-model 仅含 README（Code coming soon），暂无公开训练/推理源码，含方法流程图与两阶段维度算例，无源码时序图",
+      "last_date": "2026-12-17",
       "next_candidate": null,
-      "last_completed": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze"
+      "last_completed": "Proprioceptive-visual correspondence enables self-other distinction in humanoid robots"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-17",
+        "index": 702,
+        "title": "Proprioceptive-visual correspondence enables self-other distinction in humanoid robots (arXiv:2606.13222)",
+        "folder": "papers/09_State_Estimation/Proprioceptive-Visual_Correspondence_Enables_Self-Other_Distinction_in_Humanoid_Robots",
+        "module": "09_State_Estimation",
+        "arxiv": "2606.13222",
+        "project_page": "https://euron-zc.github.io/humanoid-self-model/",
+        "code": "https://github.com/Euron-ZC/Humanoid-self-other-distincton-model",
+        "source": "arXiv abs 与 PDF v1 全 23 页及项目页已核验；官方 GitHub 仓库仅含 README（Code coming soon），含方法流程图与两阶段维度算例，无源码时序图"
+      },
       {
         "date": "2026-12-16",
         "index": 1426,
