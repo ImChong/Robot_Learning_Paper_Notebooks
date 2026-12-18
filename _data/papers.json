@@ -6858,6 +6858,26 @@
     "display_name": "Sim-to-Real",
     "papers": [
       {
+        "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
+        "path": "papers/10_Sim-to-Real/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing.md",
+        "url": "/papers/10_Sim-to-Real/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing.html",
+        "dir": "AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing",
+        "arxiv": "2612.12289",
+        "has_open_source": true,
+        "summary_zh": "针对人形机器人全身运动跟踪控制器（WBC）难以直接跨本体复用、而重新训练或 RL 微调既耗算力又难以解释的问题，AgentMimic 让四个大模型智能体在共享实验日志与 MuJoCo 仿真闭环中分析结构性动力学/运动学失配并直接编写权重编…",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月8日（arXiv v1 提交）",
+        "published_date_en": "Dec 8, 2026 (arXiv v1 提交)",
+        "zhname": "AgentMimic：基于智能体权重编辑的跨本体人形机器人全身控制迁移",
+        "zh_title": "AgentMimic：基于智能体权重编辑的跨本体人形机器人全身控制迁移"
+      },
+      {
         "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
         "path": "papers/10_Sim-to-Real/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid.md",
         "url": "/papers/10_Sim-to-Real/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid.html",

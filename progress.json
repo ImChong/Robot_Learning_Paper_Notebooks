@@ -41,21 +41,32 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "09_State_Estimation",
-      "last_index": 702,
-      "last_title": "Proprioceptive-visual correspondence enables self-other distinction in humanoid robots",
-      "next_module": "10_Sim-to-Real",
-      "last_completed_date": "2026-12-17",
-      "note": "arXiv abs 页面与官方 PDF v1（全 23 页）及官方项目页 euron-zc.github.io/humanoid-self-model/ 已核验；官方 GitHub 仓库 Euron-ZC/Humanoid-self-other-distincton-model 仅含 README（Code coming soon），暂无公开训练/推理源码，含方法流程图与两阶段维度算例，无源码时序图",
-      "last_date": "2026-12-17",
+      "last_module": "10_Sim-to-Real",
+      "last_index": 1428,
+      "last_title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
+      "next_module": "11_Simulation_Benchmark",
+      "last_completed_date": "2026-12-18",
+      "note": "arXiv abs/HTML v1 与 PDF v1 全文、项目页 agentmimic.github.io 及官方源码仓库 jasoon-chen/AgentMimic（scripts/build_h2_policy.py、agentmimic/edits/h2_release.py、context.py、prompts/）已核验；含方法流程图、源码运行时序图与归一化回报验算实例",
+      "last_date": "2026-12-18",
       "next_candidate": null,
-      "last_completed": "Proprioceptive-visual correspondence enables self-other distinction in humanoid robots"
+      "last_completed": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-18",
+        "index": 1428,
+        "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing (arXiv:2612.12289)",
+        "folder": "papers/10_Sim-to-Real/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing",
+        "module": "10_Sim-to-Real",
+        "arxiv": "2612.12289",
+        "project_page": "https://agentmimic.github.io/",
+        "code": "https://github.com/jasoon-chen/AgentMimic",
+        "source": "arXiv abs/HTML v1 与 PDF v1 全文、项目页及 jasoon-chen/AgentMimic 源码已核验，含方法流程图、源码运行时序图与数值验算实例"
+      },
       {
         "date": "2026-12-17",
         "index": 702,
