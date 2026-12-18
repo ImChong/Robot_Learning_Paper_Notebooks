@@ -1225,7 +1225,7 @@
 
 | #   | 论文                                                                                                                                             | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1428  | [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/abs/2612.12289) | 2026.12 |   | ⏳ 待读 |
+| 1428  | [AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing](https://arxiv.org/abs/2612.12289) ✅ [笔记](10_Sim-to-Real/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing.md) | 2026.12 |   | ✅ 已总结 |
 | 1378  | [What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid](https://arxiv.org/abs/2612.03747) ✅ [笔记](10_Sim-to-Real/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid/What_Matters_for_Sim-to-Real_Locomotion_on_Your_Newly_Built_Humanoid.md) | 2026.12 | 🌟 | ✅ 已总结 |
 | 1379  | [SplatSlopes: A Real2Sim2Real RGB-D Test-Time Training Framework for Humanoid Locomotion on Challenging Terrain](https://arxiv.org/abs/2612.03074) | 2026.12 |   | ⏳ 待读 |
 | 1311  | [Beyond Domain Randomization: Real-World Policy Adaptation in Learned Dynamics for Legged Robots](https://arxiv.org/abs/2611.30784) | 2026.11 |   | ⏳ 待读 |
