@@ -7855,6 +7855,24 @@
     "display_name": "Simulation Benchmark",
     "papers": [
       {
+        "title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+        "path": "papers/11_Simulation_Benchmark/CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap/CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap.md",
+        "url": "/papers/11_Simulation_Benchmark/CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap/CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap.html",
+        "dir": "CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap",
+        "arxiv": "2612.19531",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月12日（arXiv v1）",
+        "published_date_en": "Dec 12, 2026 (arXiv v1)",
+        "zhname": "桌面基准掩盖了差距：前沿大语言模型的人形机器人与灵巧手实机评测",
+        "zh_title": "桌面基准掩盖了差距：前沿大语言模型的人形机器人与灵巧手实机评测"
+      },
+      {
         "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
         "path": "papers/11_Simulation_Benchmark/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions.md",
         "url": "/papers/11_Simulation_Benchmark/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions/HuGEM__Humanoid_Manipulation_Dataset_with_Paired_Goal_and_Execution_Instructions.html",
