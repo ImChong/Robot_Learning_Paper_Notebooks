@@ -41,21 +41,31 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "10_Sim-to-Real",
-      "last_index": 1428,
-      "last_title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
-      "next_module": "11_Simulation_Benchmark",
-      "last_completed_date": "2026-12-18",
-      "note": "arXiv abs/HTML v1 与 PDF v1 全文、项目页 agentmimic.github.io 及官方源码仓库 jasoon-chen/AgentMimic（scripts/build_h2_policy.py、agentmimic/edits/h2_release.py、context.py、prompts/）已核验；含方法流程图、源码运行时序图与归一化回报验算实例",
-      "last_date": "2026-12-18",
+      "last_module": "11_Simulation_Benchmark",
+      "last_index": 1499,
+      "last_title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
+      "next_module": "12_Hardware_Design",
+      "last_completed_date": "2026-12-21",
+      "note": "已核验 arXiv PDF v1（全 14 页）、HTML v1（含附录 A）、官方项目介绍和 Hugging Face 录像说明。论文所列项目入口显示 404。未查到公开评测实现，笔记含方法流程图和里程碑算例。",
+      "last_date": "2026-12-21",
       "next_candidate": null,
-      "last_completed": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing"
+      "last_completed": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-21",
+        "index": 1499,
+        "title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands (arXiv:2612.19531)",
+        "folder": "papers/11_Simulation_Benchmark/CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap",
+        "module": "11_Simulation_Benchmark",
+        "arxiv": "2612.19531",
+        "project_page": "https://current-robotics.com/blog/currentdojo",
+        "source": "已核验 arXiv PDF v1（全 14 页）、HTML v1（含附录 A）、官方项目介绍和 Hugging Face 录像说明。论文所列项目入口显示 404，未查到公开评测实现。"
+      },
       {
         "date": "2026-12-18",
         "index": 1428,

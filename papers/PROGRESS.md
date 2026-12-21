@@ -1329,7 +1329,7 @@
 
 | #   | 论文                                                                                                                                         | 日期      | 🌟  | 状态   |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------- | --- | ---- |
-| 1499  | [Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531) | 2026.12 |   | ⏳ 待读 |
+| 1499  | [Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531) ✅ [笔记](11_Simulation_Benchmark/CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap/CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap.md) | 2026-12-12 |   | ✅ 已总结 |
 | 1500  | [NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics](https://arxiv.org/abs/2612.14423) | 2026.12 |   | ⏳ 待读 |
 | 1501  | [RallyTT:A Motion-Capture Dataset with Benchmarks for Multi-Skill Control and Interaction Modeling in Humanoid Table Tennis, AAAI 2027](https://arxiv.org/abs/2612.14158) | 2026.12 |   | ⏳ 待读 |
 | 1502  | [RoboDeliberator: Benchmarking Agentic Cognitive Capabilities in Interactive Embodied Tasks](https://arxiv.org/abs/2612.10561) | 2026.12 |   | ⏳ 待读 |
