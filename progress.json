@@ -41,21 +41,31 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "11_Simulation_Benchmark",
-      "last_index": 1499,
-      "last_title": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands",
-      "next_module": "12_Hardware_Design",
-      "last_completed_date": "2026-12-21",
-      "note": "已核验 arXiv PDF v1（全 14 页）、HTML v1（含附录 A）、官方项目介绍和 Hugging Face 录像说明。论文所列项目入口显示 404。未查到公开评测实现，笔记含方法流程图和里程碑算例。",
-      "last_date": "2026-12-21",
+      "last_module": "12_Hardware_Design",
+      "last_index": 1312,
+      "last_title": "Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education",
+      "next_module": "13_Physics-Based_Animation",
+      "last_completed_date": "2026-12-22",
+      "note": "已核验 arXiv PDF v1 全 8 页、HTML v1、官方项目页与网页演示推理脚本，以及公开仿真桥接组件。训练与真机控制源码未能核验。笔记含方法流程图、网页推理时序和膝踝传动算例。",
+      "last_date": "2026-12-22",
       "next_candidate": null,
-      "last_completed": "Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands"
+      "last_completed": "Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-22",
+        "index": 1312,
+        "title": "Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education (arXiv:2611.29868)",
+        "folder": "papers/12_Hardware_Design/Arcadian__Open-Source_Humanoid_Ecosystem",
+        "module": "12_Hardware_Design",
+        "arxiv": "2611.29868",
+        "project_page": "https://arcadian-humanoid.github.io/",
+        "source": "已核验 PDF v1 全 8 页、HTML v1、项目页、GitBook、网页演示的 MuJoCo 与 ONNX 推理实现及公开的 arc-bridge。训练和真机控制仓库地址不完整，未能核验。"
+      },
       {
         "date": "2026-12-21",
         "index": 1499,

@@ -7371,6 +7371,24 @@
         "zh_title": "腿部连杆机构对人形机器人关节空间动力学的状态相关影响"
       },
       {
+        "title": "Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education",
+        "path": "papers/12_Hardware_Design/Arcadian__Open-Source_Humanoid_Ecosystem/Arcadian__Open-Source_Humanoid_Ecosystem.md",
+        "url": "/papers/12_Hardware_Design/Arcadian__Open-Source_Humanoid_Ecosystem/Arcadian__Open-Source_Humanoid_Ecosystem.html",
+        "dir": "Arcadian__Open-Source_Humanoid_Ecosystem",
+        "arxiv": "2611.29868",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年11月23日（arXiv v1）",
+        "published_date_en": "Nov 23, 2026 (arXiv v1)",
+        "zhname": "Arcadian：面向科研与教学的低门槛、可定制开源人形机器人生态",
+        "zh_title": "Arcadian：面向科研与教学的低门槛、可定制开源人形机器人生态"
+      },
+      {
         "title": "QDD-MM: A Simple and Compact Open-Source Muscle Module with Quasi-Direct-Drive Motor for Tendon-driven Robots",
         "path": "papers/12_Hardware_Design/QDD-MM/QDD-MM.md",
         "url": "/papers/12_Hardware_Design/QDD-MM/QDD-MM.html",
