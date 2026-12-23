@@ -8632,6 +8632,25 @@
     "display_name": "Physics-Based Animation",
     "papers": [
       {
+        "title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking",
+        "path": "papers/13_Physics-Based_Animation/PMM__Physicalizing_the_Motion_Manifold_through_Supervised_Tracking/PMM__Physicalizing_the_Motion_Manifold_through_Supervised_Tracking.md",
+        "url": "/papers/13_Physics-Based_Animation/PMM__Physicalizing_the_Motion_Manifold_through_Supervised_Tracking/PMM__Physicalizing_the_Motion_Manifold_through_Supervised_Tracking.html",
+        "dir": "PMM__Physicalizing_the_Motion_Manifold_through_Supervised_Tracking",
+        "arxiv": "2612.26671",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月16日（arXiv v1）",
+        "published_date_en": "Dec 16, 2026 (arXiv v1)",
+        "zhname": "PMM：基于监督跟踪的运动流形物理化",
+        "zh_title": "PMM：基于监督跟踪的运动流形物理化"
+      },
+      {
         "title": "Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling",
         "path": "papers/13_Physics-Based_Animation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation.md",
         "url": "/papers/13_Physics-Based_Animation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation.html",

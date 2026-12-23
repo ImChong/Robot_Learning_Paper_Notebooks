@@ -1484,7 +1484,7 @@
 
 | #   | 论文                                                                                                                                               | 日期      | 🌟  | 状态   |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------ | ------- | --- | ---- |
-| 1505  | [PMM: Physicalizing the Motion Manifold through Supervised Tracking](https://arxiv.org/abs/2612.26671) | 2026.12 | 🌟 | ⏳ 待读 |
+| 1505  | [PMM: Physicalizing the Motion Manifold through Supervised Tracking](https://arxiv.org/abs/2612.26671) ✅ [笔记](13_Physics-Based_Animation/PMM__Physicalizing_the_Motion_Manifold_through_Supervised_Tracking/PMM__Physicalizing_the_Motion_Manifold_through_Supervised_Tracking.md) | 2026-12-16 | 🌟 | ✅ 已总结 |
 | 1506  | [UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction](https://arxiv.org/abs/2612.17239) | 2026.12 |   | ⏳ 待读 |
 | 1432  | [SoLO: Single-lookahead Latent Humanoid cOntroller for Robust Trajectory Tracking](https://arxiv.org/abs/2612.14127) | 2026.12 |   | ⏳ 待读 |
 | 1390  | [Reinforcement Learning for Diverse Motion Tracking in Musculoskeletal Simulation with Biased Sampling](https://arxiv.org/abs/2612.01350) ✅ [笔记](13_Physics-Based_Animation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation/Reinforcement_Learning_for_Diverse_Motion_Tracking_in_Musculoskeletal_Simulation.md) | 2026.12 |   | ✅ 已总结 |
