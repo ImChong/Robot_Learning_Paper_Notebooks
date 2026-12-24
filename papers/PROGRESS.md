@@ -1592,7 +1592,7 @@
 
 | #   | 论文                                                                                                                                   | 日期      | 🌟  | 状态   |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------ | ------- | --- | ---- |
-| 1507  | [MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers](https://arxiv.org/abs/2612.28923) | 2026.12 | 🌟 | ⏳ 待读 |
+| 1507  | [MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers](https://arxiv.org/abs/2612.28923) ✅ [笔记](14_Human_Motion/MOTIF__Language-Annotated_Motion_Capture/MOTIF__Language-Annotated_Motion_Capture.md) | 2026-12-17 | 🌟 | ✅ 已总结 |
 | 1508  | [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656) | 2026.12 |   | ⏳ 待读 |
 | 1509  | [SpeechForcing: Streaming Co-Speech Motion Generation for Humanoid Robots](https://arxiv.org/abs/2612.21790) | 2026.12 |   | ⏳ 待读 |
 | 1510  | [PocketTAKE: Directing Whole-Body Motion in the Palm of Your Hand](https://arxiv.org/abs/2612.20783) | 2026.12 |   | ⏳ 待读 |
