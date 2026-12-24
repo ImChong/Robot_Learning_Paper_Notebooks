@@ -9122,6 +9122,25 @@
     "display_name": "Human Motion",
     "papers": [
       {
+        "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
+        "path": "papers/14_Human_Motion/MOTIF__Language-Annotated_Motion_Capture/MOTIF__Language-Annotated_Motion_Capture.md",
+        "url": "/papers/14_Human_Motion/MOTIF__Language-Annotated_Motion_Capture/MOTIF__Language-Annotated_Motion_Capture.html",
+        "dir": "MOTIF__Language-Annotated_Motion_Capture",
+        "arxiv": "2612.28923",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月17日（arXiv v1）",
+        "published_date_en": "Dec 17, 2026 (arXiv v1)",
+        "zhname": "MOTIF：含手指动作的语言标注运动捕捉数据集",
+        "zh_title": "MOTIF：含手指动作的语言标注运动捕捉数据集"
+      },
+      {
         "title": "Say It Differently, Move the Same: Trustworthy Motion Generation for Language-Driven Humanoids",
         "path": "papers/14_Human_Motion/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids.md",
         "url": "/papers/14_Human_Motion/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids/STRIDE__Trustworthy_Motion_Generation_for_Language-Driven_Humanoids.html",

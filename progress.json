@@ -41,21 +41,32 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "13_Physics-Based_Animation",
-      "last_index": 1505,
-      "last_title": "PMM: Physicalizing the Motion Manifold through Supervised Tracking",
-      "next_module": "14_Human_Motion",
-      "last_completed_date": "2026-12-23",
-      "note": "已核验 arXiv PDF v1 全 20 页、官方 HTML、项目主页及平地交互式行走训练和离线推理源码。笔记含闭环训练流程、ONNX 推理时序和往返余量算例。",
-      "last_date": "2026-12-23",
+      "last_module": "14_Human_Motion",
+      "last_index": 1507,
+      "last_title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
+      "next_module": "04_Loco-Manipulation_and_WBC",
+      "last_completed_date": "2026-12-24",
+      "note": "已核验 arXiv PDF v1 全 9 页、官方 HTML 正文、项目页及公开源码。笔记含数据处理流程、T 姿态续接源码时序和首帧过渡算例。",
+      "last_date": "2026-12-24",
       "next_candidate": null,
-      "last_completed": "PMM: Physicalizing the Motion Manifold through Supervised Tracking"
+      "last_completed": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-24",
+        "index": 1507,
+        "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers (arXiv:2612.28923)",
+        "folder": "papers/14_Human_Motion/MOTIF__Language-Annotated_Motion_Capture",
+        "module": "14_Human_Motion",
+        "arxiv": "2612.28923",
+        "project_page": "https://motifdataset.github.io/",
+        "code": "https://github.com/kyungrokrho/motif_dataset",
+        "source": "已核验 PDF v1 全 9 页、官方 HTML 正文、项目与数据入口，以及公开的重定向、文本生成、SuperMimic 训练和仿真评测源码。"
+      },
       {
         "date": "2026-12-23",
         "index": 1505,
