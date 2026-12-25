@@ -3008,6 +3008,23 @@
         "published_date_en": "May 10, 2025",
         "zhname": "FALCON：力自适应的人形移动操作",
         "zh_title": "FALCON：力自适应的人形移动操作"
+      },
+      {
+        "title": "SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation",
+        "path": "papers/04_Loco-Manipulation_and_WBC/SuperSONIC__Scaling_and_Unifying_Perceptive_Skills/SuperSONIC__Scaling_and_Unifying_Perceptive_Skills.md",
+        "url": "/papers/04_Loco-Manipulation_and_WBC/SuperSONIC__Scaling_and_Unifying_Perceptive_Skills/SuperSONIC__Scaling_and_Unifying_Perceptive_Skills.html",
+        "dir": "SuperSONIC__Scaling_and_Unifying_Perceptive_Skills",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月18日（NVIDIA Technical Report v0）",
+        "published_date_en": "Dec 18, 2026 (NVIDIA Technical Report v0)",
+        "zhname": "SuperSONIC：人形机器人移动操作的感知技能扩展与统一",
+        "zh_title": "SuperSONIC：人形机器人移动操作的感知技能扩展与统一"
       }
     ],
     "zhname": "运动操作与全身控制",
