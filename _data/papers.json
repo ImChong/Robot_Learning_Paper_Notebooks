@@ -1304,6 +1304,24 @@
     "display_name": "Loco-Manipulation and WBC",
     "papers": [
       {
+        "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
+        "path": "papers/04_Loco-Manipulation_and_WBC/ReSoccer__Learning_Generalized_Humanoid_Soccer_Skills/ReSoccer__Learning_Generalized_Humanoid_Soccer_Skills.md",
+        "url": "/papers/04_Loco-Manipulation_and_WBC/ReSoccer__Learning_Generalized_Humanoid_Soccer_Skills/ReSoccer__Learning_Generalized_Humanoid_Soccer_Skills.html",
+        "dir": "ReSoccer__Learning_Generalized_Humanoid_Soccer_Skills",
+        "arxiv": "2612.28589",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月17日（arXiv v1）",
+        "published_date_en": "Dec 17, 2026 (arXiv v1)",
+        "zhname": "ReSoccer：人在环递归改进的人形机器人通用足球技能学习",
+        "zh_title": "ReSoccer：人在环递归改进的人形机器人通用足球技能学习"
+      },
+      {
         "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
         "path": "papers/04_Loco-Manipulation_and_WBC/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics.md",
         "url": "/papers/04_Loco-Manipulation_and_WBC/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics/RoboMo__Bridging_Humanoid_Motion_Generation_and_Whole-Body_Dynamics.html",

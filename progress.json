@@ -41,21 +41,31 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "14_Human_Motion",
-      "last_index": 1507,
-      "last_title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
-      "next_module": "04_Loco-Manipulation_and_WBC",
-      "last_completed_date": "2026-12-24",
-      "note": "已核验 arXiv PDF v1 全 9 页、官方 HTML 正文、项目页及公开源码。笔记含数据处理流程、T 姿态续接源码时序和首帧过渡算例。",
-      "last_date": "2026-12-24",
+      "last_module": "04_Loco-Manipulation_and_WBC",
+      "last_index": 1435,
+      "last_title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
+      "next_module": "05_Locomotion",
+      "last_completed_date": "2026-12-25",
+      "note": "已核验 arXiv PDF v1 全 9 页、官方 HTML 和项目页。项目 GitHub 仓库托管网页，训练实现待发布。笔记含策略重采流程与混合训练算例。",
+      "last_date": "2026-12-25",
       "next_candidate": null,
-      "last_completed": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers"
+      "last_completed": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-25",
+        "index": 1435,
+        "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement (arXiv:2612.28589)",
+        "folder": "papers/04_Loco-Manipulation_and_WBC/ReSoccer__Learning_Generalized_Humanoid_Soccer_Skills",
+        "module": "04_Loco-Manipulation_and_WBC",
+        "arxiv": "2612.28589",
+        "project_page": "https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/",
+        "source": "已核验 PDF v1 全 9 页、官方 HTML 与项目页，并查看项目 GitHub 仓库文件树。训练、评测与部署实现待发布。"
+      },
       {
         "date": "2026-12-24",
         "index": 1507,
