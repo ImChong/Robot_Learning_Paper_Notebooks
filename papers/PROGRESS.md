@@ -110,7 +110,7 @@
 
 | #   | 论文                                                                                                                                                               | 日期         | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | --- | ---- |
-| 1434  | [SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation](https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf) | 2026.12 |   | ⏳ 待读 |
+| 1434  | [SuperSONIC: Scaling and Unifying Perceptive Skills for Humanoid Loco-manipulation](https://nvlabs.github.io/SuperSONIC/SuperSONIC_v0.pdf) ✅ [笔记](04_Loco-Manipulation_and_WBC/SuperSONIC__Scaling_and_Unifying_Perceptive_Skills/SuperSONIC__Scaling_and_Unifying_Perceptive_Skills.md) | 2026.12 |   | ✅ 已总结 |
 | 1435  | [ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement](https://arxiv.org/abs/2612.28589) ✅ [笔记](04_Loco-Manipulation_and_WBC/ReSoccer__Learning_Generalized_Humanoid_Soccer_Skills/ReSoccer__Learning_Generalized_Humanoid_Soccer_Skills.md) | 2026.12 |   | ✅ 已总结 |
 | 1436  | [FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives](https://arxiv.org/abs/2612.26546) | 2026.12 | 🌟 | ⏳ 待读 |
 | 1437  | [MooM: A Unified Multimodal Motion Engine for Heterogeneous Humanoids](https://arxiv.org/abs/2612.26521) | 2026.12 |   | ⏳ 待读 |
