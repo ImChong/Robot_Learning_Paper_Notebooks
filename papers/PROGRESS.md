@@ -742,7 +742,7 @@
 
 | #   | 论文                                                                                                                                                              | 日期      | 🌟  | 状态   |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1473  | [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](https://arxiv.org/abs/2612.29267) | 2026.12 |   | ⏳ 待读 |
+| 1473  | [MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models](https://arxiv.org/abs/2612.29267) ✅ [笔记](05_Locomotion/MA-BPTT__Scaling_Multi-Agent_Reinforcement_Learning/MA-BPTT__Scaling_Multi-Agent_Reinforcement_Learning.md) | 2026.12 |   | ✅ 已总结 |
 | 1474  | [Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control](https://arxiv.org/abs/2612.24638) | 2026.12 |   | ⏳ 待读 |
 | 1475  | [Learning to Walk from CAD: PPO-Based Locomotion Control for the PaiByTwo Biped](https://arxiv.org/abs/2612.23809) | 2026.12 |   | ⏳ 待读 |
 | 1476  | [3D Value Maps from Human Demonstrations for Learning Scene-Aware Humanoid Locomotion](https://arxiv.org/abs/2612.19342) | 2026.12 |   | ⏳ 待读 |

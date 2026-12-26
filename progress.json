@@ -41,21 +41,31 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "04_Loco-Manipulation_and_WBC",
-      "last_index": 1435,
-      "last_title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
-      "next_module": "05_Locomotion",
-      "last_completed_date": "2026-12-25",
-      "note": "已核验 arXiv PDF v1 全 9 页、官方 HTML 和项目页。项目 GitHub 仓库托管网页，训练实现待发布。笔记含策略重采流程与混合训练算例。",
-      "last_date": "2026-12-25",
+      "last_module": "05_Locomotion",
+      "last_index": 1473,
+      "last_title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+      "next_module": "06_Manipulation",
+      "last_completed_date": "2026-12-26",
+      "note": "已核验 arXiv PDF v1 全 19 页、官方 HTML 和项目主页。GitHub 公开的是项目网页仓库，训练实现待发布。笔记含窄门对向通行流程图与跨智能体梯度算例。",
+      "last_date": "2026-12-26",
       "next_candidate": null,
-      "last_completed": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement"
+      "last_completed": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-26",
+        "index": 1473,
+        "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models (arXiv:2612.29267)",
+        "folder": "papers/05_Locomotion/MA-BPTT__Scaling_Multi-Agent_Reinforcement_Learning",
+        "module": "05_Locomotion",
+        "arxiv": "2612.29267",
+        "project_page": "https://mabptt.github.io/",
+        "source": "已核验 arXiv PDF v1 全 19 页（含附录 A–I）、官方 HTML、项目主页与项目 GitHub 仓库的公开文件。训练、评测及策略执行实现待发布。"
+      },
       {
         "date": "2026-12-25",
         "index": 1435,

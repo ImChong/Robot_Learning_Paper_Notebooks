@@ -5173,6 +5173,24 @@
     "display_name": "Locomotion",
     "papers": [
       {
+        "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+        "path": "papers/05_Locomotion/MA-BPTT__Scaling_Multi-Agent_Reinforcement_Learning/MA-BPTT__Scaling_Multi-Agent_Reinforcement_Learning.md",
+        "url": "/papers/05_Locomotion/MA-BPTT__Scaling_Multi-Agent_Reinforcement_Learning/MA-BPTT__Scaling_Multi-Agent_Reinforcement_Learning.html",
+        "dir": "MA-BPTT__Scaling_Multi-Agent_Reinforcement_Learning",
+        "arxiv": "2612.29267",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月17日（arXiv v1）",
+        "published_date_en": "Dec 17, 2026 (arXiv v1)",
+        "zhname": "MA-BPTT：基于可微世界模型的可扩展多智能体强化学习",
+        "zh_title": "MA-BPTT：基于可微世界模型的可扩展多智能体强化学习"
+      },
+      {
         "title": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
         "path": "papers/05_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion.md",
         "url": "/papers/05_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion/StyleWarp__Phase-Aligned_Gait_Models_for_Stylized_Velocity-Controllable_Robot_Locomotion.html",
