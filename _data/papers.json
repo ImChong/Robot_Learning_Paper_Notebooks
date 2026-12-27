@@ -3035,6 +3035,24 @@
     "display_name": "Manipulation",
     "papers": [
       {
+        "title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly",
+        "path": "papers/06_Manipulation/CHIMERA__Compact_Hybrid_Intelligence_for_Robotic_Assembly/CHIMERA__Compact_Hybrid_Intelligence_for_Robotic_Assembly.md",
+        "url": "/papers/06_Manipulation/CHIMERA__Compact_Hybrid_Intelligence_for_Robotic_Assembly/CHIMERA__Compact_Hybrid_Intelligence_for_Robotic_Assembly.html",
+        "dir": "CHIMERA__Compact_Hybrid_Intelligence_for_Robotic_Assembly",
+        "arxiv": "2612.24612",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月15日（arXiv v1）",
+        "published_date_en": "Dec 15, 2026 (arXiv v1)",
+        "zhname": "CHIMERA：面向长程精密机器人装配的紧凑混合智能",
+        "zh_title": "CHIMERA：面向长程精密机器人装配的紧凑混合智能"
+      },
+      {
         "title": "Autonomous Archery with a Humanoid Robot",
         "path": "papers/06_Manipulation/Autonomous_Archery_with_a_Humanoid_Robot/Autonomous_Archery_with_a_Humanoid_Robot.md",
         "url": "/papers/06_Manipulation/Autonomous_Archery_with_a_Humanoid_Robot/Autonomous_Archery_with_a_Humanoid_Robot.html",
