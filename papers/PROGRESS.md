@@ -999,7 +999,7 @@
 
 | #   | 论文                                                                                                                                                        | 日期      | 🌟  | 状态   |
 | --- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1480  | [CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly](https://arxiv.org/abs/2612.24612) | 2026.12 |   | ⏳ 待读 |
+| 1480  | [CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly](https://arxiv.org/abs/2612.24612) ✅ [笔记](06_Manipulation/CHIMERA__Compact_Hybrid_Intelligence_for_Robotic_Assembly/CHIMERA__Compact_Hybrid_Intelligence_for_Robotic_Assembly.md) | 2026.12 |   | ✅ 已总结 |
 | 1481  | [HumarGen: Human-Like Arm Posture Generation for Long-Horizon Wrist Tracking in Humanoids](https://arxiv.org/abs/2612.17873) | 2026.12 |   | ⏳ 待读 |
 | 1482  | [What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy](https://arxiv.org/abs/2612.17166) | 2026.12 |   | ⏳ 待读 |
 | 1483  | [PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations](https://arxiv.org/abs/2612.09076) | 2026.12 |   | ⏳ 待读 |

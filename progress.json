@@ -41,21 +41,30 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "05_Locomotion",
-      "last_index": 1473,
-      "last_title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
-      "next_module": "06_Manipulation",
-      "last_completed_date": "2026-12-26",
-      "note": "已核验 arXiv PDF v1 全 19 页、官方 HTML 和项目主页。GitHub 公开的是项目网页仓库，训练实现待发布。笔记含窄门对向通行流程图与跨智能体梯度算例。",
-      "last_date": "2026-12-26",
+      "last_module": "06_Manipulation",
+      "last_index": 1480,
+      "last_title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly",
+      "next_module": "07_Teleoperation",
+      "last_completed_date": "2026-12-27",
+      "note": "已核验 arXiv PDF v1 全 7 页、官方 HTML、作者发表页和装配挑战主页。未发现公开实现。笔记含装配调度流程与单轴残差算例。",
+      "last_date": "2026-12-27",
       "next_candidate": null,
-      "last_completed": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models"
+      "last_completed": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-27",
+        "index": 1480,
+        "title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly (arXiv:2612.24612)",
+        "folder": "papers/06_Manipulation/CHIMERA__Compact_Hybrid_Intelligence_for_Robotic_Assembly",
+        "module": "06_Manipulation",
+        "arxiv": "2612.24612",
+        "source": "已通读 arXiv PDF v1 全 7 页，对照官方 HTML，并核对作者发表页、MERL 发表目录、IROS 装配挑战页及作者 GitHub 网站仓库。未发现公开的 CHIMERA 训练、推理或压缩实现。"
+      },
       {
         "date": "2026-12-26",
         "index": 1473,
