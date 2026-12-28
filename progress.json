@@ -41,21 +41,30 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "06_Manipulation",
-      "last_index": 1480,
-      "last_title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly",
-      "next_module": "07_Teleoperation",
-      "last_completed_date": "2026-12-27",
-      "note": "已核验 arXiv PDF v1 全 7 页、官方 HTML、作者发表页和装配挑战主页。未发现公开实现。笔记含装配调度流程与单轴残差算例。",
-      "last_date": "2026-12-27",
+      "last_module": "07_Teleoperation",
+      "last_index": 1551,
+      "last_title": "RGBMimic: Direct Humanoid Control from Monocular RGB Video",
+      "next_module": "08_Navigation",
+      "last_completed_date": "2026-12-28",
+      "note": "已核验 arXiv PDF v1 全 8 页、官方 HTML 和作者资料，未发现独立项目站或公开实现。笔记含可微闭环流程与抬脚计分算例。",
+      "last_date": "2026-12-28",
       "next_candidate": null,
-      "last_completed": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly"
+      "last_completed": "RGBMimic: Direct Humanoid Control from Monocular RGB Video"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-28",
+        "index": 1551,
+        "title": "RGBMimic: Direct Humanoid Control from Monocular RGB Video (arXiv:2612.37182)",
+        "folder": "papers/07_Teleoperation/RGBMimic__Direct_Humanoid_Control_from_Monocular_RGB_Video",
+        "module": "07_Teleoperation",
+        "arxiv": "2612.37182",
+        "source": "已通读 arXiv PDF v1 全 8 页并对照官方 HTML，已核对 arXiv 论文页和作者主页。未发现独立项目站或公开的 RGBMimic 训练及推理实现。"
+      },
       {
         "date": "2026-12-27",
         "index": 1480,

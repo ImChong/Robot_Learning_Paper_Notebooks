@@ -1160,7 +1160,7 @@
 
 | #   | 论文                                                                                                                                                             | 日期      | 🌟  | 状态   |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1551  | [RGBMimic: Direct Humanoid Control from Monocular RGB Video](https://arxiv.org/abs/2612.37182) | 2026.12 |   | ⏳ 待读 |
+| 1551  | [RGBMimic: Direct Humanoid Control from Monocular RGB Video](https://arxiv.org/abs/2612.37182) ✅ [笔记](07_Teleoperation/RGBMimic__Direct_Humanoid_Control_from_Monocular_RGB_Video/RGBMimic__Direct_Humanoid_Control_from_Monocular_RGB_Video.md) | 2026.12 |   | ✅ 已总结 |
 | 1552  | [MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning](https://arxiv.org/abs/2612.32280) | 2026.12 |   | ⏳ 待读 |
 | 1486  | [SoloXR: Streamlined XR Teleoperation for Humanoid Data Collection](https://arxiv.org/abs/2612.21978) | 2026.12 |   | ⏳ 待读 |
 | 1487  | [PATH: Probabilistic Assistance for Teleoperated Humanoids via Hierarchical Intent Beliefs](https://arxiv.org/abs/2612.21807) | 2026.12 |   | ⏳ 待读 |
