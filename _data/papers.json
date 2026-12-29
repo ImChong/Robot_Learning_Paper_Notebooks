@@ -5821,6 +5821,25 @@
     "display_name": "Navigation",
     "papers": [
       {
+        "title": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation",
+        "path": "papers/08_Navigation/Alpamayo2-Edge-Robotics_vs_Nav2_for_Indoor_Navigation/Alpamayo2-Edge-Robotics_vs_Nav2_for_Indoor_Navigation.md",
+        "url": "/papers/08_Navigation/Alpamayo2-Edge-Robotics_vs_Nav2_for_Indoor_Navigation/Alpamayo2-Edge-Robotics_vs_Nav2_for_Indoor_Navigation.html",
+        "dir": "Alpamayo2-Edge-Robotics_vs_Nav2_for_Indoor_Navigation",
+        "arxiv": "2612.31680",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月18日（arXiv v1）",
+        "published_date_en": "Dec 18, 2026 (arXiv v1)",
+        "zhname": "NVIDIA Alpamayo2-Edge-Robotics 能否替代 Nav2？室内导航视觉语言动作模型评测",
+        "zh_title": "NVIDIA Alpamayo2-Edge-Robotics 能否替代 Nav2？室内导航视觉语言动作模型评测"
+      },
+      {
         "title": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
         "path": "papers/08_Navigation/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze.md",
         "url": "/papers/08_Navigation/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze/LoNG__Learning_Unified_Humanoid_Locomotion_Navigation_and_Gaze.html",

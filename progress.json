@@ -41,21 +41,30 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "07_Teleoperation",
-      "last_index": 1551,
-      "last_title": "RGBMimic: Direct Humanoid Control from Monocular RGB Video",
-      "next_module": "08_Navigation",
-      "last_completed_date": "2026-12-28",
-      "note": "已核验 arXiv PDF v1 全 8 页、官方 HTML 和作者资料，未发现独立项目站或公开实现。笔记含可微闭环流程与抬脚计分算例。",
-      "last_date": "2026-12-28",
+      "last_module": "08_Navigation",
+      "last_index": 1553,
+      "last_title": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation",
+      "next_module": "09_State_Estimation",
+      "last_completed_date": "2026-12-29",
+      "note": "已核验 arXiv PDF v1 全 25 页、官方 HTML、项目主页与复现源码，基于发布数据离线复算表 3–8。笔记含三种控制配置、源码时序和到达判据算例。",
+      "last_date": "2026-12-29",
       "next_candidate": null,
-      "last_completed": "RGBMimic: Direct Humanoid Control from Monocular RGB Video"
+      "last_completed": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-29",
+        "index": 1553,
+        "title": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation (arXiv:2612.31680)",
+        "folder": "papers/08_Navigation/Alpamayo2-Edge-Robotics_vs_Nav2_for_Indoor_Navigation",
+        "module": "08_Navigation",
+        "arxiv": "2612.31680",
+        "source": "已通读 arXiv PDF v1 全 25 页并对照官方 HTML，核查作者项目主页、公开复现入口、推理与控制链路。用发布数据离线复算表 3–8，404 项断言通过。"
+      },
       {
         "date": "2026-12-28",
         "index": 1551,
