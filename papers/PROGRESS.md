@@ -1226,7 +1226,7 @@
 
 | #   | 论文                                                                                                                                                         | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1553  | [Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation](https://arxiv.org/abs/2612.31680) | 2026.12 |   | ⏳ 待读 |
+| 1553  | [Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation](https://arxiv.org/abs/2612.31680) ✅ [笔记](08_Navigation/Alpamayo2-Edge-Robotics_vs_Nav2_for_Indoor_Navigation/Alpamayo2-Edge-Robotics_vs_Nav2_for_Indoor_Navigation.md) | 2026.12 |   | ✅ 已总结 |
 | 1554  | [What goals are ahead? Kerl: Kernel Mean Embedding to scale RL](https://arxiv.org/abs/2612.31531) | 2026.12 | 🌟 | ⏳ 待读 |
 | 1489  | [STREAM-Nav: Two-Stage Route-Guided Generation of Whole-Body Motion for Humanoid Navigation in Dynamic Crowds](https://arxiv.org/abs/2612.21739) | 2026.12 |   | ⏳ 待读 |
 | 1490  | [Learning Contact-Guided Blind Navigation for Humanoid Robots](https://arxiv.org/abs/2612.20769) | 2026.12 |   | ⏳ 待读 |
