@@ -41,21 +41,30 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "08_Navigation",
-      "last_index": 1553,
-      "last_title": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation",
-      "next_module": "09_State_Estimation",
-      "last_completed_date": "2026-12-29",
-      "note": "已核验 arXiv PDF v1 全 25 页、官方 HTML、项目主页与复现源码，基于发布数据离线复算表 3–8。笔记含三种控制配置、源码时序和到达判据算例。",
-      "last_date": "2026-12-29",
+      "last_module": "09_State_Estimation",
+      "last_index": 1555,
+      "last_title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
+      "next_module": "10_Sim-to-Real",
+      "last_completed_date": "2026-12-30",
+      "note": "已通读 arXiv PDF v1 全 25 页并对照官方 HTML，核对实验室发表列表及两个公开基础模型。笔记含外力标签微调流程、无外力回放与 20 N 手拉力算例。",
+      "last_date": "2026-12-30",
       "next_candidate": null,
-      "last_completed": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation"
+      "last_completed": "Fine-Tuning World Models Without Losing Their Sense of External Forces"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
     "last_summary_title": "A Unified Inertial Encoder for Human and Humanoid Motion (arXiv:2611.10137)",
     "next_summary_index": null,
     "log": [
+      {
+        "date": "2026-12-30",
+        "index": 1555,
+        "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces (arXiv:2612.38820)",
+        "folder": "papers/09_State_Estimation/Fine-Tuning_World_Models_Without_Losing_Their_Sense_of_External_Forces",
+        "module": "09_State_Estimation",
+        "arxiv": "2612.38820",
+        "source": "已通读 PDF v1 全 25 页（含附录 A–F），对照官方 HTML，核对实验室发表列表及 G1、Go2-W 的公开基础模型。未找到独立项目页或本文微调和评测的公开实现。"
+      },
       {
         "date": "2026-12-29",
         "index": 1553,
