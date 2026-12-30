@@ -1287,7 +1287,7 @@
 
 | #   | 论文                                                                                                                                       | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1555  | [Fine-Tuning World Models Without Losing Their Sense of External Forces](https://arxiv.org/abs/2612.38820) | 2026.12 |   | ⏳ 待读 |
+| 1555  | [Fine-Tuning World Models Without Losing Their Sense of External Forces](https://arxiv.org/abs/2612.38820) ✅ [笔记](09_State_Estimation/Fine-Tuning_World_Models_Without_Losing_Their_Sense_of_External_Forces/Fine-Tuning_World_Models_Without_Losing_Their_Sense_of_External_Forces.md) | 2026.12 |   | ✅ 已总结（原文已核验） |
 | 1493  | [PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids](https://arxiv.org/abs/2612.23708) | 2026.12 |   | ⏳ 待读 |
 | 1494  | [PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints](https://arxiv.org/abs/2612.18951) | 2026.12 |   | ⏳ 待读 |
 | 1495  | [A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games](https://arxiv.org/abs/2612.13376) | 2026.12 |   | ⏳ 待读 |

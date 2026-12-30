@@ -6500,6 +6500,24 @@
     "display_name": "State Estimation",
     "papers": [
       {
+        "title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
+        "path": "papers/09_State_Estimation/Fine-Tuning_World_Models_Without_Losing_Their_Sense_of_External_Forces/Fine-Tuning_World_Models_Without_Losing_Their_Sense_of_External_Forces.md",
+        "url": "/papers/09_State_Estimation/Fine-Tuning_World_Models_Without_Losing_Their_Sense_of_External_Forces/Fine-Tuning_World_Models_Without_Losing_Their_Sense_of_External_Forces.html",
+        "dir": "Fine-Tuning_World_Models_Without_Losing_Their_Sense_of_External_Forces",
+        "arxiv": "2612.38820",
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月23日（arXiv v1）",
+        "published_date_en": "Dec 23, 2026 (arXiv v1)",
+        "zhname": "保留外力感知能力的世界模型微调",
+        "zh_title": "保留外力感知能力的世界模型微调"
+      },
+      {
         "title": "HumanoidPose: Monocular 3D Pose Estimation for Humanoid Robots",
         "path": "papers/09_State_Estimation/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots.md",
         "url": "/papers/09_State_Estimation/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots/HumanoidPose__Monocular_3D_Pose_Estimation_for_Humanoid_Robots.html",
