@@ -1327,7 +1327,7 @@
 
 | #   | 论文                                                                                                                                             | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1556  | [ReTone: Adapting Joint Impedance Beneath Frozen Humanoid Motion Trackers](https://arxiv.org/abs/2612.38709) | 2026.12 | 🌟 | ⏳ 待读 |
+| 1556  | [ReTone: Online Joint Impedance Adaptation for Any Frozen Humanoid Motion Tracker](https://arxiv.org/abs/2612.38709) ✅ [笔记](10_Sim-to-Real/ReTone__Online_Joint_Impedance_Adaptation_for_Any_Frozen_Humanoid_Motion_Tracker/ReTone__Online_Joint_Impedance_Adaptation_for_Any_Frozen_Humanoid_Motion_Tracker.md) | 2026.12 | 🌟 | ✅ 已总结 |
 | 1557  | [Certified Exciting Trajectories to Identify the Limbs of a Full-Size Humanoid for Sim-to-Real Imitation](https://arxiv.org/abs/2612.33252) | 2026.12 |   | ⏳ 待读 |
 | 1558  | [ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation](https://arxiv.org/abs/2612.29589) | 2026.12 |   | ⏳ 待读 |
 | 1496  | [URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes](https://arxiv.org/abs/2612.29055) | 2026.12 |   | ⏳ 待读 |

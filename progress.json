@@ -41,15 +41,15 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "09_State_Estimation",
-      "last_index": 1555,
-      "last_title": "Fine-Tuning World Models Without Losing Their Sense of External Forces",
-      "next_module": "10_Sim-to-Real",
-      "last_completed_date": "2026-12-30",
-      "note": "已通读 arXiv PDF v1 全 25 页并对照官方 HTML，核对实验室发表列表及两个公开基础模型。笔记含外力标签微调流程、无外力回放与 20 N 手拉力算例。",
-      "last_date": "2026-12-30",
+      "last_module": "10_Sim-to-Real",
+      "last_index": 1556,
+      "last_title": "ReTone: Online Joint Impedance Adaptation for Any Frozen Humanoid Motion Tracker",
+      "next_module": "11_Simulation_Benchmark",
+      "last_completed_date": "2026-12-31",
+      "note": "通读 arXiv PDF v2 全 43 页并对照官方 HTML 与项目页，核查 4ed7ae0 的公开部署代码。笔记含阻抗适配流程、部署时序与 ScaleBFM 延迟上限算例。",
+      "last_date": "2026-12-31",
       "next_candidate": null,
-      "last_completed": "Fine-Tuning World Models Without Losing Their Sense of External Forces"
+      "last_completed": "ReTone: Online Joint Impedance Adaptation for Any Frozen Humanoid Motion Tracker"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
