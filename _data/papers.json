@@ -6984,6 +6984,25 @@
     "display_name": "Sim-to-Real",
     "papers": [
       {
+        "title": "ReTone: Online Joint Impedance Adaptation for Any Frozen Humanoid Motion Tracker",
+        "path": "papers/10_Sim-to-Real/ReTone__Online_Joint_Impedance_Adaptation_for_Any_Frozen_Humanoid_Motion_Tracker/ReTone__Online_Joint_Impedance_Adaptation_for_Any_Frozen_Humanoid_Motion_Tracker.md",
+        "url": "/papers/10_Sim-to-Real/ReTone__Online_Joint_Impedance_Adaptation_for_Any_Frozen_Humanoid_Motion_Tracker/ReTone__Online_Joint_Impedance_Adaptation_for_Any_Frozen_Humanoid_Motion_Tracker.html",
+        "dir": "ReTone__Online_Joint_Impedance_Adaptation_for_Any_Frozen_Humanoid_Motion_Tracker",
+        "arxiv": "2612.38709",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月23日（arXiv v1）",
+        "published_date_en": "Dec 23, 2026 (arXiv v1)",
+        "zhname": "ReTone：面向冻结人形机器人运动跟踪器的在线关节阻抗自适应",
+        "zh_title": "ReTone：面向冻结人形机器人运动跟踪器的在线关节阻抗自适应"
+      },
+      {
         "title": "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing",
         "path": "papers/10_Sim-to-Real/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing.md",
         "url": "/papers/10_Sim-to-Real/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing/AgentMimic__Cross-Embodiment_Transfer_for_Humanoid_Whole-Body_Control_with_Agentic_Weight_Editing.html",
