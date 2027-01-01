@@ -1372,7 +1372,7 @@
 
 | #   | 论文                                                                                                                                         | 日期      | 🌟  | 状态   |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------- | --- | ---- |
-| 1559  | [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209) | 2026.12 |   | ⏳ 待读 |
+| 1559  | [AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209) ✅ [笔记](11_Simulation_Benchmark/AWKN-Mark__Stage-Level_Benchmark_for_Whole-Body_Humanoid_Loco-Manipulation/AWKN-Mark__Stage-Level_Benchmark_for_Whole-Body_Humanoid_Loco-Manipulation.md) | 2026-12-24 |   | ✅ 已总结 |
 | 1560  | [Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning](https://arxiv.org/abs/2612.37604) | 2026.12 |   | ⏳ 待读 |
 | 1561  | [CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.36576) | 2026.12 |   | ⏳ 待读 |
 | 1499  | [Tabletop Benchmarks Hide the Gap: Evaluating Frontier LLMs on Real Humanoids and Dexterous Hands](https://arxiv.org/abs/2612.19531) ✅ [笔记](11_Simulation_Benchmark/CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap/CurrentDojo__Tabletop_Benchmarks_Hide_the_Gap.md) | 2026-12-12 |   | ✅ 已总结 |
