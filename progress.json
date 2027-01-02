@@ -41,15 +41,15 @@
         "13_Physics-Based_Animation",
         "14_Human_Motion"
       ],
-      "last_module": "11_Simulation_Benchmark",
-      "last_index": 1559,
-      "last_title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
-      "next_module": "12_Hardware_Design",
-      "last_completed_date": "2027-01-01",
-      "note": "通读 arXiv PDF v1 全 22 页及附录 A–C，对照官方 HTML、项目页和数据卡，核查 e5b351d 的 Awaken-HI 微调与策略服务源码。笔记含闭环阶段评测、公开策略服务时序和装篮搬运计分算例。",
-      "last_date": "2027-01-01",
+      "last_module": "12_Hardware_Design",
+      "last_index": 1562,
+      "last_title": "Design and Control of an Open-Source Biped under Intrinsic Structural Compliance",
+      "next_module": "13_Physics-Based_Animation",
+      "last_completed_date": "2027-01-02",
+      "note": "通读 arXiv PDF v1 全 6 页，对照官方 HTML 和作者项目页，核查 12c1460 的 ROS 2 控制与策略执行和 113bc2e 的 PPO 训练循环。笔记含髋弹簧补偿算例、真机结果与留出仿真鲁棒性对照。",
+      "last_date": "2027-01-02",
       "next_candidate": null,
-      "last_completed": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation"
+      "last_completed": "Design and Control of an Open-Source Biped under Intrinsic Structural Compliance"
     },
     "last_summary_index": 1236,
     "last_summary_date": "2026-11-23",
