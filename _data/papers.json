@@ -7497,6 +7497,25 @@
     "display_name": "Hardware Design",
     "papers": [
       {
+        "title": "Design and Control of an Open-Source Biped under Intrinsic Structural Compliance",
+        "path": "papers/12_Hardware_Design/Design_and_Control_of_an_Open-Source_Biped_under_Intrinsic_Structural_Compliance/Design_and_Control_of_an_Open-Source_Biped_under_Intrinsic_Structural_Compliance.md",
+        "url": "/papers/12_Hardware_Design/Design_and_Control_of_an_Open-Source_Biped_under_Intrinsic_Structural_Compliance/Design_and_Control_of_an_Open-Source_Biped_under_Intrinsic_Structural_Compliance.html",
+        "dir": "Design_and_Control_of_an_Open-Source_Biped_under_Intrinsic_Structural_Compliance",
+        "arxiv": "2612.35944",
+        "has_open_source": true,
+        "health_score": 4,
+        "health_gaps": [
+          "animation",
+          "video"
+        ],
+        "health_label_zh": "笔记健康度 4/6，缺：动画讲解、讲解视频",
+        "health_label_en": "Note health 4/6; missing: explainer animation, explainer video",
+        "published_date_zh": "2026年12月21日（arXiv v1 首次提交，UTC）",
+        "published_date_en": "Dec 21, 2026 (arXiv v1 首次提交, UTC)",
+        "zhname": "具有内在结构柔顺性的开源双足机器人设计与控制",
+        "zh_title": "具有内在结构柔顺性的开源双足机器人设计与控制"
+      },
+      {
         "title": "State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots",
         "path": "papers/12_Hardware_Design/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics.md",
         "url": "/papers/12_Hardware_Design/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics.html",

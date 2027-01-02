@@ -1455,7 +1455,7 @@
 
 | #   | 论文                                                                                                                                                                     | 日期      | 🌟  | 状态   |
 | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | --- | ---- |
-| 1562  | [Design and Control of an Open-Source Biped under Intrinsic Structural Compliance](https://arxiv.org/abs/2612.35944) | 2026.12 |   | ⏳ 待读 |
+| 1562  | [Design and Control of an Open-Source Biped under Intrinsic Structural Compliance](https://arxiv.org/abs/2612.35944) ✅ [笔记](12_Hardware_Design/Design_and_Control_of_an_Open-Source_Biped_under_Intrinsic_Structural_Compliance/Design_and_Control_of_an_Open-Source_Biped_under_Intrinsic_Structural_Compliance.md) | 2026-12-21 |   | ✅ 已总结 |
 | 1388  | [State-Dependent Effects of Leg Linkage Mechanisms on Joint-Space Dynamics in Humanoid Robots](https://arxiv.org/abs/2612.03166) ✅ [笔记](12_Hardware_Design/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics/State-Dependent_Effects_of_Leg_Linkage_Mechanisms_on_Joint-Space_Dynamics.md) | 2026.12 |   | ✅ 已总结 |
 | 1389  | [Control of a Biomimetic Robotic Finger Using Antagonistic Twisted and Coiled Polymer Actuators: Simulation and Experimental Validation](https://arxiv.org/abs/2611.37099) | 2026.11 |   | ⏳ 待读 |
 | 1312  | [Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education](https://arxiv.org/abs/2611.29868) ✅ [笔记](12_Hardware_Design/Arcadian__Open-Source_Humanoid_Ecosystem/Arcadian__Open-Source_Humanoid_Ecosystem.md) | 2026-11-23 |   | ✅ 已总结 |
